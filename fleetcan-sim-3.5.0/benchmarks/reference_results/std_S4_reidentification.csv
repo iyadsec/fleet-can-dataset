@@ -1,0 +1,19 @@
+profile,pairs,n,share_with_all_periods_within_0_1_percent
+A,same car,4000,0.56175
+A,different cars,3988,0.507773
+B,same car,4000,0.55825
+B,different cars,3989,0.523189
+C,same car,4000,0.55925
+C,different cars,3985,0.510414
+D,same car,4000,0.27825
+D,different cars,3990,0.253383
+E,same car,36,0.25
+E,different cars,3903,0.260569
+F,same car,4000,0.26
+F,different cars,3987,0.233007
+G,same car,4000,0.54275
+G,different cars,3991,0.301929
+H,same car,45,0.311111
+H,different cars,3890,0.295373
+TL,same car,4000,0.6715
+TL,different cars,3996,0.627878

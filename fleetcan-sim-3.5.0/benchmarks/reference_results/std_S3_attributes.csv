@@ -1,0 +1,45 @@
+edition,label,attribute,AUROC,lo,hi,yes,no
+standard,"session holds a campaign, among sessions with two or more attacked vehicles",length,0.451392,0.358423,0.534123,129,61
+standard,"session holds a campaign, among sessions with two or more attacked vehicles",fleet size,0.468929,0.382886,0.558698,129,61
+standard,"session holds a campaign, among sessions with two or more attacked vehicles",file order,0.497268,0.403966,0.587272,129,61
+standard,"session holds a campaign, among sessions with two or more attacked vehicles",clock class,0.529102,0.444852,0.612528,129,61
+standard,"session holds a campaign, among sessions with two or more attacked vehicles",vehicles offline,0.513026,0.439237,0.583385,129,61
+standard,"session holds a campaign, among sessions with two or more attacked vehicles",network U1_town_centre,0.489007,0.421233,0.554258,129,61
+standard,"session holds a campaign, among sessions with two or more attacked vehicles",network U2_suburb,0.542953,0.487686,0.595737,129,61
+standard,"session holds a campaign, among sessions with two or more attacked vehicles",network U3_mixed_town,0.481383,0.434725,0.526132,129,61
+standard,"session holds a campaign, among sessions with two or more attacked vehicles",network U4_ring_road,0.476935,0.414542,0.543603,129,61
+standard,"session holds a campaign, among sessions with two or more attacked vehicles",network U5_outskirts,0.522811,0.496543,0.548154,129,61
+standard,"session holds a campaign, among sessions with two or more attacked vehicles",network U6_expressway,0.486911,0.424806,0.543751,129,61
+standard,session holds any attack,length,0.486324,0.419298,0.550737,204,100
+standard,session holds any attack,fleet size,0.504828,0.443096,0.569377,204,100
+standard,session holds any attack,file order,0.471422,0.401654,0.537842,204,100
+standard,session holds any attack,clock class,0.485245,0.423548,0.553762,204,100
+standard,session holds any attack,vehicles offline,0.48098,0.420983,0.539725,204,100
+standard,session holds any attack,network U1_town_centre,0.515098,0.462642,0.563274,204,100
+standard,session holds any attack,network U2_suburb,0.418137,0.36704,0.468701,204,100
+standard,session holds any attack,network U3_mixed_town,0.534118,0.510765,0.557214,204,100
+standard,session holds any attack,network U4_ring_road,0.512549,0.464034,0.560141,204,100
+standard,session holds any attack,network U5_outskirts,0.506961,0.482448,0.531559,204,100
+standard,session holds any attack,network U6_expressway,0.513137,0.46913,0.557878,204,100
+full,"session holds a campaign, among sessions with two or more attacked vehicles",length,0.518725,0.468749,0.566571,440,184
+full,"session holds a campaign, among sessions with two or more attacked vehicles",fleet size,0.4854,0.436871,0.531947,440,184
+full,"session holds a campaign, among sessions with two or more attacked vehicles",file order,0.498234,0.448027,0.548196,440,184
+full,"session holds a campaign, among sessions with two or more attacked vehicles",clock class,0.519158,0.473718,0.563599,440,184
+full,"session holds a campaign, among sessions with two or more attacked vehicles",vehicles offline,0.520652,0.47616,0.561032,440,184
+full,"session holds a campaign, among sessions with two or more attacked vehicles",network U1_town_centre,0.490909,0.452937,0.528737,440,184
+full,"session holds a campaign, among sessions with two or more attacked vehicles",network U2_suburb,0.523271,0.48914,0.556506,440,184
+full,"session holds a campaign, among sessions with two or more attacked vehicles",network U3_mixed_town,0.494713,0.468891,0.518235,440,184
+full,"session holds a campaign, among sessions with two or more attacked vehicles",network U4_ring_road,0.472283,0.431318,0.507208,440,184
+full,"session holds a campaign, among sessions with two or more attacked vehicles",network U5_outskirts,0.51166,0.49367,0.527922,440,184
+full,"session holds a campaign, among sessions with two or more attacked vehicles",network U6_expressway,0.507164,0.471952,0.541152,440,184
+full,session holds any attack,length,0.490694,0.45481,0.525268,672,394
+full,session holds any attack,fleet size,0.496843,0.46273,0.530591,672,394
+full,session holds any attack,file order,0.497859,0.462263,0.536112,672,394
+full,session holds any attack,clock class,0.517039,0.488364,0.549573,672,394
+full,session holds any attack,vehicles offline,0.496665,0.467697,0.528941,672,394
+full,session holds any attack,network U1_town_centre,0.508947,0.482234,0.533627,672,394
+full,session holds any attack,network U2_suburb,0.466367,0.439874,0.492364,672,394
+full,session holds any attack,network U3_mixed_town,0.524425,0.511841,0.537834,672,394
+full,session holds any attack,network U4_ring_road,0.493455,0.465269,0.518592,672,394
+full,session holds any attack,network U5_outskirts,0.516547,0.503485,0.528051,672,394
+full,session holds any attack,network U6_expressway,0.490259,0.464588,0.515918,672,394

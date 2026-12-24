@@ -1,0 +1,12 @@
+F2 8b560084f4fad620 a_de5d0b954f0c: attack frames 8476, not among earlier benign 287, of these earlier event frames 0, unexplained 287
+   identifiers {624: 172, 628: 80, 1024: 34, 1012: 1} | event frames before the attack 0 | window 21.282 s | benign events of the vehicle [{'session': 's_8b560084f4fad620', 'anomaly': 'e_18169c4b1888', 'type': 'ecu_reset', 'vehicle': 'v_03a85d4d7ad3', 'start_s': '44.90155831561016', 'duration_s': '1.7178831008383832', 'adds_traffic': 'False'}]
+   unexplained but sent at another time as non-attack 3 times [np.float64(66.192), np.float64(66.193), np.float64(66.202), np.float64(66.211)] 67.902
+F2 b62cd9f0224481fe a_c18b50cfff3d: attack frames 2851, not among earlier benign 72, of these earlier event frames 0, unexplained 72
+   identifiers {980: 72} | event frames before the attack 0 | window 40.716 s | benign events of the vehicle [{'session': 's_b62cd9f0224481fe', 'anomaly': 'e_2ac8296faf4e', 'type': 'sensor_dropout', 'vehicle': 'v_4707b4b21a54', 'start_s': '77.71906580210539', 'duration_s': '3.599488893233419', 'adds_traffic': 'False'}]
+   unexplained but sent at another time as non-attack 0 times [np.float64(118.456), np.float64(118.506), np.float64(118.554), np.float64(118.605)] 122.006
+F3 19eb9eb1e58b4392 a_a17054ad304f: first released attack frame 22.97 s after the start, vehicle online from [[63.632, 170.17]]; difference 0.1143 s, checker allows 0.0659 s
+   clock error of the attack frame 0.1548 s, of the car's own benign frames within 1 s 0.1548 to 0.1598; recorded start 0.0405; error by quarter of the session [0.1548, 0.2083, 0.2117, 0.2151, 0.2185]
+   largest jumps of the clock error [(71.62, 0.0), (73.22, 0.0), (74.31, 0.0)] | clock plan {'class': 'moderate', 'drift_ppm': -15.456161817231793, 'anchors': [[0.0, -0.16192698101872405], [76.434, 0.2185162429431613], [376.434, 0.1792364873807507]]}
+F3 b1ff3b5eae10d97e a_a36bd3daff17: first released attack frame 12.01 s after the start, vehicle online from [[99.298, 217.602]]; difference 0.0445 s, checker allows 0.0440 s
+   clock error of the attack frame 0.2601 s, of the car's own benign frames within 1 s 0.2601 to 0.2638; recorded start 0.2156; error by quarter of the session [0.2008, 0.2183, 0.2358, 0.2533, 0.2697]
+   largest jumps of the clock error [(99.94, 0.0), (99.92, 0.0), (100.26, 0.0)] | clock plan {'class': 'moderate', 'drift_ppm': -5.556909803802893, 'anchors': [[0.0, -0.10779955769806418], [101.888, 0.26965580368537506], [401.888, 0.09121034343441377]]}

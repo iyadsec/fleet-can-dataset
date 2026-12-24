@@ -1,0 +1,15 @@
+sessions 12
+         session         track        kind status  frames  files  identical                     different
+1024ffd0b30291ae comprehensive      benign     ok 8542256    112        111 truth/generator_metadata.json
+6239d529c4376563 comprehensive    attacked     ok 5912307     52         51 truth/generator_metadata.json
+1e69b7198ed0ff4c comprehensive    attacked     ok 9564898    112        111 truth/generator_metadata.json
+ebe9512921d5ee10 comprehensive replacement     ok 3728329     52         51 truth/generator_metadata.json
+eb80e0ea35679edf comprehensive        twin     ok 6363370    112        111 truth/generator_metadata.json
+453210e1ab93940a comprehensive        twin     ok 6328643    112        111 truth/generator_metadata.json
+23cc09cdd32c53ff   lightweight      benign     ok 4512328    112        111 truth/generator_metadata.json
+d6f20f9694966874   lightweight    attacked     ok 2757528    112        111 truth/generator_metadata.json
+eba9324087061c47   lightweight    attacked     ok 1774249     52         51 truth/generator_metadata.json
+c880780549162d06   lightweight replacement     ok 4526357    112        111 truth/generator_metadata.json
+0bcd6cc32ce9e741   lightweight        twin     ok 3476933    112        111 truth/generator_metadata.json
+d25a9d358664488f   lightweight        twin     ok 3476933    112        111 truth/generator_metadata.json
+FAIL files 1164 identical 1152

@@ -1,0 +1,59 @@
+comparison,method,AUROC,lo,hi,campaign_pairs,other_pairs,campaign_sessions,other_sessions,resampled
+T5 twins (controlled),start time,0.921247,0.785291,0.952269,4398,4398,22,22,pair
+"T1 to T4, look-alike sets",start time,0.649258,0.467719,0.933985,2557,1984,65,36,session
+"T1 to T4, look-alike sep",start time,0.684987,0.530644,0.961673,2557,1442,65,11,session
+"T1 to T4, look-alike ovl",start time,0.573889,0.363129,0.883521,2557,285,65,16,session
+"T1 to T4, look-alike cc",start time,0.532368,0.354084,0.841538,2557,257,65,9,session
+"T1 to T4, family flooding",start time,0.932489,0.754866,0.975429,303,261,21,14,session
+"T5 twins, family flooding",start time,0.939331,0.862181,0.991213,1317,1317,5,5,pair
+"T1 to T4, family fuzzy",start time,0.860482,0.681417,0.943845,379,326,18,12,session
+"T5 twins, family fuzzy",start time,0.943776,0.90626,0.979397,394,394,5,5,pair
+"T1 to T4, family malfunction",start time,0.895114,0.628141,0.957194,281,203,12,6,session
+"T5 twins, family malfunction",start time,0.950725,0.880816,0.9551,2474,2474,6,6,pair
+"T1 to T4, family replay",start time,0.514292,0.189499,0.942275,1594,1194,14,4,session
+"T5 twins, family replay",start time,0.460579,0.41072,1,213,213,6,6,pair
+"T5 twins, clock good",start time,0.784039,0.516459,0.975317,687,687,12,12,pair
+"T1 to T4, clock good",start time,0.895085,0.768455,0.951856,676,555,31,19,session
+"T5 twins, clock moderate",start time,0.944652,0.938732,0.991127,2463,2463,6,6,pair
+"T1 to T4, clock moderate",start time,0.378862,0.263766,0.89782,1611,49,20,7,session
+"T5 twins, clock poor",start time,0.951155,0.804734,0.952663,1248,1248,4,4,pair
+"T1 to T4, clock poor",start time,0.8962,0.509915,0.948445,270,1380,14,10,session
+"T5 twins, pattern chain",start time,0.881986,0.857284,1,58,58,3,3,pair
+"T5 twins, pattern simultaneous",start time,0.948433,0.913788,0.957097,2713,2713,12,12,pair
+"T5 twins, pattern tree",start time,0.689476,0.415486,0.980341,402,402,6,6,pair
+"T5 twins, pattern waves",start time,0.938741,0.938741,0.938741,1225,1225,1,1,pair
+"T5 twins, lightweight",start time,0.920721,0.582586,0.956024,3949,3949,15,15,pair
+"T1 to T4, lightweight",start time,0.58649,0.41368,0.937463,2062,1908,45,26,session
+"T5 twins, comprehensive_TL",start time,0.938304,0.876407,0.979491,449,449,7,7,pair
+"T1 to T4, comprehensive_TL",start time,0.803934,0.50203,0.924543,495,76,20,10,session
+T5 twins (controlled),pair model,0.908871,0.778913,0.940565,4398,4398,22,22,pair
+"T1 to T4, look-alike sets",pair model,0.62437,0.445829,0.917593,2557,1984,65,36,session
+"T1 to T4, look-alike sep",pair model,0.661992,0.503567,0.956867,2557,1442,65,11,session
+"T1 to T4, look-alike ovl",pair model,0.555872,0.351696,0.86099,2557,285,65,16,session
+"T1 to T4, look-alike cc",pair model,0.489235,0.323086,0.775397,2557,257,65,9,session
+"T1 to T4, family flooding",pair model,0.909715,0.718492,0.961318,303,261,21,14,session
+"T5 twins, family flooding",pair model,0.92153,0.848306,0.987282,1317,1317,5,5,pair
+"T1 to T4, family fuzzy",pair model,0.805494,0.629809,0.936911,379,326,18,12,session
+"T5 twins, family fuzzy",pair model,0.933334,0.903862,0.984429,394,394,5,5,pair
+"T1 to T4, family malfunction",pair model,0.862683,0.634925,0.946816,281,203,12,6,session
+"T5 twins, family malfunction",pair model,0.936183,0.869759,0.948718,2474,2474,6,6,pair
+"T1 to T4, family replay",pair model,0.484038,0.217862,0.939088,1594,1194,14,4,session
+"T5 twins, family replay",pair model,0.483149,0.432325,0.994468,213,213,6,6,pair
+"T5 twins, clock good",pair model,0.782481,0.53536,0.963952,687,687,12,12,pair
+"T1 to T4, clock good",pair model,0.860755,0.729425,0.946256,676,555,31,19,session
+"T5 twins, clock moderate",pair model,0.929521,0.920275,0.979291,2463,2463,6,6,pair
+"T1 to T4, clock moderate",pair model,0.336728,0.218828,0.837565,1611,49,20,7,session
+"T5 twins, clock poor",pair model,0.948282,0.822485,0.95858,1248,1248,4,4,pair
+"T1 to T4, clock poor",pair model,0.88591,0.54761,0.934112,270,1380,14,10,session
+"T5 twins, pattern chain",pair model,0.869798,0.843951,1,58,58,3,3,pair
+"T5 twins, pattern simultaneous",pair model,0.934994,0.910978,0.95177,2713,2713,12,12,pair
+"T5 twins, pattern tree",pair model,0.688714,0.43622,0.972817,402,402,6,6,pair
+"T5 twins, pattern waves",pair model,0.920347,0.920347,0.920347,1225,1225,1,1,pair
+"T5 twins, lightweight",pair model,0.908342,0.598546,0.950088,3949,3949,15,15,pair
+"T1 to T4, lightweight",pair model,0.557772,0.38602,0.917994,2062,1908,45,26,session
+"T5 twins, comprehensive_TL",pair model,0.924857,0.858525,0.963555,449,449,7,7,pair
+"T1 to T4, comprehensive_TL",pair model,0.832935,0.582409,0.937458,495,76,20,10,session
+"T1 to T4, against harmless fleet events",start time,0.33311,0.167894,0.607174,2557,32837,65,33,session
+"T1 to T4, against harmless fleet event mode_change",start time,0.396158,0.218257,0.700912,2557,14690,65,14,session
+"T1 to T4, against harmless fleet event ota_rollout",start time,0.574286,0.391877,0.820574,2557,8897,65,11,session
+"T1 to T4, against harmless fleet event scheduled_poll",start time,0.00101022,6.0907e-05,0.0053296,2557,9250,65,9,session

@@ -1,0 +1,13 @@
+PASS session: 41 distinct, 0 in more than one role, 0 in more than one split []
+PASS seed: 41 distinct, 0 in more than one role, 0 in more than one split []
+PASS start time: 41 distinct, 0 in more than one role, 0 in more than one split []
+PASS twin pair: 0 distinct, 0 in more than one role, 0 in more than one split []
+PASS car (vehicle instance): 1137 distinct, 0 in more than one role, 0 in more than one split []
+PASS specific attack recipe: 194 distinct, 0 in more than one role, 0 in more than one split []
+PASS generic attack recipe (allowed to recur): 16 distinct, 0 in more than one role, 0 in more than one split []
+PASS campaign base recipe against other bases (a base is a reference, see v6 and v7): 29 distinct, 0 in more than one role, 0 in more than one split []
+PASS exact parameters of specific attacks: 209 distinct, 0 in more than one role, 0 in more than one split []
+PASS vehicle stream content (first 2,000 frames): 2200 distinct, 0 in more than one role, 0 in more than one split []
+PASS identical streams occur only inside a twin pair: 2200 streams, 0 repeated, 0 outside a pair
+road networks by split (U3 and U5 only in T3): {'T1': 'U1 U2 U4 U6', 'T2': 'U1 U4 U6', 'T3': 'U3 U5', 'T4': 'U1 U2 U4 U6'}
+PASS held-out networks

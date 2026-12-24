@@ -1,0 +1,98 @@
+file test rows 2711497 time runs backwards 0 {'C-CAN': 1678489, 'P-CAN': 883323, 'B-CAN': 149685} {'Normal': 2557180, 'Fuzzing': 53164, 'Replay': 42030, 'DoS': 35629, 'Spoofing': 22270, 'Spoofing_UDS_LeftRadar_7B7': 192, 'Spoofing_UDS_B_700_B34': 180, 'Spoofing_UDS_P_7E0_B6': 176, 'Spoofing_UDS_P_7E0_B4': 168, 'Spoofing_UDS_B_702_B4': 148, 'Spoofing_UDS_RightRadar_755': 138, 'Spoofing_UDS_B_706_B17': 132, 'Spoofing_UDS_Steering_7D4': 48, 'Spoofing_UDS_FrontCam_7C4': 42}
+
+== C-CAN: 1678489 frames; neighbours closer than possible 1.30%; time step below 50 us; time stamps SUITABLE
+recordings 1 windows 9 clean 0 | used: 9 attack frames removed
+median jitter by period, ms
+           identifiers  this_car  real_min  real_max  detailed  lightweight  limit  ratio detailed within detailed  ratio lightweight within lightweight
+<=12.5 ms           15     0.100     0.070     0.375     0.200        0.195  2.785           2.005             yes              1.962                yes
+15-30               17     0.123     0.067     0.412     0.213        0.197  5.176           1.737             yes              1.605                yes
+30-60                7     0.375     0.178     1.420     0.612        0.622  7.592           1.631             yes              1.657                yes
+60-130              14     0.155     0.048     0.495     0.285          NaN  9.755           1.843             yes                NaN                   
+130-350             26     0.182     0.224     1.333     0.695        0.767  4.771           3.826             yes              4.222                yes
+350-1500            17     0.961     0.316     0.886     0.697        0.743  2.776           1.380             yes              1.293                yes
+slower               1     0.533     0.225     0.617     0.720          NaN  1.511           1.352             yes                NaN                   
+variation of load
+   measure  this_car  real_min  real_max   limit  detailed  ratio detailed  lightweight  ratio lightweight
+0    cv_1s     0.018     0.001     0.024  29.096     0.003           5.495        0.004              4.936
+1  cv_10ms     0.135     0.186     0.309   1.490     0.248           1.834        0.335              2.478
+structure, one car, description only (context measure needs speed and is left out)
+                      this_car  detailed  lightweight  distance detailed  distance lightweight
+entropy_norm             0.827     0.763        0.810              1.447                 0.393
+gini                     0.667     0.729        0.485              0.589                 1.732
+top10pct_share           0.427     0.509        0.329              0.833                 1.005
+noncyclic_frames         0.012     0.008        0.003              0.910                 2.164
+n_period_classes         9.000    10.000        5.000              1.000                 4.000
+period_extended_list     0.947     0.908        1.000              0.696                 0.923
+static_ids               0.448     0.646        0.000              1.123                 2.553
+slow_ids                 0.058     0.025        0.000              0.875                 1.517
+every_frame_ids          0.325     0.110        0.962              0.664                 1.970
+const_bits_med           0.969     1.000        0.461              0.392                 6.373
+dlc8_ids                 0.863     0.826        0.750              0.247                 0.753
+cooc_bound               0.161     0.100        0.190              0.935                 0.450
+next_id_entropy          0.408     0.823        0.681              4.034                 2.653
+cochange_mean_abs        0.274     0.143        0.144              8.548                 8.477
+distinct_per_frame       0.132     0.177        0.445              1.007                 7.073
+closer: detailed on 11 of 15 | median distance {'distance detailed': 0.91, 'distance lightweight': 1.97} | identifiers 117.0 frames per second 2806
+
+== P-CAN: 883323 frames; neighbours closer than possible 2.02%; time step below 50 us; time stamps SUITABLE
+recordings 1 windows 5 clean 0 | used: 5 attack frames removed
+median jitter by period, ms
+           identifiers  this_car  real_min  real_max  detailed  lightweight  limit  ratio detailed within detailed  ratio lightweight within lightweight
+<=12.5 ms         18.0     0.072     0.070     0.375     0.200        0.195  2.785           2.780             yes              2.720                yes
+15-30             12.0     0.077     0.067     0.412     0.213        0.197  5.176           2.777             yes              2.567                yes
+30-60              3.0     0.229     0.178     1.420     0.612        0.622  7.592           2.672             yes              2.715                yes
+60-130            20.0     0.258     0.048     0.495     0.285          NaN  9.755           1.102             yes                NaN                   
+130-350           12.0     0.183     0.224     1.333     0.695        0.767  4.771           3.792             yes              4.185                yes
+350-1500          11.0     0.717     0.316     0.886     0.697        0.743  2.776           1.029             yes              1.037                yes
+variation of load
+   measure  this_car  real_min  real_max   limit  detailed  ratio detailed  lightweight  ratio lightweight
+0    cv_1s     0.014     0.001     0.024  29.096     0.003           4.368        0.004              3.924
+1  cv_10ms     0.132     0.186     0.309   1.490     0.248           1.873        0.335              2.531
+structure, one car, description only (context measure needs speed and is left out)
+                      this_car  detailed  lightweight  distance detailed  distance lightweight
+entropy_norm             0.842     0.763        0.810              1.772                 0.717
+gini                     0.615     0.729        0.485              1.082                 1.238
+top10pct_share           0.329     0.509        0.329              1.840                 0.002
+noncyclic_frames         0.004     0.008        0.003              1.068                 0.185
+n_period_classes         6.000    10.000        5.000              4.000                 1.000
+period_extended_list     0.960     0.908        1.000              0.917                 0.702
+static_ids               0.333     0.646        0.000              1.778                 1.898
+slow_ids                 0.046     0.025        0.000              0.553                 1.195
+every_frame_ids          0.430     0.110        0.962              0.990                 1.645
+const_bits_med           0.812     1.000        0.461              2.353                 4.412
+dlc8_ids                 0.851     0.826        0.750              0.163                 0.668
+cooc_bound               0.264     0.100        0.190              2.516                 1.131
+next_id_entropy          0.282     0.823        0.681              5.264                 3.883
+cochange_mean_abs        0.207     0.143        0.144              4.191                 4.120
+distinct_per_frame       0.224     0.177        0.445              1.066                 5.000
+closer: detailed on 7 of 15 | median distance {'distance detailed': 1.77, 'distance lightweight': 1.2} | identifiers 87.0 frames per second 2733
+
+== B-CAN: 149685 frames; neighbours closer than possible 2.90%; time step below 50 us; time stamps SUITABLE
+recordings 2 windows 3 clean 0 | used: 3 attack frames removed
+median jitter by period, ms
+          identifiers  this_car  real_min  real_max  detailed  lightweight  limit  ratio detailed within detailed  ratio lightweight within lightweight
+30-60             1.0     0.106     0.178     1.420     0.612        0.622  7.592           5.775             yes              5.867                yes
+130-350          37.0     0.062     0.224     1.333     0.695        0.767  4.771          11.146              NO             12.300                 NO
+350-1500          7.0    15.102     0.316     0.886     0.697        0.743  2.776          21.676              NO             20.320                 NO
+variation of load
+   measure  this_car  real_min  real_max   limit  detailed  ratio detailed  lightweight  ratio lightweight
+0    cv_1s     0.162     0.001     0.024  29.096     0.003          50.591        0.004             45.447
+1  cv_10ms     0.554     0.186     0.309   1.490     0.248           2.237        0.335              1.655
+structure, one car, description only (context measure needs speed and is left out)
+                      this_car  detailed  lightweight  distance detailed  distance lightweight
+entropy_norm             0.921     0.763        0.810              3.569                 2.515
+gini                     0.400     0.729        0.485              3.133                 0.812
+top10pct_share           0.301     0.509        0.329              2.122                 0.284
+noncyclic_frames         0.375     0.008        0.003             83.826                85.080
+n_period_classes         2.000    10.000        5.000              8.000                 3.000
+period_extended_list     0.694     0.908        1.000              3.740                 5.359
+static_ids               0.574     0.646        0.000              0.410                 3.266
+slow_ids                 0.074     0.025        0.000              1.270                 1.912
+every_frame_ids          0.085     0.110        0.962              0.080                 2.715
+const_bits_med           1.000     1.000        0.461              0.000                 6.765
+dlc8_ids                 1.000     0.826        0.750              1.156                 1.662
+cooc_bound               0.073     0.100        0.190              0.408                 1.793
+next_id_entropy          0.516     0.823        0.681              2.983                 1.601
+cochange_mean_abs        0.394     0.143        0.144             16.377                16.306
+distinct_per_frame       0.086     0.177        0.445              2.051                 8.117
+closer: detailed on 9 of 15 | median distance {'distance detailed': 2.12, 'distance lightweight': 2.71} | identifiers 68.0 frames per second 322

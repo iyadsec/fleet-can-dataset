@@ -1,0 +1,135 @@
+Clean-environment reproduction on the generating Mac, 2026-12-21 (Amendment 14 section 3). Folder fleetcan-clean-repro-2026-12-21 on the external drive.
+Fresh clone of second_computer/generator.bundle; new Python 3.13 environments from the lock files; minimal environment (env -i).
+Generator commit: ef176d1114ded3f76e7e8942bb2f8bbbab6c5024
+2026-12-21T04:46:31Z
+ef176d1114ded3f76e7e8942bb2f8bbbab6c5024
+2026-12-21T04:47:34Z
+675d855b329d92e5 ok {'bytes': 41, 'content_only': 0, 'different': 0, 'missing': 0}
+146822d924b92351 ok {'bytes': 41, 'content_only': 0, 'different': 0, 'missing': 0}
+817a93f984b8d58c ok {'bytes': 41, 'content_only': 0, 'different': 0, 'missing': 0}
+8f45897e29be6fb4 ok {'bytes': 41, 'content_only': 0, 'different': 0, 'missing': 0}
+ae5a248cbaa172a9 ok {'bytes': 41, 'content_only': 0, 'different': 0, 'missing': 0}
+3994c8c959ef4616 ok {'bytes': 41, 'content_only': 0, 'different': 0, 'missing': 0}
+8112e8a39dec6359 ok {'bytes': 41, 'content_only': 0, 'different': 0, 'missing': 0}
+6f84a6b5f273f6d6 ok {'bytes': 41, 'content_only': 0, 'different': 0, 'missing': 0}
+bf06bf1da20669d3 ok {'bytes': 41, 'content_only': 0, 'different': 0, 'missing': 0}
+5bae741193dbd2f5 ok {'bytes': 41, 'content_only': 0, 'different': 0, 'missing': 0}
+IDENTICAL | please send back fleetcan-clean-repro-2026-12-21/RESULT.json
+real	25m23.101s
+user	42m32.334s
+sys	0m35.448s
+2026-12-21T05:12:57Z
+PASS: every check
+real	1m42.005s
+user	1m3.552s
+sys	0m2.881s
+comprehensive_TL: 42347 vehicle seconds, 435 under attack
+lightweight: 119425 vehicle seconds, 2492 under attack
+metric                                                                   AUROC  false alarms per 1000  recall
+task fleet            test                       method                                                      
+A    comprehensive_TL T1 same distribution       gradient boosting       0.989                  0.000   0.789
+                                                 isolation forest        0.989                  1.659   0.775
+                                                 known-ID list alone     0.674                  5.924   0.338
+                                                 logistic regression     0.986                  3.436   0.930
+                                                 random forest           0.979                  0.829   0.958
+                                                 timing alone            0.986                  0.118   0.775
+                                                 timing and new-ID rule  1.000                  4.265   0.986
+                      T1 to T4 together          gradient boosting       0.996                  0.000   0.926
+                                                 isolation forest        0.995                  1.388   0.921
+                                                 known-ID list alone     0.560                  4.628   0.119
+                                                 logistic regression     0.972                  2.869   0.649
+                                                 random forest           0.992                  0.833   0.985
+                                                 timing alone            0.996                  0.093   0.921
+                                                 timing and new-ID rule  1.000                  3.332   0.995
+                      T3 new roads               gradient boosting       1.000                  0.000   1.000
+                                                 isolation forest        1.000                  0.423   1.000
+                                                 known-ID list alone     0.500                  0.000   0.000
+                                                 logistic regression     0.971                  0.846   0.496
+                                                 random forest           1.000                  0.846   1.000
+                                                 timing alone            1.000                  0.000   1.000
+                                                 timing and new-ID rule  1.000                  0.000   1.000
+     lightweight      T1 same distribution       gradient boosting       0.997                  0.870   0.761
+                                                 isolation forest        0.872                  1.648   0.313
+                                                 known-ID list alone     0.863                  3.342   0.728
+                                                 logistic regression     0.968                  2.609   0.549
+                                                 random forest           0.999                  1.556   0.978
+                                                 timing alone            0.657                  1.465   0.302
+                                                 timing and new-ID rule  0.998                  2.930   0.838
+                      T1 to T4 together          gradient boosting       0.974                  3.580   0.757
+                                                 isolation forest        0.890                  1.126   0.319
+                                                 known-ID list alone     0.779                 10.253   0.568
+                                                 logistic regression     0.954                  6.152   0.661
+                                                 random forest           0.980                  6.690   0.914
+                                                 timing alone            0.708                  1.177   0.406
+                                                 timing and new-ID rule  0.974                  8.622   0.855
+                      T2 all vehicles            gradient boosting       0.996                  0.542   0.825
+                                                 isolation forest        0.997                  1.516   0.450
+                                                 known-ID list alone     0.500                  0.650   0.000
+                                                 logistic regression     0.999                  1.625   0.994
+                                                 random forest           1.000                  0.650   0.813
+                                                 timing alone            0.999                  1.625   0.982
+                                                 timing and new-ID rule  0.999                  0.542   0.959
+                      T2 new models only         gradient boosting       0.990                  3.207   0.597
+                                                 isolation forest        0.995                  6.414   0.736
+                                                 known-ID list alone     0.498                  3.849   0.000
+                                                 logistic regression     0.997                  9.622   0.986
+                                                 random forest           0.998                  3.849   0.597
+                                                 timing alone            0.996                  3.849   0.986
+                                                 timing and new-ID rule  0.996                  3.207   0.958
+                      T3 new roads               gradient boosting       0.925                  5.305   0.724
+                                                 isolation forest        0.852                  0.692   0.224
+                                                 known-ID list alone     0.804                 17.377   0.628
+                                                 logistic regression     0.916                  7.843   0.612
+                                                 random forest           0.937                  9.303   0.796
+                                                 timing alone            0.610                  0.461   0.224
+                                                 timing and new-ID rule  0.914                 13.994   0.816
+                      T4 new attack combinations gradient boosting       0.911                  7.787   0.714
+                                                 isolation forest        0.921                  0.519   0.324
+                                                 known-ID list alone     0.678                 19.791   0.374
+                                                 logistic regression     0.904                 12.459   0.868
+                                                 random forest           0.931                 15.379   0.868
+                                                 timing alone            0.752                  1.103   0.495
+                                                 timing and new-ID rule  0.928                 17.001   0.868
+B    all              independent twins          closeness of starts     0.802                    NaN     NaN
+                      look-alike groups          closeness of starts     0.902                    NaN     NaN
+935 of 935 numbers agree to three decimals
+real	1m50.272s
+user	1m41.923s
+sys	0m16.231s
+2026-12-21T05:16:59Z
+
+== RESULT.json
+{
+ "verdict": "IDENTICAL",
+ "sessions": 10,
+ "files": {
+  "bytes": 410,
+  "content_only": 0,
+  "different": 0,
+  "missing": 0
+ },
+ "problems": [],
+ "generator_commit": "ef176d1114ded3f76e7e8942bb2f8bbbab6c5024",
+ "generator_changed": false,
+ "system": "Darwin 25.6.0 arm64",
+ "python": "3.13.5",
+ "versions": {
+  "numpy": "2.5.4",
+  "pandas": "2.3.3",
+  "pyarrow": "21.0.0",
+  "eclipse-sumo": "1.28.0",
+  "cantools": "40.7.1"
+ }
+}
+== package examples, data dictionary, loading (new environment from sample/tools/requirements.txt)
+README python examples 1
+ example 1 ok
+dictionary entries 112 | found in files 112
+ truth sessions 46 rows
+ truth vehicles 920 rows
+ truth attacks 147 rows
+ truth campaigns 20 rows
+ truth lookalike_sets 11 rows
+ truth benign_events 357 rows
+sessions loaded 46 frames 84427991
+RESULT PASS

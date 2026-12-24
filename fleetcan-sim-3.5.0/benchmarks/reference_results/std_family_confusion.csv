@@ -1,0 +1,41 @@
+truth,normal,flooding,fuzzy,malfunction,replay,set,cars,method
+normal,887831,644,1883,1039,29,standard,lightweight,random forest
+flooding,7,2590,419,767,4,standard,lightweight,random forest
+fuzzy,2,213,3704,465,3,standard,lightweight,random forest
+malfunction,1290,0,140,2039,222,standard,lightweight,random forest
+replay,28,0,16,48,4179,standard,lightweight,random forest
+normal,888492,609,2136,181,8,standard,lightweight,XGBoost
+flooding,3,2504,605,675,0,standard,lightweight,XGBoost
+fuzzy,2,92,3939,353,1,standard,lightweight,XGBoost
+malfunction,1283,2,134,2031,241,standard,lightweight,XGBoost
+replay,20,15,57,84,4095,standard,lightweight,XGBoost
+normal,252012,196,0,0,0,standard,comprehensive_TL,random forest
+flooding,2,1453,248,403,6,standard,comprehensive_TL,random forest
+fuzzy,8,247,1372,2,1,standard,comprehensive_TL,random forest
+malfunction,114,0,0,731,68,standard,comprehensive_TL,random forest
+replay,14,0,0,194,1511,standard,comprehensive_TL,random forest
+normal,252201,0,0,7,0,standard,comprehensive_TL,XGBoost
+flooding,4,1659,248,199,2,standard,comprehensive_TL,XGBoost
+fuzzy,9,195,1426,0,0,standard,comprehensive_TL,XGBoost
+malfunction,116,11,1,669,116,standard,comprehensive_TL,XGBoost
+replay,15,1,0,204,1499,standard,comprehensive_TL,XGBoost
+normal,304352,54,257,434,4,hard_attack,lightweight,random forest
+flooding,0,97,0,3,2,hard_attack,lightweight,random forest
+fuzzy,0,0,97,0,0,hard_attack,lightweight,random forest
+malfunction,4847,6,19,1635,245,hard_attack,lightweight,random forest
+replay,2,0,1,11,243,hard_attack,lightweight,random forest
+normal,304587,53,376,81,4,hard_attack,lightweight,XGBoost
+flooding,0,91,10,1,0,hard_attack,lightweight,XGBoost
+fuzzy,0,0,97,0,0,hard_attack,lightweight,XGBoost
+malfunction,4809,7,72,1619,245,hard_attack,lightweight,XGBoost
+replay,2,0,0,20,235,hard_attack,lightweight,XGBoost
+normal,67304,37,0,0,0,hard_attack,comprehensive_TL,random forest
+flooding,0,0,0,0,0,hard_attack,comprehensive_TL,random forest
+fuzzy,0,8,12,0,0,hard_attack,comprehensive_TL,random forest
+malfunction,1314,0,0,4,0,hard_attack,comprehensive_TL,random forest
+replay,1,0,0,6,62,hard_attack,comprehensive_TL,random forest
+normal,67340,0,0,1,0,hard_attack,comprehensive_TL,XGBoost
+flooding,0,0,0,0,0,hard_attack,comprehensive_TL,XGBoost
+fuzzy,0,12,8,0,0,hard_attack,comprehensive_TL,XGBoost
+malfunction,1314,0,0,4,0,hard_attack,comprehensive_TL,XGBoost
+replay,1,0,0,2,66,hard_attack,comprehensive_TL,XGBoost

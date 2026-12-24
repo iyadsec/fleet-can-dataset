@@ -1,0 +1,152 @@
+mobility:
+  value:
+    params:
+      accel: 1.95
+      decel: 2.452
+      tau: 1.419
+    driver_cv:
+      accel: 0.201
+      decel: 0.169
+      tau: 0.2
+      sigma: 0.2
+    mobility_step_s: 0.1
+    car_follow_model: IDM
+    fixed: {}
+    heading_smooth_s: 0.6
+    warmup_s: 60
+    emergency_decel: 6
+    speed_drift:
+      sd_log: 0.02
+      tau_s: 20.0
+    slowdowns:
+      per_min: 3.81
+      depth: 0.183
+      length_s: 8.0
+      below_limit_kmh: 60
+    turning:
+      radius_m: 5.0
+      lateral_mps2: 7.0
+  basis: fitted
+  source: 'Stage 3A selection (Amendments 5 to 7), then Stage 3B, Amendment 10, candidate K1 setting 13 (stage3b/evidence/b1_*): slowdowns only where the limit is
+    below 60 km/h; slowdown and speed variation refitted on the same 18 calibration platforms. emergency_decel, warmup_s: design. turning: minimum turning radius
+    of ordinary cars, assumed 5 m'
+route:
+  value:
+    method: network_walk_v1
+    turn_weight: 0.23
+    background_per_km: 0.0
+  basis: fitted
+  source: same selection
+network_signals:
+  value:
+    share: 0.6
+    type: static
+    cycle_s: 90
+    all_way_stops: 0.0
+    round_corners: true
+  basis: fitted
+  source: 'same selection: two signal shares, three shares of all-way stops, two cycle lengths. Geometry, limits and curves: assumed (scripts/v32_networks.py)'
+engine:
+  value:
+    CHRYSLER_PACIFICA_2019_HYBRID:
+      transmission: cvt
+      engine_speed:
+        c0: 1077.8
+        per_kmh: 0.0
+        per_pedal: 27.38
+        min_shift_gap_s: 1.5
+        load_sd_rpm: 326.4
+      idle_rpm: 1104
+    FORD_F_150_MK14:
+      transmission: stepped
+      engine_speed:
+        c0: 1038.8
+        per_kmh: 2.67
+        per_pedal: 10.26
+        min_shift_gap_s: 1.5
+        load_sd_rpm: 136.3
+      idle_rpm: 532
+    HONDA_ACCORD:
+      transmission: cvt
+      engine_speed:
+        c0: 958.0
+        per_kmh: 9.2
+        per_pedal: 13.62
+        min_shift_gap_s: 1.5
+        load_sd_rpm: 383.0
+      idle_rpm: 713
+    HONDA_CIVIC_BOSCH:
+      transmission: cvt
+      engine_speed:
+        c0: 955.7
+        per_kmh: 4.06
+        per_pedal: 24.41
+        min_shift_gap_s: 1.5
+        load_sd_rpm: 220.6
+      idle_rpm: 714
+    HYUNDAI_PALISADE:
+      transmission: stepped
+      engine_speed:
+        c0: 887.7
+        per_kmh: 4.02
+        per_pedal: 13.64
+        min_shift_gap_s: 1.5
+        load_sd_rpm: 31.0
+      idle_rpm: 679
+    HYUNDAI_SONATA:
+      transmission: stepped
+      engine_speed:
+        c0: 1294.6
+        per_kmh: 1.3
+        per_pedal: 5.34
+        min_shift_gap_s: 1.5
+        load_sd_rpm: 45.4
+      idle_rpm: 731
+    TOYOTA_COROLLA_TSS2:
+      transmission: cvt
+      engine_speed:
+        c0: 1054.5
+        per_kmh: 5.34
+        per_pedal: 17.27
+        min_shift_gap_s: 1.5
+        load_sd_rpm: 518.3
+      idle_rpm: 654
+  basis: fitted
+  source: 'evidence/e1_engine.txt: real speed and pedal traces of each style platform. Gearbox type: public vehicle specifications'
+group_law:
+  value:
+    intensity_same: 0.5
+    duration_law_same: 0.5
+    stream_same_given_same_recipe: 0.5
+    member_pattern: 0.31
+    joint_size: 0.24
+    unrelated_attack: 0.3
+    equal_run_time: 0.1
+    fleet_event: 0.25
+    sizes:
+    - 2
+    - 3
+    - 5
+    - 10
+    - 20
+    - 50
+  basis: assumed
+  source: one law for campaigns and for look-alike groups, so the values cannot separate them; true shares are unknown. member_pattern equals the share of S6 among
+    campaign-only sessions
+split:
+  value:
+    held_out_families:
+    - profile_E
+    - profile_H
+    held_out_networks:
+    - U3_mixed_town.net.xml
+    - U5_outskirts.net.xml
+    held_out_combinations:
+    - - flooding
+      - tree
+    - - replay
+      - waves
+    - - malfunction
+      - chain
+  basis: design
+  source: families and combinations as in 3.1; one town and one rural network held out

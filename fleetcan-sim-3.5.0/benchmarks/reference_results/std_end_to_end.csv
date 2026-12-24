@@ -1,0 +1,10 @@
+detector,tau_s,sessions,campaign_sessions,campaigns_found,found_lo,found_hi,other_sessions,other_sessions_with_campaign_alarm,fa_lo,fa_hi,session_hours_other,harmless_fleet_events,events_with_false_campaign,ev_lo,ev_hi
+timing and new-ID rule,1,T1 to T4,65,0.661538,0.545421,0.772727,54,0.240741,0.12958,0.354167,3.16423,34,0.0588235,0,0.147059
+timing and new-ID rule,1,T5 coordinated,22,0.636364,0.454545,0.818182,0,,,,0,6,0,0,0.459258
+timing and new-ID rule,1,T5 independent,0,,,,22,0.409091,0.226136,0.636364,1.17184,6,0.166667,0,0.5
+random forest,5,T1 to T4,65,0.784615,0.681818,0.878801,54,0.518519,0.388861,0.647086,3.16423,34,0.264706,0.121933,0.411765
+random forest,5,T5 coordinated,22,0.818182,0.636364,0.954545,0,,,,0,6,0.666667,0.2,1
+random forest,5,T5 independent,0,,,,22,0.681818,0.5,0.863636,1.17184,6,0.5,0,1
+XGBoost,5,T1 to T4,65,0.8,0.694915,0.884677,54,0.5,0.374939,0.62963,3.16423,34,0.294118,0.142857,0.454545
+XGBoost,5,T5 coordinated,22,0.818182,0.636364,0.954545,0,,,,0,6,0.5,0,1
+XGBoost,5,T5 independent,0,,,,22,0.681818,0.5,0.863636,1.17184,6,0.333333,0,0.7525

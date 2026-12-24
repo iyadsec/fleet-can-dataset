@@ -1,0 +1,28 @@
+found  H changed file | H README.md changed
+found  H extra file | H file list differs: ['ground_truth/x.txt']
+found  M1 internal vehicle name | M1 ground_truth/attacks.csv: 'vehicle_0012'
+found  M1 home folder | M1 VERSION.json: '/Users/'
+found  M2 vehicle without prefix | M2 operator_metadata/vehicle_profiles.csv.vehicle: '094f7a2c7cbf'
+found  M2 unknown vehicle in events | M2 benign_events: unknown vehicle
+found  M3 undescribed column | M3 ground_truth/vehicles.csv: columns differ from the dictionary
+found  M3 table without header | M3 ground_truth/campaigns.csv: columns differ from the dictionary
+found  M4 one attack frame called benign | M4 a_8d4c88bac24f: status observed/211, frames show observed/210
+found  M4 one normal frame called attack | M4 a_8d4c88bac24f: not as in attacks.csv
+found  M4 label row missing | M4 s_00d0328a607ce671: frames and labels do not match
+found  M4 time runs backwards | M4 s_00d0328a607ce671: time runs backwards
+found  M4 wrong status | M4 a_8d4c88bac24f: status launched_unobserved/211, frames show observed/211
+found  M5 half a pair missing | M5 pair p_000000000000 is incomplete or unequal
+found  M5 wrong member count | M5 c_ab6745541f5b: members 19, attacks.csv shows 2
+found  M5 campaign attack marked independent | M5 coordinated and campaign disagree
+found  M6 flooding: wrong mode | M6 a_2c661749b650: mode 'unused', parameters say 'own_target'
+found  M6 flooding: zero called own_highest | M6 a_bd8da343d30c: mode 'own_highest', parameters say 'zero'
+found  M6 fuzzy: wrong mode | M6 a_612314493b97: mode 'payload', parameters say 'id'
+found  M6 malfunction: wrong mode | M6 a_075bd52a97f2: mode 'inject', parameters say 'replace'
+found  M6 mode missing | M6 a_8d4c88bac24f: mode '', parameters say 'unused'
+found  L1 same car in two splits | L1 car B_trainA036 occurs in several splits
+found  L1 same seed in two splits | L1 seed 1 occurs in several splits
+found  L1 specific recipe in two splits | L1 specific recipe Cf6f390a2e9d occurs in several splits
+found  L1 attack in benign split | L1 s_08b83c05223a6cce: attack in a benign-only split
+found  L2 payload sequence in training and test | L2 attack payload sequence shared by ['T3', 'trainA']
+MISSED L3 name reveals role | nothing reported
+26 of 27 planted faults found

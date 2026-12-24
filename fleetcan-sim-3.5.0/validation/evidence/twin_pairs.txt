@@ -1,0 +1,5 @@
+pairs 56 whole 56 | all checks hold in 56 | unattacked vehicles compared 2658 identical 2658
+Empty DataFrame
+Columns: [pair, a, b, N, fields, clocks, anomalies, roles, attacked, unattacked, identical, different, ok]
+Index: []
+$PY -B v2_twins.py $F/release ../$V/twins.csv 6  4.75s user 0.84s system 12% cpu 45.398 total

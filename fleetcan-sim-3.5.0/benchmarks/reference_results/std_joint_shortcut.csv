@@ -1,0 +1,12 @@
+cue,AUROC,lo,hi,pairs,passes
+all cues together,0.502073,0.462683,0.542586,56,True
+k,0.499681,0.497608,0.5,56,True
+recipe,0.499841,0.498565,0.5,56,True
+dur,0.497927,0.481027,0.518025,56,True
+dur_mean,0.505102,0.496652,0.515948,56,True
+repeated,0.5,0.5,0.5,56,True
+ratio,0.497608,0.49027,0.502073,56,True
+frames,0.500478,0.488198,0.514991,56,True
+dropped,0.500159,0.5,0.501435,56,True
+events,0.5,0.5,0.5,56,True
+length,0.5,0.5,0.5,56,True

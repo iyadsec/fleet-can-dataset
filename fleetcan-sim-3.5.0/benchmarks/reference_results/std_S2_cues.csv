@@ -1,0 +1,31 @@
+comparison,AUROC,lo,hi,campaign_pairs,other_pairs,campaign_sessions,other_sessions,resampled,cue,family
+"T1 to T4, look-alike sets",0.728383,0.344751,0.876337,2557,1984,65,36,session,same recipe,all
+"T1 to T4, look-alike sets",0.517981,0.449906,0.702623,303,261,21,14,session,same recipe,flooding
+"T1 to T4, look-alike sets",0.501,0.218606,0.730737,379,326,18,12,session,same recipe,fuzzy
+"T1 to T4, look-alike sets",0.0859352,0.0204296,0.52077,281,203,12,6,session,same recipe,malfunction
+"T1 to T4, look-alike sets",0.942806,0.578543,0.996833,1594,1194,14,4,session,same recipe,replay
+"T1 to T4, look-alike sets",0.649258,0.467719,0.933985,2557,1984,65,36,session,start times close,all
+"T1 to T4, look-alike sets",0.932489,0.754866,0.975429,303,261,21,14,session,start times close,flooding
+"T1 to T4, look-alike sets",0.860482,0.681417,0.943845,379,326,18,12,session,start times close,fuzzy
+"T1 to T4, look-alike sets",0.895114,0.628141,0.957194,281,203,12,6,session,start times close,malfunction
+"T1 to T4, look-alike sets",0.514292,0.189499,0.942275,1594,1194,14,4,session,start times close,replay
+"T1 to T4, look-alike sets",0.649921,0.514316,0.691918,2557,1984,65,36,session,durations close,all
+"T1 to T4, look-alike sets",0.559349,0.384228,0.679953,303,261,21,14,session,durations close,flooding
+"T1 to T4, look-alike sets",0.614185,0.37796,0.763651,379,326,18,12,session,durations close,fuzzy
+"T1 to T4, look-alike sets",0.694318,0.425582,0.755378,281,203,12,6,session,durations close,malfunction
+"T1 to T4, look-alike sets",0.670226,0.228633,0.708933,1594,1194,14,4,session,durations close,replay
+T5 twins,0.5,0.5,0.5,4398,4398,22,22,pair,same recipe,all
+T5 twins,0.5,0.5,0.5,1317,1317,5,5,pair,same recipe,flooding
+T5 twins,0.5,0.5,0.5,394,394,5,5,pair,same recipe,fuzzy
+T5 twins,0.5,0.5,0.5,2474,2474,6,6,pair,same recipe,malfunction
+T5 twins,0.5,0.5,0.5,213,213,6,6,pair,same recipe,replay
+T5 twins,0.921247,0.785291,0.952269,4398,4398,22,22,pair,start times close,all
+T5 twins,0.939331,0.862181,0.991213,1317,1317,5,5,pair,start times close,flooding
+T5 twins,0.943776,0.90626,0.979397,394,394,5,5,pair,start times close,fuzzy
+T5 twins,0.950725,0.880816,0.9551,2474,2474,6,6,pair,start times close,malfunction
+T5 twins,0.460579,0.41072,1,213,213,6,6,pair,start times close,replay
+T5 twins,0.499246,0.495152,0.500023,4398,4398,22,22,pair,durations close,all
+T5 twins,0.500003,0.499167,0.500173,1317,1317,5,5,pair,durations close,flooding
+T5 twins,0.500039,0.49537,0.502378,394,394,5,5,pair,durations close,fuzzy
+T5 twins,0.500001,0.499999,0.503673,2474,2474,6,6,pair,durations close,malfunction
+T5 twins,0.483568,0.388946,0.5,213,213,6,6,pair,durations close,replay

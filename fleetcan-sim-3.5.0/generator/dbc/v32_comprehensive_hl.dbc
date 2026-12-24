@@ -1,0 +1,363 @@
+VERSION ""
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: BODY BRAKE CLUSTER ENGINE GATEWAY STEERING
+
+
+BO_ 183 HL_M000: 3 BODY
+ SG_ HL_M000_Counter : 20|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M000_Checksum : 16|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M000_K0 : 0|16@1+ (1,0) [0|65535] "" Vector__XXX
+
+BO_ 193 HL_M001: 8 ENGINE
+ SG_ HL_M001_Counter : 60|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M001_Checksum : 56|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M001_K0 : 34|22@1+ (1,0) [0|4194303] "" Vector__XXX
+ SG_ HL_M001_X0 : 26|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ HL_M001_engine_torque_nm : 14|12@1+ (0.25,0) [0.0|1023.75] "" Vector__XXX
+ SG_ HL_M001_engine_rpm : 0|14@1+ (0.5,0) [0.0|8191.5] "" Vector__XXX
+
+BO_ 233 HL_M002: 5 CLUSTER
+ SG_ HL_M002_Counter : 36|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M002_Checksum : 32|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M002_K0 : 16|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HL_M002_steering_angle_deg : 0|16@1- (0.1,0) [-3276.8|3276.7000000000003] "" Vector__XXX
+
+BO_ 241 HL_M003: 8 GATEWAY
+ SG_ HL_M003_Counter : 60|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M003_Checksum : 56|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M003_K0 : 44|12@1+ (1,0) [0|4095] "" Vector__XXX
+ SG_ HL_M003_X1 : 36|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ HL_M003_X0 : 20|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HL_M003_engine_torque_nm : 8|12@1+ (0.25,0) [0.0|1023.75] "" Vector__XXX
+ SG_ HL_M003_pedal_pct : 0|8@1+ (0.4,0) [0.0|102.0] "" Vector__XXX
+
+BO_ 253 HL_M004: 8 GATEWAY
+ SG_ HL_M004_Counter : 60|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M004_Checksum : 56|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M004_K0 : 51|5@1+ (1,0) [0|31] "" Vector__XXX
+ SG_ HL_M004_X1 : 44|7@1+ (1,0) [0|127] "" Vector__XXX
+ SG_ HL_M004_X0 : 28|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HL_M004_yaw_rate_dps : 16|12@1- (0.05,0) [-102.4|102.35000000000001] "" Vector__XXX
+ SG_ HL_M004_speed_kmh : 0|16@1+ (0.01,0) [0.0|655.35] "" Vector__XXX
+
+BO_ 265 HL_M005: 8 STEERING
+ SG_ HL_M005_Counter : 60|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M005_Checksum : 56|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M005_K0 : 46|10@1+ (1,0) [0|1023] "" Vector__XXX
+ SG_ HL_M005_X1 : 36|10@1+ (1,0) [0|1023] "" Vector__XXX
+ SG_ HL_M005_X0 : 20|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HL_M005_lat_accel_mps2 : 10|10@1- (0.02,0) [-10.24|10.22] "" Vector__XXX
+ SG_ HL_M005_accel_mps2 : 0|10@1- (0.02,0) [-10.24|10.22] "" Vector__XXX
+
+BO_ 269 HL_M006: 8 ENGINE
+ SG_ HL_M006_Counter : 60|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M006_Checksum : 56|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M006_K0 : 24|32@1+ (1,0) [0|4294967295] "" Vector__XXX
+ SG_ HL_M006_X0 : 13|11@1+ (1,0) [0|2047] "" Vector__XXX
+ SG_ HL_M006_brake_decel_mps2 : 1|12@1+ (0.01,0) [0.0|40.95] "" Vector__XXX
+ SG_ HL_M006_brake_active : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 294 HL_M007: 7 GATEWAY
+ SG_ HL_M007_Counter : 52|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M007_Checksum : 48|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M007_K0 : 35|13@1+ (1,0) [0|8191] "" Vector__XXX
+ SG_ HL_M007_X1 : 32|3@1+ (1,0) [0|7] "" Vector__XXX
+ SG_ HL_M007_X0 : 16|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HL_M007_speed_kmh : 0|16@1+ (0.01,0) [0.0|655.35] "" Vector__XXX
+
+BO_ 337 HL_M008: 8 BODY
+ SG_ HL_M008_Counter : 60|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M008_Checksum : 56|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M008_K1 : 47|9@1+ (1,0) [0|511] "" Vector__XXX
+ SG_ HL_M008_K0 : 15|32@1+ (1,0) [0|4294967295] "" Vector__XXX
+ SG_ HL_M008_X0 : 4|11@1+ (1,0) [0|2047] "" Vector__XXX
+ SG_ HL_M008_gear : 0|4@1+ (1,0) [0|15] "" Vector__XXX
+
+BO_ 340 HL_M009: 8 GATEWAY
+ SG_ HL_M009_Counter : 60|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M009_Checksum : 56|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M009_K1 : 40|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HL_M009_K0 : 8|32@1+ (1,0) [0|4294967295] "" Vector__XXX
+ SG_ HL_M009_X0 : 4|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M009_lamp_phase : 2|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M009_turn_signal : 0|2@1+ (1,0) [0|3] "" Vector__XXX
+
+BO_ 382 HL_M010: 3 CLUSTER
+ SG_ HL_M010_Counter : 20|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M010_Checksum : 16|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M010_K0 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ HL_M010_throttle_pct : 0|8@1+ (0.4,0) [0.0|102.0] "" Vector__XXX
+
+BO_ 429 HL_M011: 8 ENGINE
+ SG_ HL_M011_Counter : 60|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M011_Checksum : 56|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M011_K1 : 32|24@1+ (1,0) [0|16777215] "" Vector__XXX
+ SG_ HL_M011_K0 : 0|32@1+ (1,0) [0|4294967295] "" Vector__XXX
+
+BO_ 436 HL_M012: 7 BRAKE
+ SG_ HL_M012_Counter : 52|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M012_Checksum : 48|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M012_K1 : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HL_M012_K0 : 0|32@1+ (1,0) [0|4294967295] "" Vector__XXX
+
+BO_ 505 HL_M013: 5 ENGINE
+ SG_ HL_M013_Counter : 36|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M013_Checksum : 32|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M013_X1 : 16|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HL_M013_X0 : 0|16@1+ (1,0) [0|65535] "" Vector__XXX
+
+BO_ 594 HL_M014: 8 GATEWAY
+ SG_ HL_M014_Counter : 60|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M014_Checksum : 56|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M014_K1 : 32|24@1+ (1,0) [0|16777215] "" Vector__XXX
+ SG_ HL_M014_K0 : 0|32@1+ (1,0) [0|4294967295] "" Vector__XXX
+
+BO_ 595 HL_M015: 8 BRAKE
+ SG_ HL_M015_X0 : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HL_M015_wheel_rl : 32|16@1+ (0.01,0) [0.0|655.35] "" Vector__XXX
+ SG_ HL_M015_wheel_fr : 16|16@1+ (0.01,0) [0.0|655.35] "" Vector__XXX
+ SG_ HL_M015_wheel_fl : 0|16@1+ (0.01,0) [0.0|655.35] "" Vector__XXX
+
+BO_ 649 HL_M016: 2 BRAKE
+ SG_ HL_M016_Counter : 12|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M016_Checksum : 8|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M016_K0 : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 656 HL_M017: 7 BODY
+ SG_ HL_M017_Counter : 52|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M017_Checksum : 48|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M017_K0 : 16|32@1+ (1,0) [0|4294967295] "" Vector__XXX
+ SG_ HL_M017_speed_kmh : 0|16@1+ (0.01,0) [0.0|655.35] "" Vector__XXX
+
+BO_ 693 HL_M018: 8 ENGINE
+ SG_ HL_M018_Counter : 60|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M018_Checksum : 56|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M018_K0 : 28|28@1+ (1,0) [0|268435455] "" Vector__XXX
+ SG_ HL_M018_X0 : 12|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HL_M018_gear : 8|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M018_throttle_pct : 0|8@1+ (0.4,0) [0.0|102.0] "" Vector__XXX
+
+BO_ 778 HL_M019: 8 BRAKE
+ SG_ HL_M019_Counter : 60|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M019_Checksum : 56|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M019_K1 : 54|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M019_K0 : 22|32@1+ (1,0) [0|4294967295] "" Vector__XXX
+ SG_ HL_M019_X1 : 19|3@1+ (1,0) [0|7] "" Vector__XXX
+ SG_ HL_M019_X0 : 3|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HL_M019_belt : 2|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ HL_M019_door_locked : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ HL_M019_brake_active : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 786 HL_M020: 8 BRAKE
+ SG_ HL_M020_Counter : 60|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M020_Checksum : 56|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M020_K0 : 32|24@1+ (1,0) [0|16777215] "" Vector__XXX
+ SG_ HL_M020_X1 : 28|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M020_X0 : 12|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HL_M020_yaw_rate_dps : 0|12@1- (0.05,0) [-102.4|102.35000000000001] "" Vector__XXX
+
+BO_ 823 HL_M022: 8 GATEWAY
+ SG_ HL_M022_Counter : 60|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M022_Checksum : 56|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M022_K1 : 32|24@1+ (1,0) [0|16777215] "" Vector__XXX
+ SG_ HL_M022_K0 : 0|32@1+ (1,0) [0|4294967295] "" Vector__XXX
+
+BO_ 858 HL_M023: 8 BRAKE
+ SG_ HL_M023_Counter : 60|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M023_Checksum : 56|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M023_K1 : 32|24@1+ (1,0) [0|16777215] "" Vector__XXX
+ SG_ HL_M023_K0 : 0|32@1+ (1,0) [0|4294967295] "" Vector__XXX
+
+BO_ 862 HL_M024: 6 ENGINE
+ SG_ HL_M024_Counter : 44|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M024_Checksum : 40|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M024_K1 : 34|6@1+ (1,0) [0|63] "" Vector__XXX
+ SG_ HL_M024_K0 : 2|32@1+ (1,0) [0|4294967295] "" Vector__XXX
+ SG_ HL_M024_wiper : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ HL_M024_headlight : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 870 HL_M025: 8 BODY
+ SG_ HL_M025_Counter : 60|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M025_Checksum : 56|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M025_K0 : 33|23@1+ (1,0) [0|8388607] "" Vector__XXX
+ SG_ HL_M025_X2 : 32|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ HL_M025_X1 : 16|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HL_M025_X0 : 0|16@1+ (1,0) [0|65535] "" Vector__XXX
+
+BO_ 892 HL_M026: 4 STEERING
+ SG_ HL_M026_Counter : 28|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M026_Checksum : 24|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M026_K0 : 0|24@1+ (1,0) [0|16777215] "" Vector__XXX
+
+BO_ 903 HL_M027: 7 CLUSTER
+ SG_ HL_M027_Counter : 52|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M027_Checksum : 48|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M027_K1 : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HL_M027_K0 : 0|32@1+ (1,0) [0|4294967295] "" Vector__XXX
+
+BO_ 933 HL_M028: 8 BRAKE
+ SG_ HL_M028_Counter : 60|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M028_Checksum : 56|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M028_K0 : 46|10@1+ (1,0) [0|1023] "" Vector__XXX
+ SG_ HL_M028_X1 : 32|14@1+ (1,0) [0|16383] "" Vector__XXX
+ SG_ HL_M028_X0 : 16|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HL_M028_battery_v : 8|8@1+ (0.1,0) [0.0|25.5] "" Vector__XXX
+ SG_ HL_M028_coolant_temp_c : 0|8@1+ (1,-40) [-40|215] "" Vector__XXX
+
+BO_ 968 HL_M029: 8 BODY
+ SG_ HL_M029_Counter : 60|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M029_Checksum : 56|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M029_K1 : 32|24@1+ (1,0) [0|16777215] "" Vector__XXX
+ SG_ HL_M029_K0 : 0|32@1+ (1,0) [0|4294967295] "" Vector__XXX
+
+BO_ 992 HL_M030: 8 STEERING
+ SG_ HL_M030_Counter : 60|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M030_Checksum : 56|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M030_K1 : 32|24@1+ (1,0) [0|16777215] "" Vector__XXX
+ SG_ HL_M030_K0 : 0|32@1+ (1,0) [0|4294967295] "" Vector__XXX
+
+BO_ 1000 HL_M032: 8 GATEWAY
+ SG_ HL_M032_Counter : 60|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M032_Checksum : 56|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M032_K0 : 33|23@1+ (1,0) [0|8388607] "" Vector__XXX
+ SG_ HL_M032_X1 : 24|9@1+ (1,0) [0|511] "" Vector__XXX
+ SG_ HL_M032_X0 : 8|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HL_M032_fuel_pct : 0|8@1+ (0.5,0) [0.0|127.5] "" Vector__XXX
+
+BO_ 1001 HL_M033: 8 ENGINE
+ SG_ HL_M033_Counter : 60|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M033_Checksum : 56|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M033_K1 : 55|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ HL_M033_K0 : 23|32@1+ (1,0) [0|4294967295] "" Vector__XXX
+ SG_ HL_M033_X0 : 9|14@1+ (1,0) [0|16383] "" Vector__XXX
+ SG_ HL_M033_cabin_temp_c : 3|6@1+ (0.5,0) [0.0|31.5] "" Vector__XXX
+ SG_ HL_M033_fan_level : 0|3@1+ (1,0) [0|7] "" Vector__XXX
+
+BO_ 1011 HL_M034: 8 BRAKE
+ SG_ HL_M034_Counter : 60|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M034_Checksum : 56|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M034_K1 : 32|24@1+ (1,0) [0|16777215] "" Vector__XXX
+ SG_ HL_M034_K0 : 0|32@1+ (1,0) [0|4294967295] "" Vector__XXX
+
+BO_ 1036 HL_M035: 5 BRAKE
+ SG_ HL_M035_Counter : 36|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M035_Checksum : 32|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M035_K0 : 0|32@1+ (1,0) [0|4294967295] "" Vector__XXX
+
+BO_ 1074 HL_M036: 8 CLUSTER
+ SG_ HL_M036_Counter : 60|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M036_Checksum : 56|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M036_K1 : 32|24@1+ (1,0) [0|16777215] "" Vector__XXX
+ SG_ HL_M036_K0 : 0|32@1+ (1,0) [0|4294967295] "" Vector__XXX
+
+BO_ 1110 HL_M037: 8 STEERING
+ SG_ HL_M037_Counter : 60|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M037_Checksum : 56|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M037_K1 : 34|22@1+ (1,0) [0|4194303] "" Vector__XXX
+ SG_ HL_M037_K0 : 2|32@1+ (1,0) [0|4294967295] "" Vector__XXX
+ SG_ HL_M037_interior_light : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ HL_M037_door_open : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 1123 HL_M038: 8 STEERING
+ SG_ HL_M038_Counter : 60|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M038_Checksum : 56|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M038_K1 : 32|24@1+ (1,0) [0|16777215] "" Vector__XXX
+ SG_ HL_M038_K0 : 0|32@1+ (1,0) [0|4294967295] "" Vector__XXX
+
+BO_ 1154 HL_M040: 8 BRAKE
+ SG_ HL_M040_Counter : 60|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M040_Checksum : 56|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M040_K1 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ HL_M040_K0 : 16|32@1+ (1,0) [0|4294967295] "" Vector__XXX
+ SG_ HL_M040_X0 : 0|16@1+ (1,0) [0|65535] "" Vector__XXX
+
+BO_ 1165 HL_M041: 8 ENGINE
+ SG_ HL_M041_Counter : 60|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M041_Checksum : 56|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M041_K1 : 32|24@1+ (1,0) [0|16777215] "" Vector__XXX
+ SG_ HL_M041_K0 : 0|32@1+ (1,0) [0|4294967295] "" Vector__XXX
+
+BO_ 1179 HL_M042: 3 CLUSTER
+ SG_ HL_M042_Counter : 20|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M042_Checksum : 16|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M042_K0 : 0|16@1+ (1,0) [0|65535] "" Vector__XXX
+
+BO_ 1355 HL_M049: 8 GATEWAY
+ SG_ HL_M049_Counter : 60|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M049_Checksum : 56|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M049_K1 : 42|14@1+ (1,0) [0|16383] "" Vector__XXX
+ SG_ HL_M049_K0 : 10|32@1+ (1,0) [0|4294967295] "" Vector__XXX
+ SG_ HL_M049_X0 : 9|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ HL_M049_ambient_temp_c : 1|8@1+ (1,-40) [-40|215] "" Vector__XXX
+ SG_ HL_M049_park_brake : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 1518 HL_M051: 5 STEERING
+ SG_ HL_M051_Counter : 36|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M051_Checksum : 32|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M051_K0 : 0|32@1+ (1,0) [0|4294967295] "" Vector__XXX
+
+BO_ 1530 HL_M052: 5 BODY
+ SG_ HL_M052_Counter : 36|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M052_Checksum : 32|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M052_K0 : 0|32@1+ (1,0) [0|4294967295] "" Vector__XXX
+
+BO_ 1533 HL_M053: 5 GATEWAY
+ SG_ HL_M053_Counter : 36|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M053_Checksum : 32|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M053_K0 : 0|32@1+ (1,0) [0|4294967295] "" Vector__XXX
+
+BO_ 1550 HL_M054: 5 ENGINE
+ SG_ HL_M054_Counter : 36|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M054_Checksum : 32|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M054_K0 : 0|32@1+ (1,0) [0|4294967295] "" Vector__XXX
+
+BO_ 1551 HL_M055: 8 GATEWAY
+ SG_ HL_M055_Counter : 60|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HL_M055_Checksum : 56|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HL_M055_K1 : 32|24@1+ (1,0) [0|16777215] "" Vector__XXX
+ SG_ HL_M055_K0 : 0|32@1+ (1,0) [0|4294967295] "" Vector__XXX
+
+
+
+
+
+
+
+
+
+
+
+

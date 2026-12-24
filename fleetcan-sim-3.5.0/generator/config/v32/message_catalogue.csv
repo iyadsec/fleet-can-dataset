@@ -1,0 +1,140 @@
+profile,message,can_id,label,functions,period_ms,length,counter_bits,checksum,fitted_in_share_of_cars,meaning
+comprehensive_TL,TL_M000,0x0A2,simulated,steering_angle_deg yaw_rate_dps,20.0,8,0,,1.0,assumed
+comprehensive_TL,TL_M001,0x0B7,simulated,speed_kmh accel_mps2,10.0,8,0,,1.0,assumed
+comprehensive_TL,TL_M002,0x0BD,structure_only,,35.84,5,0,,0.33,none
+comprehensive_TL,TL_M003,0x0C6,structure_only,,12.04,8,0,,0.33,none
+comprehensive_TL,TL_M004,0x0D2,simulated,wheel_fl_kmh wheel_fr_kmh wheel_rl_kmh wheel_rr_kmh,10.0,8,0,,1.0,assumed
+comprehensive_TL,TL_M005,0x0DE,simulated,speed_kmh,20.0,8,0,sum8,1.0,assumed
+comprehensive_TL,TL_M006,0x0DF,simulated,throttle_pct,30.0,4,0,,0.67,assumed
+comprehensive_TL,TL_M007,0x0EE,simulated,engine_torque_nm,16.38,8,0,sum8,0.33,assumed
+comprehensive_TL,TL_M008,0x119,constant,,16.38,8,0,,0.33,none
+comprehensive_TL,TL_M009,0x120,constant,,50.0,6,0,,1.0,none
+comprehensive_TL,TL_M010,0x124,simulated,brake_active brake_decel_mps2,23.55,8,0,,1.0,assumed
+comprehensive_TL,TL_M011,0x129,simulated,pedal_pct throttle_pct,32.26,8,0,sum8,0.67,assumed
+comprehensive_TL,TL_M012,0x12C,simulated,engine_rpm engine_torque_nm pedal_pct,31.75,8,0,,1.0,assumed
+comprehensive_TL,TL_M013,0x149,structure_only,,31.745,8,0,,1.0,none
+comprehensive_TL,TL_M014,0x14D,constant,,30.0,4,0,,0.67,none
+comprehensive_TL,TL_M015,0x18B,structure_only,,30.0,8,0,,1.0,none
+comprehensive_TL,TL_M016,0x196,simulated,yaw_rate_dps,20.0,4,0,sum8,1.0,assumed
+comprehensive_TL,TL_M017,0x19B,structure_only,,24.09,7,0,,0.33,none
+comprehensive_TL,TL_M018,0x19C,structure_only,,30.0,6,0,,1.0,none
+comprehensive_TL,TL_M019,0x1A0,structure_only,,23.55,5,0,,0.33,none
+comprehensive_TL,TL_M020,0x1AC,simulated,accel_mps2 lat_accel_mps2 yaw_rate_dps,20.0,8,0,sum8,1.0,assumed
+comprehensive_TL,TL_M021,0x1DD,constant,,40.0,8,0,,1.0,none
+comprehensive_TL,TL_M023,0x20D,structure_only,,31.745,8,0,,0.67,none
+comprehensive_TL,TL_M024,0x21C,structure_only,,31.74,8,0,,0.33,none
+comprehensive_TL,TL_M025,0x225,constant,,299.4,8,0,,1.0,none
+comprehensive_TL,TL_M026,0x22B,constant,,1000.0,8,0,,1.0,none
+comprehensive_TL,TL_M027,0x242,constant,,1000.0,8,0,,1.0,none
+comprehensive_TL,TL_M028,0x254,simulated,speed_kmh gear,50.0,8,0,,1.0,assumed
+comprehensive_TL,TL_M029,0x271,constant,,50.0,2,0,,1.0,none
+comprehensive_TL,TL_M030,0x296,constant,,50.0,8,0,,1.0,none
+comprehensive_TL,TL_M034,0x2B0,constant,,100.0,8,0,,1.0,none
+comprehensive_TL,TL_M035,0x2C7,constant,,249.87,2,0,,0.67,none
+comprehensive_TL,TL_M037,0x304,structure_only,,64.5,8,0,,1.0,none
+comprehensive_TL,TL_M041,0x356,constant,,1000.0,8,0,,1.0,none
+comprehensive_TL,TL_M042,0x36B,rule_based,fan_level cabin_temp_c,1000.0,8,0,,1.0,assumed
+comprehensive_TL,TL_M043,0x371,constant,,3000.0,6,0,,1.0,none
+comprehensive_TL,TL_M044,0x391,constant,,3000.0,6,0,,1.0,none
+comprehensive_TL,TL_M045,0x39A,constant,,1000.0,8,0,,1.0,none
+comprehensive_TL,TL_M048,0x3B5,constant,,1024.0,8,0,,1.0,none
+comprehensive_TL,TL_M049,0x3BB,constant,,1000.0,8,0,,1.0,none
+comprehensive_TL,TL_M050,0x3D1,constant,,3000.0,8,0,,1.0,none
+comprehensive_TL,TL_M051,0x3D9,constant,,3000.0,8,0,,1.0,none
+comprehensive_TL,TL_M052,0x3E2,rule_based,door_locked belt park_brake,1000.0,8,0,,1.0,assumed
+comprehensive_TL,TL_M053,0x3E7,constant,,1000.0,8,0,,1.0,none
+comprehensive_TL,TL_M054,0x3E8,structure_only,,965.41,8,0,,0.33,none
+comprehensive_TL,TL_M055,0x400,constant,,300.0,8,0,,1.0,none
+comprehensive_TL,TL_M056,0x403,simulated,battery_v,1024.0,8,0,,0.33,assumed
+comprehensive_TL,TL_M057,0x40B,rule_based,turn_signal headlight wiper,1014.27,8,0,,1.0,assumed
+comprehensive_TL,TL_M058,0x40E,constant,,1024.0,8,0,,1.0,none
+comprehensive_TL,TL_M059,0x415,rule_based,lamp_phase,100.35,7,0,,0.33,assumed
+comprehensive_TL,TL_M060,0x423,rule_based,door_open interior_light,131.07,5,0,,0.33,assumed
+comprehensive_TL,TL_M061,0x425,structure_only,,249.87,1,0,,0.67,none
+comprehensive_TL,TL_M063,0x47D,constant,,499.75,8,0,,0.33,none
+comprehensive_TL,TL_M064,0x48E,constant,,3000.0,5,0,,1.0,none
+comprehensive_TL,TL_M065,0x4AF,constant,,3000.0,7,0,,1.0,none
+comprehensive_TL,TL_M066,0x4C7,constant,,3000.0,8,0,,1.0,none
+comprehensive_TL,TL_M067,0x4D5,constant,,3000.0,8,0,,1.0,none
+comprehensive_TL,TL_M068,0x4E3,constant,,1000.0,8,0,,1.0,none
+comprehensive_TL,TL_M069,0x4EB,structure_only,,988.53,8,0,,0.25,none
+comprehensive_TL,TL_M070,0x528,constant,,249.87,8,0,,1.0,none
+comprehensive_TL,TL_M071,0x53E,structure_only,,50.0,8,0,,1.0,none
+comprehensive_TL,TL_M072,0x54C,simulated,coolant_temp_c ambient_temp_c,1000.0,8,0,,1.0,assumed
+comprehensive_TL,TL_M073,0x554,constant,,1000.0,8,0,,0.33,none
+comprehensive_TL,TL_M074,0x55B,constant,,1007.63,1,0,,1.0,none
+comprehensive_TL,TL_M076,0x560,simulated,odometer_km fuel_pct,1000.5,8,0,,0.33,assumed
+comprehensive_TL,TL_M077,0x567,constant,,1000.0,8,0,,1.0,none
+comprehensive_TL,TL_M078,0x569,constant,,1000.0,8,0,,1.0,none
+comprehensive_TL,TL_M083,0x59F,constant,,1000.0,8,0,,1.0,none
+comprehensive_TL,TL_M085,0x5B8,constant,,500.0,8,0,,1.0,none
+comprehensive_TL,TL_M086,0x5D0,constant,,500.0,8,0,,1.0,none
+comprehensive_TL,TL_M087,0x5E3,constant,,500.0,8,0,,1.0,none
+comprehensive_TL,TL_M088,0x5FC,constant,,500.0,8,0,,1.0,none
+comprehensive_TL,TL_M090,0x609,constant,,1230.04,8,0,,0.25,none
+comprehensive_TL,TL_M093,0x634,constant,,1300.0,8,0,,1.0,none
+comprehensive_TL,TL_M094,0x638,constant,,1000.0,8,0,,1.0,none
+comprehensive_TL,TL_M095,0x63E,simulated,brake_active turn_signal gear,438.75,8,0,,1.0,assumed
+comprehensive_TL,TL_M096,0x640,constant,,1000.0,8,0,,1.0,none
+comprehensive_TL,TL_M097,0x653,rule_based,lamp_phase door_open,946.5,8,0,,1.0,assumed
+comprehensive_TL,TL_M098,0x655,structure_only,,6818.48,8,0,,1.0,none
+comprehensive_TL,TL_M099,0x656,constant,,300.0,8,0,,1.0,none
+comprehensive_TL,TL_M100,0x66C,constant,,1000.0,8,0,,1.0,none
+comprehensive_TL,TL_M101,0x66D,constant,,1000.0,8,0,,1.0,none
+comprehensive_TL,TL_M102,0x67D,constant,,1000.0,8,0,,1.0,none
+comprehensive_TL,TL_M104,0x6C6,constant,,1000.0,8,0,,1.0,none
+comprehensive_TL,TL_M107,0x72B,structure_only,,500.0,8,2,,1.0,none
+comprehensive_TL,TL_M108,0x72E,constant,,1000.0,8,0,,1.0,none
+comprehensive_TL,TL_M113,0x769,constant,,1000.0,8,0,,0.83,none
+comprehensive_TL,TL_M115,0x77A,constant,,1000.0,8,0,,1.0,none
+comprehensive_TL,TL_M116,0x77B,constant,,3000.0,8,0,,1.0,none
+comprehensive_TL,TL_M117,0x78F,constant,,3000.0,8,0,,1.0,none
+comprehensive_TL,TL_M118,0x79E,constant,,3000.0,8,0,,1.0,none
+comprehensive_TL,TL_M119,0x79F,constant,,3000.0,8,0,,1.0,none
+comprehensive_TL,TL_ONDEMAND,0x7A4,rule_based,on-demand request,,8,0,,1.0,assumed
+comprehensive_HL,HL_M000,0x0B7,constant,,40.0,3,2,sum4,1.0,none
+comprehensive_HL,HL_M001,0x0C1,simulated,engine_rpm engine_torque_nm,10.0,8,2,sum4,1.0,assumed
+comprehensive_HL,HL_M002,0x0E9,simulated,steering_angle_deg,10.0,5,2,sum4,1.0,assumed
+comprehensive_HL,HL_M003,0x0F1,simulated,pedal_pct engine_torque_nm,10.0,8,2,sum4,1.0,assumed
+comprehensive_HL,HL_M004,0x0FD,simulated,speed_kmh yaw_rate_dps,10.0,8,2,sum4,1.0,assumed
+comprehensive_HL,HL_M005,0x109,simulated,accel_mps2 lat_accel_mps2,10.0,8,2,sum4,1.0,assumed
+comprehensive_HL,HL_M006,0x10D,simulated,brake_active brake_decel_mps2,10.0,8,2,sum4,1.0,assumed
+comprehensive_HL,HL_M007,0x126,simulated,speed_kmh,10.0,7,2,sum4,1.0,assumed
+comprehensive_HL,HL_M008,0x151,simulated,gear,10.0,8,2,sum4,1.0,assumed
+comprehensive_HL,HL_M009,0x154,rule_based,turn_signal lamp_phase,20.043,8,2,sum4,1.0,assumed
+comprehensive_HL,HL_M010,0x17E,simulated,throttle_pct,20.0,3,2,sum4,1.0,assumed
+comprehensive_HL,HL_M011,0x1AD,constant,,20.043,8,2,sum4,1.0,none
+comprehensive_HL,HL_M012,0x1B4,constant,,20.043,7,2,sum4,1.0,none
+comprehensive_HL,HL_M013,0x1F9,structure_only,,20.043,5,2,sum4,1.0,none
+comprehensive_HL,HL_M014,0x252,constant,,20.043,8,2,sum4,1.0,none
+comprehensive_HL,HL_M015,0x253,simulated,wheel_fl_kmh wheel_fr_kmh wheel_rl_kmh,20.043,8,0,,1.0,assumed
+comprehensive_HL,HL_M016,0x289,constant,,20.0,2,2,sum4,1.0,none
+comprehensive_HL,HL_M017,0x290,simulated,speed_kmh,20.0,7,2,sum4,1.0,assumed
+comprehensive_HL,HL_M018,0x2B5,simulated,throttle_pct gear,20.0,8,2,sum4,1.0,assumed
+comprehensive_HL,HL_M019,0x30A,simulated,brake_active door_locked belt,20.0,8,2,sum4,1.0,assumed
+comprehensive_HL,HL_M020,0x312,simulated,yaw_rate_dps,20.043,8,2,sum4,1.0,assumed
+comprehensive_HL,HL_M022,0x337,constant,,20.0,8,2,sum4,1.0,none
+comprehensive_HL,HL_M023,0x35A,constant,,20.0,8,2,sum4,1.0,none
+comprehensive_HL,HL_M024,0x35E,rule_based,headlight wiper,40.0,6,2,sum4,1.0,assumed
+comprehensive_HL,HL_M025,0x366,structure_only,,40.086,8,4,sum4,1.0,none
+comprehensive_HL,HL_M026,0x37C,constant,,40.0,4,2,sum4,1.0,none
+comprehensive_HL,HL_M027,0x387,constant,,100.0,7,2,sum4,1.0,none
+comprehensive_HL,HL_M028,0x3A5,simulated,coolant_temp_c battery_v,100.0,8,2,sum4,1.0,assumed
+comprehensive_HL,HL_M029,0x3C8,constant,,100.0,8,2,sum4,1.0,none
+comprehensive_HL,HL_M030,0x3E0,constant,,100.215,8,2,sum4,1.0,none
+comprehensive_HL,HL_M032,0x3E8,simulated,fuel_pct,100.0,8,2,sum4,1.0,assumed
+comprehensive_HL,HL_M033,0x3E9,rule_based,fan_level cabin_temp_c,100.0,8,2,sum4,1.0,assumed
+comprehensive_HL,HL_M034,0x3F3,constant,,100.0,8,2,sum4,1.0,none
+comprehensive_HL,HL_M035,0x40C,constant,,100.0,5,2,sum4,1.0,none
+comprehensive_HL,HL_M036,0x432,constant,,100.0,8,2,sum4,1.0,none
+comprehensive_HL,HL_M037,0x456,rule_based,door_open interior_light,100.0,8,2,sum4,1.0,assumed
+comprehensive_HL,HL_M038,0x463,constant,,100.0,8,2,sum4,1.0,none
+comprehensive_HL,HL_M040,0x482,structure_only,,100.0,8,2,sum4,1.0,none
+comprehensive_HL,HL_M041,0x48D,constant,,200.0,8,2,sum4,1.0,none
+comprehensive_HL,HL_M042,0x49B,constant,,200.43,3,2,sum4,1.0,none
+comprehensive_HL,HL_M049,0x54B,simulated,park_brake ambient_temp_c,500.0,8,2,sum4,1.0,assumed
+comprehensive_HL,HL_M051,0x5EE,constant,,500.0,5,2,sum4,1.0,none
+comprehensive_HL,HL_M052,0x5FA,constant,,500.0,5,2,sum4,1.0,none
+comprehensive_HL,HL_M053,0x5FD,constant,,1002.15,5,2,sum4,1.0,none
+comprehensive_HL,HL_M054,0x60E,constant,,1000.0,5,2,sum4,1.0,none
+comprehensive_HL,HL_M055,0x60F,constant,,1000.0,8,2,sum4,1.0,none

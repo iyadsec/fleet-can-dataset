@@ -7,7 +7,8 @@ coordinated campaigns. It is not real vehicle CAN data.
 
 | Dataset | Content | License | GitHub release |
 |---|---|---|---|
-| **fleetcan-sim-3.0** (latest — coordinated-campaign correlation benchmark) | 660 sessions, ~2.86B frames, 320 coordinated multi-vehicle campaigns with membership ground truth, leakage-safe network-disjoint split, E-R external validation | **CC BY 4.0** (data + docs) | `dataset-fleetcan-sim-dataset-3.0` |
+| **fleetcan-sim-3.5.0** (latest) | 1,066 sessions, 5.21 billion frames, 440 coordinated campaigns, 56 twin pairs, four editions, validation against real recordings, reference benchmarks | CC BY 4.0 (data), Apache 2.0 (code) | `dataset-fleetcan-sim-3.5.0` |
+| fleetcan-sim-3.0 (coordinated-campaign correlation benchmark) | 660 sessions, ~2.86B frames, 320 coordinated multi-vehicle campaigns with membership ground truth, leakage-safe network-disjoint split, E-R external validation | **CC BY 4.0** (data + docs) | `dataset-fleetcan-sim-dataset-3.0` |
 | **fleetcan-sim-2.0** | 645 sessions, 8 vehicle profiles; campaign members share one attack procedure and start from one command with per-vehicle delivery latency; labelled hard negatives | Apache 2.0 | `dataset-fleetcan-sim-2.0` |
 | fleetcan-sim-dataset-1.0 | 835 sessions, 3 vehicle profiles; coordination is in timing only | Apache 2.0 | `dataset-fleetcan-sim-dataset-1.0` |
 | fleetcan-sim-scale-1.0 | The frozen raw generator output that fleetcan-sim-dataset-1.0 was exported from, including simulator-internal timing fields | Apache 2.0 | `dataset-fleetcan-sim-scale-1.0` |
@@ -21,6 +22,45 @@ The **Dataset 3.0 data + documentation** are **CC BY 4.0** (`LICENSE-DATASET`). 
 under Apache 2.0 and remain so. Dataset 3.0 is distributed from **this GitHub repository** (release
 `dataset-fleetcan-sim-dataset-3.0`); the existing Dataset 1.0/2.0 Kaggle listing and its Apache-2.0 licensing
 are unchanged.
+
+## Dataset: fleetcan-sim-3.5.0
+
+**Start here:** [fleetcan-sim-3.5.0/README.md](fleetcan-sim-3.5.0/README.md), with 11 guides, the generator source, benchmarks and validation evidence. Generator version 3.5.0-dev.
+
+**All data are simulated.** Use the dataset to compare methods, not to train detectors for direct use in real cars: we tested that, and the primary transfer test failed.
+
+| Edition | Sessions | Vehicle streams | CAN frames | Attacks observed | Campaigns | Download |
+|---|---|---|---|---|---|---|
+| Sample (learning the format only) | 46 | 920 | 84,427,991 | 142 | 20 | 0.9 GB |
+| Standard (main benchmark) | 304 | 16,549 | 1,426,451,007 | 1,972 | 129 | 14.7 GB |
+| Hard-attack (extra test set) | 41 | 2,200 | 165,007,379 | 282 | 31 | 1.7 GB |
+| Full (contains standard and hard-attack) | 1,066 | 63,069 | 5,211,025,421 | 5,725 | 440 | 53.7 GB |
+
+### Progress from 3.0 to 3.5.0
+
+| Topic | 3.0 | 3.5.0 |
+|---|---|---|
+| Size | 660 sessions, 2.86 billion frames, 320 campaigns | 1,066 sessions, 5.21 billion frames, 440 campaigns |
+| Vehicle types | 8 small synthetic profiles | The 8 profiles, plus a detailed type with 93 messages and 264 signals |
+| Driving signals | Brake, pedal and acceleration signals flicker, caused by a simulator setting | Corrected. Driver model fitted to calibration recordings. Jerk and braking on fast roads still differ from real cars |
+| Test split | Separate road networks, but test vehicle instances also occur in training | No car, seed or specific attack content shared between splits. Tests for new cars, models, roads and attack combinations |
+| Campaigns with late, leaving or pausing members (S6) | The 70 S6 sessions do not contain these patterns | 64 sessions contain them |
+| Coordination controls | Look-alike attacks | Look-alike attacks, plus 56 twin pairs that differ only in coordination |
+| Flooding | – | Four identifier modes in equal shares |
+| Comparison with real vehicles | Attack specifications placed on real recordings | Driving, timing and structure compared with recordings not used for building, under limits fixed beforehand: 11 of 18 driving comparisons within, 7 inconclusive; load variation in 10 ms windows outside |
+| Benchmarks | – | Reference results at a fixed false-alarm rate, by attack mode and split, with scripts |
+
+The limits were chosen by the authors and not reviewed externally. Reproduction was tested on one computer only. Results from 3.0 and 3.5.0 must not be compared directly, because data, splits and tasks differ. For new work, use 3.5.0.
+
+### Download (fleetcan-sim-3.5.0)
+
+```bash
+scripts/download_fleetcan_sim_3_5_0.sh sample ~/fleetcan_data      # or: standard, hard_attack, full
+```
+
+The script downloads from the release `dataset-fleetcan-sim-3.5.0`, joins split archives and checks every file. By hand: archives above 2 GB are split; join them with `cat NAME.tar.part-* > NAME.tar`, then run `python verify_release.py --unpack . DATA`.
+
+**License:** data and documentation CC BY 4.0 (`fleetcan-sim-3.5.0/LICENSE-DATA.txt`), code Apache 2.0 (`fleetcan-sim-3.5.0/LICENSE`).
 
 ## Dataset: fleetcan-sim-3.0
 

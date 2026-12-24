@@ -1,0 +1,14 @@
+FleetCAN-Sim: generator, release and benchmark code
+Copyright 2026 the FleetCAN-Sim authors
+
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+No third-party source code is included. Some parameters are statistics that we computed from public recordings:
+
+- commaCarSegments (comma.ai, MIT licence): driving limits, pedal constants, message structure
+  (config/v31/parameters.yaml, config/v32/parameters.yaml, config/v32/skeleton_*.csv)
+- ROAD (Verma et al., CC BY 4.0), CAN-MIRGU (Rajapaksha et al., CC BY 4.0), can-train-and-test (Lampe and Meng, CC BY 4.0),
+  HCRL/OCSLab 2019 challenge (no licence stated): message timing
+
+Signals of real cars were decoded with opendbc (comma.ai, MIT licence). None of its files is included.
+THIRD_PARTY_LICENCES.md lists every source and dependency.

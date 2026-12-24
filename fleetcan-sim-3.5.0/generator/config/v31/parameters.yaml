@@ -1,0 +1,292 @@
+mobility:
+  value:
+    params:
+      accel: 1.916
+      decel: 3.027
+      tau: 1.561
+    driver_cv:
+      accel: 0.201
+      decel: 0.169
+      tau: 0.2
+      sigma: 0.2
+    mobility_step_s: 0.1
+    car_follow_model: IDM
+    fixed: {}
+    heading_smooth_s: 0.6
+  basis: fitted
+  source: 'Pilot 1, candidate M4 (M5 scored better but fails the physical turn check, Amendment 3), setting chosen on 18 calibration platforms (evidence/p1_fit.csv).
+    Spread between drivers for accel and decel from 52 devices with two drives. tau and sigma spread 0.2, heading_smooth_s 0.6: assumed'
+pedal:
+  value:
+    demand_smooth_s: 0.8
+    coast_speed_kmh:
+    - 0
+    - 9
+    - 22
+    - 70
+    - 90
+    - 115
+    coast_decel_mps2:
+    - 0.0
+    - 0.07
+    - 0.24
+    - 0.24
+    - 0.29
+    - 0.33
+    brake_on_speed_kmh:
+    - 0
+    - 9
+    - 22
+    - 37
+    - 52
+    - 70
+    - 90
+    - 115
+    brake_on_decel_mps2:
+    - 0.27
+    - 0.315
+    - 0.495
+    - 0.54
+    - 0.585
+    - 0.612
+    - 0.675
+    - 0.765
+    brake_on_sd_mps2: 0.15
+    brake_off_margin_mps2: 0.05
+    still_speed_mps: 0.1
+    stop_brake_p: 0.95
+    hold_throughout_p: 0.2
+    release_lead_mean_s: 4.0
+    min_brake_s: 0.4
+    min_release_s: 0.6
+    gas_margin_mps2: 0.16
+    min_gas_s: 0.5
+    min_gas_gap_s: 0.5
+    transfer_median_s: 0.5
+    transfer_sd_log: 0.5
+    pedal_base_pct: 2.0
+    pedal_per_accel: 17.0
+    pedal_per_mps: 0.35
+    pedal_min_pct: 1.0
+    pedal_smooth_s: 0.3
+    load_sd_mps2: 0.5
+    load_tau_s: 8.0
+  basis: fitted
+  source: 'evidence/pedal_fit.json, calibration cars. Coasting curve: evidence/b01. Assumed: brake_on_sd, min_* dwell times, transfer_sd_log, stop_brake_p.
+    load_sd_mps2 fitted (evidence/b03_load.txt); load_tau_s assumed'
+network_junction_radius_m:
+  value: 4.0
+  basis: fitted
+  source: 'evidence/p1a_turns.txt: closest of 6 settings to 230 calibration turns'
+network_turn_limit_mps2:
+  value: 1.6
+  basis: fitted
+  source: 'evidence/p1c_turns_m5.txt, M4 rows: closest of 5 limits to 230 calibration turns'
+engine_speed:
+  value:
+    c0: 1080.0
+    per_kmh: 4.6
+    per_pedal: 14.75
+    min_shift_gap_s: 1.5
+  basis: fitted
+  source: evidence/c03_numbers.txt, median of 17 calibration platforms; min_shift_gap_s assumed
+gear_ratios:
+  value:
+  - 4.6
+  - 3.0
+  - 2.1
+  - 1.6
+  - 1.25
+  - 1.0
+  - 0.8
+  - 0.65
+  basis: assumed
+  source: generic 8-speed automatic
+engine_type:
+  value:
+    A: start_stop
+    B: hybrid
+    C: start_stop
+    D: hybrid
+    E: conventional
+    F: conventional
+    G: conventional
+    H: conventional
+  basis: fitted
+  source: engine-off shares of each style platform, evidence/c03_numbers.txt
+hybrid_engine_on:
+  value:
+    pedal_pct: 22.0
+    speed_kmh: 55.0
+    min_state_s: 3.0
+  basis: assumed
+  source: gives engine off mostly at low speed, as in evidence/c03
+jitter_ms_by_period:
+  value:
+  - - 12.5
+    - 0.19
+  - - 30
+    - 0.2
+  - - 60
+    - 0.63
+  - - 130
+    - 0.29
+  - - 350
+    - 0.69
+  - - 1000000000.0
+    - 0.68
+  basis: fitted
+  source: evidence/c03_numbers.txt, median of 6 cars (ROAD, CAN-MIRGU, can-train-and-test)
+jitter_log_spread:
+  value: 0.5
+  basis: fitted
+  source: evidence/c03_numbers.txt, between IDs (0.29 to 0.98 by class)
+jitter_student_df:
+  value: 3.0
+  basis: fitted
+  source: 99th percentile is 3 to 7 robust SD; Student t with 3 df gives 5.2
+jitter_cap_share:
+  value: 0.2
+  basis: design
+  source: keeps the order of frames of one ID
+ecu_clock_ppm_sd:
+  value: 80.0
+  basis: fitted
+  source: SD between IDs of one car 67 to 195 ppm, evidence/c03; quartz tolerance is of this order
+payload_style:
+  value:
+    A:
+      platform: HONDA_ACCORD
+      counter_share: 0.97
+      counter_bits: 2
+      checksum: sum4
+      checksum_share: 0.97
+      dlc8_share: 0.74
+      period_map: null
+    B:
+      platform: TOYOTA_COROLLA_TSS2
+      counter_share: 0.0
+      counter_bits: 0
+      checksum: sum8
+      checksum_share: 0.4
+      dlc8_share: 0.67
+      period_map:
+        '10': 12.0
+        '20': 24.1
+        '50': 48.2
+    C:
+      platform: FORD_F_150_MK14
+      counter_share: 0.13
+      counter_bits: 4
+      checksum: crc8
+      checksum_share: 0.13
+      dlc8_share: 1.0
+      period_map: null
+    D:
+      platform: CHRYSLER_PACIFICA_2019_HYBRID
+      counter_share: 0.5
+      counter_bits: 4
+      checksum: crc8
+      checksum_share: 0.5
+      dlc8_share: 0.83
+      period_map: null
+    E:
+      platform: HYUNDAI_PALISADE
+      counter_share: 0.47
+      counter_bits: 4
+      checksum: crc8
+      checksum_share: 0.4
+      dlc8_share: 0.78
+      period_map: null
+    F:
+      platform: HONDA_CIVIC_BOSCH
+      counter_share: 0.95
+      counter_bits: 2
+      checksum: sum4
+      checksum_share: 0.95
+      dlc8_share: 0.68
+      period_map: null
+    G:
+      platform: HYUNDAI_SONATA
+      counter_share: 0.58
+      counter_bits: 4
+      checksum: crc8
+      checksum_share: 0.5
+      dlc8_share: 0.79
+      period_map: null
+    H:
+      platform: HYUNDAI_SONATA
+      counter_share: 0.58
+      counter_bits: 4
+      checksum: crc8
+      checksum_share: 0.5
+      dlc8_share: 0.79
+      period_map: null
+  basis: fitted
+  source: 'one calibration platform per family, never an average (evidence/c02_styles.txt, IDs of 110 ms or faster). Checksum type and share are assumed:
+    public logs do not label them'
+related_pair:
+  value:
+    families:
+    - G
+    - H
+    shared_messages: 11
+  basis: fitted
+  source: same-maker models share 0.54 of IDs (Stage 0 s08)
+rare_message:
+  value:
+    rate_per_min: 0.27
+    burst:
+    - 1
+    - 3
+    gap_ms:
+    - 40
+    - 200
+  basis: fitted
+  source: rate gives the 11% of 60 s windows with a normal ID first seen after 30 s (Stage 0 s10); burst and gap assumed
+flooding_in_use_id_p:
+  value: 0.3
+  basis: assumed
+  source: both unused and in-use IDs occur in public attacks; the true share is unknown. Generator 3.1 only; from 3.5 on see flooding_id_mode
+flooding_id_mode:
+  value:
+    zero: 0.25
+    unused: 0.25
+    own_target: 0.25
+    own_highest: 0.25
+  basis: design
+  source: 'Protocol Amendment 11. Public recordings: 0x000 in 11 real sets, another unused ID in one; high-rate injection on the ID of a function in four
+    real sets (labelled spoofing or malfunction) and in SynCAN flooding. own_highest: CAN arbitration only, no recording found. Equal shares are
+    a design choice, not an estimate of how often each kind occurs'
+recipe_relation:
+  value:
+    same: 0.4
+    varied: 0.3
+    different: 0.3
+  basis: assumed
+  source: same law for campaigns and look-alike groups, recorded as a factor; the true share is unknown
+stale_checksum_p:
+  value: 0.5
+  basis: assumed
+  source: injected messages whose sender does not update the checksum
+split:
+  value:
+    held_out_families:
+    - profile_E
+    - profile_H
+    held_out_networks:
+    - N3_grid6x6_200m_50.net.xml
+    - N5_grid7x7_120m_30.net.xml
+    held_out_combinations:
+    - - flooding
+      - tree
+    - - replay
+      - waves
+    - - malfunction
+      - chain
+  basis: design
+  source: 'Phase 3C document 1, section 4: E is unrelated to the others, H is related to G'
+max_lateral_accel_mps2:
+  value: 8.0
+  basis: reference
+  source: about 0.8 g, approximate dry-road grip of a passenger car; physical check, Amendment 3

@@ -1,0 +1,39 @@
+level,model,arm,name,mode,precision,precision_lo,precision_hi,recall,recall_lo,recall_hi,F1,F1_lo,F1_hi,AUC,frames,sessions,flagged_as_any_attack,attacks
+class,random forest,without_id,Normal,all,0.988519,0.979754,0.994772,0.9989,0.998294,0.999332,0.993682,0.989304,0.996837,0.987369,18158467,35,,
+class,random forest,without_id,DoS,all,0.964761,0.818338,0.995053,0.833123,0.428178,0.992277,0.894123,0.58188,0.986785,0.993283,545013,10,,
+class,random forest,without_id,Spoofing,all,0.879348,0,0.983521,0.650883,0,0.879154,0.748061,0,0.907599,0.920718,55036,6,,
+class,random forest,without_id,Replay,all,0.380641,0.0849658,0.743435,0.266979,0.101769,0.480408,0.313836,0.0979968,0.509185,0.96071,38797,6,,
+class,random forest,without_id,Fuzzing,all,0.70869,0.107275,0.96803,0.53921,0.0943281,0.840186,0.612441,0.0851009,0.845361,0.87176,378196,11,,
+class,random forest,without_id,macro average,all,0.784392,,,0.657819,,,0.712429,,,,19175509,35,,
+mode,random forest,without_id,DoS,own_highest,,,,0.980156,0.560273,1,,,,,94387,2,0.980908,4
+mode,random forest,without_id,DoS,own_target,,,,0.967263,0.95783,0.999991,,,,,249321,2,0.994842,4
+mode,random forest,without_id,DoS,unused,,,,0.989591,0,0.999975,,,,,92615,3,0.989591,4
+mode,random forest,without_id,DoS,zero,,,,0.264413,0.000294638,0.999961,,,,,108690,3,0.843813,4
+mode,random forest,without_id,Fuzzing,both,,,,0.180025,0.0504202,0.21865,,,,,4766,4,0.181284,4
+mode,random forest,without_id,Fuzzing,id,,,,0.268741,0.125857,0.805857,,,,,135636,3,0.351581,4
+mode,random forest,without_id,Fuzzing,payload,,,,0.700682,0.280192,0.924831,,,,,237794,7,0.78023,11
+mode,random forest,without_id,Replay,all_messages,,,,0.212838,0.219012,0.219012,,,,,8584,1,0.219012,1
+mode,random forest,without_id,Replay,some_messages,,,,0.282362,0.0581286,0.525711,,,,,30213,6,0.282395,12
+mode,random forest,without_id,Spoofing,inject,,,,0.66465,0.0295828,0.929883,,,,,53896,5,0.702984,6
+mode,random forest,without_id,Spoofing,replace,,,,0,0,0,,,,,1140,3,0,3
+false alarms,random forest,without_id,normal frames,,,,,,0.000668335,0.00170635,,,,,18158467,35,0.00110026,
+false alarms,random forest,without_id,harmless event frames,,,,,,0.00665512,0.0395582,,,,,6545,12,0.0174179,
+class,XGBoost,without_id,Normal,all,0.988111,0.978859,0.994599,0.998454,0.997838,0.998937,0.993256,0.988493,0.996658,0.991378,18158467,35,,
+class,XGBoost,without_id,DoS,all,0.970217,0.860153,0.994054,0.849717,0.50178,0.990902,0.905978,0.647849,0.986171,0.998898,545013,10,,
+class,XGBoost,without_id,Spoofing,all,0.764993,0,0.955606,0.681663,0,0.922962,0.720928,0,0.910563,0.960717,55036,6,,
+class,XGBoost,without_id,Replay,all,0.31554,0.0900577,0.623809,0.262366,0.181995,0.326319,0.286506,0.125021,0.404778,0.989891,38797,6,,
+class,XGBoost,without_id,Fuzzing,all,0.711459,0.126488,0.961279,0.504812,0.102965,0.829835,0.590581,0.115277,0.844903,0.966487,378196,11,,
+class,XGBoost,without_id,macro average,all,0.750064,,,0.659403,,,0.69945,,,,19175509,35,,
+mode,XGBoost,without_id,DoS,own_highest,,,,0.984733,0.836018,1,,,,,94387,2,0.99288,4
+mode,XGBoost,without_id,DoS,own_target,,,,0.960866,0.770592,0.999991,,,,,249321,2,0.971976,4
+mode,XGBoost,without_id,DoS,unused,,,,0.989203,0,0.999975,,,,,92615,3,0.989203,4
+mode,XGBoost,without_id,DoS,zero,,,,0.358653,0.00353565,0.999217,,,,,108690,3,0.940804,4
+mode,XGBoost,without_id,Fuzzing,both,,,,0.144356,0.0252101,0.177921,,,,,4766,4,0.144566,4
+mode,XGBoost,without_id,Fuzzing,id,,,,0.196563,0.132854,0.586684,,,,,135636,3,0.283383,4
+mode,XGBoost,without_id,Fuzzing,payload,,,,0.68786,0.247676,0.920398,,,,,237794,7,0.760818,11
+mode,XGBoost,without_id,Replay,all_messages,,,,0.378262,0.38164,0.38164,,,,,8584,1,0.38164,1
+mode,XGBoost,without_id,Replay,some_messages,,,,0.229438,0.178371,0.279361,,,,,30213,6,0.229537,12
+mode,XGBoost,without_id,Spoofing,inject,,,,0.696081,0.00999697,0.95872,,,,,53896,5,0.718606,6
+mode,XGBoost,without_id,Spoofing,replace,,,,0,0,0,,,,,1140,3,0,3
+false alarms,XGBoost,without_id,normal frames,,,,,,0.0010631,0.00216172,,,,,18158467,35,0.00154556,
+false alarms,XGBoost,without_id,harmless event frames,,,,,,0.00838506,0.0457284,,,,,6545,12,0.0195569,

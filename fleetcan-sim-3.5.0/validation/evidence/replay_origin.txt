@@ -1,0 +1,18 @@
+replay attacks 1464 frames 4977017 | with any never-sent frame 1 | over 2% 0 | never-sent frames 1 of these from an anomaly 1
+                attacks  frames   largest
+anomaly                                  
+sensor_dropout        1       1  0.000305
+         session         attack  frames  checked  never_sent  of_these_in_anomaly        anomaly    share
+12b481be01dbd7ed a_ad2831c0757d    3276     3276           1                    1 sensor_dropout 0.000305
+b27c8d1487b21039 a_52aa72feeef6   12752    12752           0                    0                0.000000
+b27c8d1487b21039 a_a527b806286d     371      371           0                    0                0.000000
+b27c8d1487b21039 a_d5ca28763d0d    1893      958           0                    0                0.000000
+b27c8d1487b21039 a_9fd6dcfbf733     227      227           0                    0                0.000000
+b27c8d1487b21039 a_acae736226e1   20542    12533           0                    0                0.000000
+b27c8d1487b21039 a_cf16af475329     934      934           0                    0                0.000000
+b27c8d1487b21039 a_712d3c0f127a    4442     1892           0                    0                0.000000
+b27c8d1487b21039 a_63af3648a1fe     993      993           0                    0                0.000000
+b27c8d1487b21039 a_5bd258c3abf4    5286     5286           0                    0                0.000000
+b27c8d1487b21039 a_9d140e9478ab   16807    13689           0                    0                0.000000
+01bf3644c3311354 a_5d4b2aa7142c    1008     1008           0                    0                0.000000
+$PY -B scripts/v9_replay_origin.py $F/release $FV/replay_origin.csv 9  32.27s user 2.82s system 230% cpu 15.241 total

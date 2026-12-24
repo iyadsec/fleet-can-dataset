@@ -1,0 +1,39 @@
+level,model,arm,name,mode,precision,precision_lo,precision_hi,recall,recall_lo,recall_hi,F1,F1_lo,F1_hi,AUC,frames,sessions,flagged_as_any_attack,attacks
+class,random forest,with_id,Normal,all,0.989809,0.985317,0.993656,0.999072,0.998482,0.99951,0.994419,0.992124,0.996441,0.995609,18158467,35,,
+class,random forest,with_id,DoS,all,0.979944,0.918034,0.995412,0.955023,0.859688,0.98604,0.967323,0.896544,0.987208,0.999466,545013,10,,
+class,random forest,with_id,Spoofing,all,0.756241,0,0.946327,0.243295,0,0.736566,0.36815,0,0.711024,0.926214,55036,6,,
+class,random forest,with_id,Replay,all,0.561918,0.246049,0.74144,0.279996,0.125659,0.48271,0.373755,0.169549,0.541608,0.992404,38797,6,,
+class,random forest,with_id,Fuzzing,all,0.954735,0.611911,0.988397,0.704108,0.242024,0.837382,0.810489,0.337671,0.89813,0.979035,378196,11,,
+class,random forest,with_id,macro average,all,0.848529,,,0.636299,,,0.702827,,,,19175509,35,,
+mode,random forest,with_id,DoS,own_highest,,,,0.930562,0.00219619,0.973241,,,,,94387,2,0.931082,4
+mode,random forest,with_id,DoS,own_target,,,,0.947858,0.770822,0.991516,,,,,249321,2,0.964564,4
+mode,random forest,with_id,DoS,unused,,,,0.989624,1,1,,,,,92615,3,1,4
+mode,random forest,with_id,DoS,zero,,,,0.963216,0.949908,1,,,,,108690,3,0.963244,4
+mode,random forest,with_id,Fuzzing,both,,,,0.222199,0.113445,0.254019,,,,,4766,4,0.242551,4
+mode,random forest,with_id,Fuzzing,id,,,,0.664735,0.471059,0.840383,,,,,135636,3,0.700566,4
+mode,random forest,with_id,Fuzzing,payload,,,,0.736225,0.184507,0.926112,,,,,237794,7,0.762698,11
+mode,random forest,with_id,Replay,all_messages,,,,0.225885,0.228565,0.228565,,,,,8584,1,0.228565,1
+mode,random forest,with_id,Replay,some_messages,,,,0.29537,0.0846705,0.525365,,,,,30213,6,0.295667,12
+mode,random forest,with_id,Spoofing,inject,,,,0.248441,0.0374873,0.845679,,,,,53896,5,0.299484,6
+mode,random forest,with_id,Spoofing,replace,,,,0,0,0,,,,,1140,3,0,3
+false alarms,random forest,with_id,normal frames,,,,,,0.000489928,0.00151766,,,,,18158467,35,0.000927942,
+false alarms,random forest,with_id,harmless event frames,,,,,,0,0.000878971,,,,,6545,12,0.000152788,
+class,XGBoost,with_id,Normal,all,0.977496,0.95153,0.992864,0.998928,0.998341,0.999382,0.988096,0.974702,0.995926,0.996862,18158467,35,,
+class,XGBoost,with_id,DoS,all,0.759509,0.369261,0.98436,0.532987,0.145198,0.991776,0.626398,0.211344,0.927542,0.994608,545013,10,,
+class,XGBoost,with_id,Spoofing,all,0.888836,0,0.991355,0.576623,0,0.78753,0.699471,0,0.853822,0.972463,55036,6,,
+class,XGBoost,with_id,Replay,all,0.548736,0.286383,0.661878,0.375828,0.249064,0.465561,0.446114,0.275172,0.526908,0.988426,38797,6,,
+class,XGBoost,with_id,Fuzzing,all,0.978422,0.784597,0.993906,0.450568,0.174825,0.527913,0.617003,0.275654,0.686767,0.992429,378196,11,,
+class,XGBoost,with_id,macro average,all,0.8306,,,0.586987,,,0.675416,,,,19175509,35,,
+mode,XGBoost,with_id,DoS,own_highest,,,,0.94905,0.179112,0.9861,,,,,94387,2,0.951063,4
+mode,XGBoost,with_id,DoS,own_target,,,,0,0.000223874,0.0258802,,,,,249321,2,0.00335712,4
+mode,XGBoost,with_id,DoS,unused,,,,1,1,1,,,,,92615,3,1,4
+mode,XGBoost,with_id,DoS,zero,,,,0.996338,1,1,,,,,108690,3,1,4
+mode,XGBoost,with_id,Fuzzing,both,,,,0.282627,0.0798319,0.30376,,,,,4766,4,0.285355,4
+mode,XGBoost,with_id,Fuzzing,id,,,,0.422764,0.323847,0.846425,,,,,135636,3,0.670169,4
+mode,XGBoost,with_id,Fuzzing,payload,,,,0.469793,0.0730713,0.884357,,,,,237794,7,0.689038,11
+mode,XGBoost,with_id,Replay,all_messages,,,,0.436393,0.438374,0.438374,,,,,8584,1,0.438374,1
+mode,XGBoost,with_id,Replay,some_messages,,,,0.35862,0.226362,0.491866,,,,,30213,6,0.359878,12
+mode,XGBoost,with_id,Spoofing,inject,,,,0.588819,0.0116092,0.906989,,,,,53896,5,0.682611,6
+mode,XGBoost,with_id,Spoofing,replace,,,,0,0,0,,,,,1140,3,0,3
+false alarms,XGBoost,with_id,normal frames,,,,,,0.000618045,0.00165919,,,,,18158467,35,0.00107151,
+false alarms,XGBoost,with_id,harmless event frames,,,,,,0,0.00360799,,,,,6545,12,0.0013751,

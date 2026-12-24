@@ -1,0 +1,26 @@
+SINGLE LOOK AT D3. Opened 2026-12-20T10:54:11Z. Nothing below is changed afterwards: generator, parameters, evaluation scripts, rule.
+generator commit e2579877648ea9d4c8cc5b2701df4de737b856e2, uncommitted files: 0
+before this: 154 of 154 sessions and 4 of 4 releases verified (f1_verify.txt), package checks passed (k2), 22 of 22 planted faults detectable (k1, k3), tests: only the 30 long-standing failures, regressions 3.0 and 3.1 identical (r01, r02)
+driving runs and pilots were made from commit 889d305; the only later change is in the release design (twin pairs), not in traffic or driving
+scripts rehearsed on calibration data beforehand: g3_rehearsal_calibration.txt, g4_rehearsal_calibration.txt
+297fa89102e2a998387153e7d6778107d1769049588fdbd8f4bc1105eed2a470  g0_data.py
+e3941e15df2c7783b8c6e8c261a8cf2f7216cb349c83b73f547138ad0d32ad96  g1_extract.py
+373856d684bb3a85a063abf4bc13b50183dbb05a5c82a0d9b19dadbd7f1f24f3  g2_sim.py
+f5327c6d2f68dedc8bc4a5cbf84e7de8e57e119de926c5a9ab528d9dd7a20214  g3_drive.py
+ed1405c0bd788a467b4c118330003ffb604fbb9f2f0a4d22f8919c90e39485a9  g4_struct.py
+8e4747c56f23d3537ed2bbef8c7b24dcd286fd47b0117e73756e4dda81f96b92  bands.py
+5ec84feb413b6fb49eda9543824c76521fb70f76d183a6bef215c51515525c2a  b1_select.py
+b2b36be7a8fc779b4c8adb6cb752bef0dfe6855b7fd80cb6310530945b409733  a2_download.py
+ad20182765d8a41d4b774a2df026d40a21f9d6717d583d860a1a300c5bedc147  ../../stage0/scripts/s03_extract.py
+fcf4a795a5424373b715ff742e88599c301744521b538bed9d28ab59e7c4c847  ../../stage2/scripts/struct32.py
+adde8101cab88bab6f4100646ff086c6accede06c3b1ce5dfc85736f0b663f11  ../../stage2/scripts/metrics32.py
+6a6671a00862297be33a509408af7ea0577b49ceb2e1616e44fc1596a96e2706  ../../stage2/scripts/p3_streams.py
+c593e717e8cf10b899a948a8471a13899ca5695600297c3448139d2e6f0dc8b5  ../work/g2_drive.pkl
+3d314a4a139281eec314141ccbfa5b8a9f9638f24661f223b12950659a4d4623  ../work/pilot5/str/meta_P4c.csv
+044b143caf00345f56ec9af3f898abed4cc0c7d0e7f419050bb205a7d7b5d735  ../work/pilot5/str/meta_P4l.csv
+095d0c563c5c8cf4641a7ebe9cdc883d18b82a2b9bffe653fa4df7b1da302ddc  ../../stage2/evidence/k3_spread.csv
+90492ff9d51cf9e6f7a03273843f069a0cd79d01118a945bd3e27a052635ba65  ../evidence/partition_D3_segments.csv
+0183eb398d0910adbaeeac3ee962ef15c929ec9aaa006f9978565cfab9e22542  ../evidence/generator34_before_D3.sha256
+84aaab8d39c182db8bb840847d64030ddcc398cecb549d90d7248fe308f3e01e  ../PROTOCOL_AMENDMENT_10.md
+opendbc 8ce7a970bc461da138aa5e54239afcfd02d5b4ca
+results read 2026-12-20T10:57:40Z; see g3_drive_D3.txt, g4_struct_D3.txt. D3 is now spent.

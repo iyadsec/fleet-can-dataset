@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite the dataset and the software as below. Authors, DOI and release date are added at publication."
+title: "FleetCAN-Sim: generator, release tools and benchmark code"
+version: "3.5.0-dev"
+type: software
+license: Apache-2.0
+authors:
+  - name: "To be completed by the authors"
+references:
+  - type: data
+    title: "FleetCAN-Sim dataset"
+    version: "3.5.0-dev"
+    license: CC-BY-4.0
+    authors:
+      - name: "To be completed by the authors"

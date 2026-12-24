@@ -1,0 +1,113 @@
+file,column,type,unit,hidden_from_detector,description
+splits.csv,session,text,,no,Session identifier (s_ and 16 hexadecimal digits). A hash; it carries no meaning
+splits.csv,split,text,,no,"Data split: trainB, validationB, trainA, validationA, T1, T2, T3, T4 or T5. See README, section Splits"
+splits.csv,fleet_type,text,,no,"lightweight (small synthetic message sets, for fleet studies) or comprehensive_TL (about 80 messages per car, structure of one real Toyota-like main bus)"
+frames/*/*.parquet,vehicle,text,,no,Vehicle identifier (v_ and 12 hexadecimal digits). Valid inside one session only
+frames/*/*.parquet,local_ts_ns,int64,ns since 1970-01-01 UTC,no,Time at the end of the frame on the bus by the vehicle's OWN clock (offset and drift included). Dates are synthetic
+frames/*/*.parquet,can_id,uint16,,no,11-bit CAN identifier
+frames/*/*.parquet,dlc,uint8,bytes,no,Payload length (0 to 8)
+frames/*/*.parquet,data,binary,,no,Payload; its length equals dlc
+labels/*/*.parquet,row,int64,,yes,Row number inside the vehicle's part of the frame file. Both files have the same order
+labels/*/*.parquet,vehicle,text,,yes,Same value as in the frame file (for checking the alignment)
+labels/*/*.parquet,kind,text,,yes,"benign (own traffic), event (harmless extra traffic, NOT an attack) or attack"
+labels/*/*.parquet,attack,text,,yes,Attack that sent or changed this frame (key of attacks.csv); empty otherwise
+labels/*/*.parquet,campaign,text,,yes,Coordinated campaign of that attack (key of campaigns.csv); empty for independent attacks
+labels/*/*.parquet,event,text,,yes,Harmless event that sent this frame (column event_vehicle of benign_events.csv); empty otherwise
+labels/*/*.parquet,sim_time_ns,int64,ns since session start,yes,True simulation time shared by all vehicles of a session
+operator_metadata/vehicle_profiles.csv,session,text,,no,Session identifier
+operator_metadata/vehicle_profiles.csv,vehicle,text,,no,Vehicle identifier
+operator_metadata/vehicle_profiles.csv,profile,text,,no,Vehicle model known to a fleet operator (A to H or TL); names the DBC file in vehicle_definitions
+operator_metadata/uploads.parquet,session,text,,no,Session identifier
+operator_metadata/uploads.parquet,vehicle,text,,no,Vehicle identifier
+operator_metadata/uploads.parquet,batch_close_local_ns,int64,ns since 1970-01-01 UTC,no,Vehicle clock when an upload batch was closed
+operator_metadata/uploads.parquet,server_receipt_ns,int64,ns since 1970-01-01 UTC,no,Server clock when the batch arrived
+operator_metadata/uploads.parquet,sync_status,text,,no,Clock quality class reported by the vehicle
+ground_truth/sessions.csv,session,text,,yes,Session identifier
+ground_truth/sessions.csv,scenario,text,,yes,"S0-plain and S0-sync: no attack. S1: one attack. S2-*: independent attacks. S3: coordinated, common start. S4: coordinated, staggered. S5: campaign plus look-alikes. S6: campaign with deviating members. S2-twin: independent twin of a coordinated session"
+ground_truth/sessions.csv,has_campaign,bool,,yes,True if the session holds a coordinated campaign
+ground_truth/sessions.csv,vehicles,int,,yes,Number of vehicles in the session
+ground_truth/sessions.csv,duration_s,float,s,yes,Length of the observed time
+ground_truth/sessions.csv,road_network,text,,yes,Synthetic road network
+ground_truth/sessions.csv,clock_class,text,,yes,Clock quality of the fleet
+ground_truth/sessions.csv,dynamic_membership,bool,,yes,True if vehicles may join or leave during the session
+ground_truth/sessions.csv,start_utc_s,float,s since 1970-01-01 UTC,yes,Synthetic start of the session; true time = start_utc_s + sim_time
+ground_truth/sessions.csv,pair,text,,yes,Matched pair (T5 only); the two sessions of a pair differ only in start times
+ground_truth/sessions.csv,pair_role,text,,yes,coordinated or independent (T5 only)
+ground_truth/sessions.csv,seed,int,,yes,Random seed of the session in the generator
+ground_truth/vehicles.csv,session,text,,yes,Session identifier
+ground_truth/vehicles.csv,vehicle,text,,yes,Vehicle identifier
+ground_truth/vehicles.csv,profile,text,,yes,Vehicle model
+ground_truth/vehicles.csv,car,text,,yes,Individual car (timing errors and equipment). No car occurs in two splits
+ground_truth/vehicles.csv,clock_class,text,,yes,Clock quality of this vehicle
+ground_truth/vehicles.csv,drift_ppm,float,parts per million,yes,Clock drift
+ground_truth/vehicles.csv,offset0_s,float,s,yes,Clock offset at session start
+ground_truth/vehicles.csv,online,JSON,s,yes,List of [start; end] intervals in which the vehicle was observed
+ground_truth/attacks.csv,session,text,,yes,Session identifier
+ground_truth/attacks.csv,attack,text,,yes,Attack identifier. Empty if the attack was scheduled after the end of the session (status censored)
+ground_truth/attacks.csv,vehicle,text,,yes,Attacked vehicle
+ground_truth/attacks.csv,family,text,,yes,"flooding, fuzzy, malfunction or replay"
+ground_truth/attacks.csv,mode,text,,yes,"Kind of attack within its family. flooding: zero, unused, own_target or own_highest (which identifier is sent). fuzzy: id, payload or both. malfunction: inject or replace. replay: all_messages or some_messages. See README section 6. Empty if status is censored"
+ground_truth/attacks.csv,campaign,text,,yes,Campaign; empty for independent attacks
+ground_truth/attacks.csv,coordinated,bool,,yes,True if the attack belongs to a campaign
+ground_truth/attacks.csv,lookalike_set,text,,yes,Group of independent attacks made to look alike; empty otherwise
+ground_truth/attacks.csv,variant,text,,yes,"How an independent attack was placed: isolated, sep (far apart), ovl (overlapping), cc (common harmless cause), twin. Empty for campaign attacks"
+ground_truth/attacks.csv,burst,int,,yes,0 for the first burst of an attack; 1 and above for repetitions
+ground_truth/attacks.csv,start_s,float,s since session start,yes,Planned start (true time)
+ground_truth/attacks.csv,end_s,float,s since session start,yes,Planned end (true time)
+ground_truth/attacks.csv,duration_s,float,s,yes,Planned duration
+ground_truth/attacks.csv,start_local_ns,int64,ns since 1970-01-01 UTC,yes,Planned start by the vehicle's own clock
+ground_truth/attacks.csv,end_local_ns,int64,ns since 1970-01-01 UTC,yes,Planned end by the vehicle's own clock
+ground_truth/attacks.csv,first_frame_s,float,s since session start,yes,First attack frame on the bus. Can lie before the released part if the vehicle was offline
+ground_truth/attacks.csv,last_frame_s,float,s since session start,yes,Last attack frame on the bus
+ground_truth/attacks.csv,truncated_by_session_end,bool,,yes,True if the planned end lies after the session
+ground_truth/attacks.csv,ratio_level,float,,yes,Planned share of attack frames in the traffic. Not meaningful for malfunction with mode replace because it adds no frames
+ground_truth/attacks.csv,realised_ratio_median,float,,yes,Median share of attack frames over windows of 100 frames that hold any
+ground_truth/attacks.csv,realised_ratio_max,float,,yes,Largest such share
+ground_truth/attacks.csv,attack_windows,int,,yes,Number of such windows
+ground_truth/attacks.csv,recipe,text,,yes,"Content of this attack itself. C...: specific, occurs in one split only. G...: generic (random payloads, replay), may occur in several"
+ground_truth/attacks.csv,recipe_relation,text,,yes,"How recipes within a group relate: same, varied or different; empty for single attacks"
+ground_truth/attacks.csv,pattern,text,,yes,"Start pattern of the campaign: simultaneous, chain, tree or waves"
+ground_truth/attacks.csv,member_pattern,text,,yes,"Deviation in the campaign (S6): join_late, leave_early, intermittent or rolling"
+ground_truth/attacks.csv,parameters,JSON,,yes,Exact parameters of the attack; keys are explained in README section 6
+ground_truth/attacks.csv,status,text,,yes,"observed: frames are released. launched_unobserved: created, but none released. censored: never launched"
+ground_truth/attacks.csv,frames_generated,int,frames,yes,Attack frames created
+ground_truth/attacks.csv,frames_dropped_on_bus,int,frames,yes,"Of these, lost on the overloaded bus"
+ground_truth/attacks.csv,frames_removed_offline,int,frames,yes,"Of these, not released because the vehicle was offline"
+ground_truth/attacks.csv,frames_released,int,frames,yes,"Of these, in the released files"
+ground_truth/campaigns.csv,session,text,,yes,Session identifier
+ground_truth/campaigns.csv,campaign,text,,yes,Campaign identifier
+ground_truth/campaigns.csv,scenario,text,,yes,Scenario of the campaign (S3 to S6)
+ground_truth/campaigns.csv,family,text,,yes,Attack family
+ground_truth/campaigns.csv,members,int,,yes,Number of attacked vehicles planned
+ground_truth/campaigns.csv,command_s,float,s since session start,yes,Time of the attacker's command
+ground_truth/campaigns.csv,stop_command,bool,,yes,True if all attacks end on one common command
+ground_truth/campaigns.csv,ratio_level,text,,yes,"Planned share of attack frames, or mixed"
+ground_truth/campaigns.csv,duration_median_s,float,s,yes,Median of the common duration law; empty if each attack has its own
+ground_truth/campaigns.csv,duration_cv,float,,yes,Spread of that law
+ground_truth/campaigns.csv,pattern,text,,yes,Start pattern
+ground_truth/campaigns.csv,member_pattern,text,,yes,Deviation of members (S6)
+ground_truth/campaigns.csv,recipe,text,,yes,"Base recipe of the campaign. With recipe_relation same, every attack uses it; with varied, attacks use it or a variation of it; with different, it is usually not sent at all. Use attacks.csv for what was sent"
+ground_truth/campaigns.csv,recipe_relation,text,,yes,"same, varied or different"
+ground_truth/campaigns.csv,timing,JSON,,yes,"Parameters of the start pattern and the vehicles that deviate"
+ground_truth/lookalike_sets.csv,session,text,,yes,Session identifier
+ground_truth/lookalike_sets.csv,lookalike_set,text,,yes,Identifier of the group
+ground_truth/lookalike_sets.csv,variant,text,,yes,"sep, ovl, cc or twin (see attacks.csv)"
+ground_truth/lookalike_sets.csv,members,int,,yes,Number of attacks planned
+ground_truth/lookalike_sets.csv,family,text,,yes,Attack family
+ground_truth/lookalike_sets.csv,recipe_relation,text,,yes,"same, varied or different"
+ground_truth/lookalike_sets.csv,parameters,JSON,,yes,Parameters shared by the group
+ground_truth/benign_events.csv,session,text,,yes,Session identifier
+ground_truth/benign_events.csv,event,text,,yes,Event; one fleet event covers several vehicles
+ground_truth/benign_events.csv,event_vehicle,text,,yes,Part of the event in one vehicle (key used in the labels)
+ground_truth/benign_events.csv,scope,text,,yes,fleet (several vehicles at about the same time) or vehicle
+ground_truth/benign_events.csv,type,text,,yes,"Fleet: scheduled_poll, ota_rollout, mode_change. Vehicle: diag_session, bus_load_spike, sensor_dropout, ecu_reset"
+ground_truth/benign_events.csv,vehicle,text,,yes,Vehicle
+ground_truth/benign_events.csv,start_s,float,s since session start,yes,Start (true time)
+ground_truth/benign_events.csv,duration_s,float,s,yes,Duration
+ground_truth/benign_events.csv,adds_traffic,bool,,yes,"True: extra frames, labelled event. False: frames are missing, nothing is labelled"
+vehicle_definitions/messages.csv,profile,text,,no,Vehicle model
+vehicle_definitions/messages.csv,message,text,,no,Message name in the DBC file
+vehicle_definitions/messages.csv,can_id,text,,no,CAN identifier (hexadecimal)
+vehicle_definitions/messages.csv,period_ms,float,ms,no,Nominal period; empty for messages without one
+vehicle_definitions/messages.csv,length,int,bytes,no,Payload length
+vehicle_definitions/messages.csv,content,text,,no,"simulated (driving signals), rule_based (body functions), structure_only (changes like a real message but means NOTHING) or constant"

@@ -1,0 +1,205 @@
+set,vehicles,target,family,method,sessions,attacks,seconds,recall,lo,hi,found,AUROC,AUROC_lo,AUROC_hi,false_per_1000,false_lo,false_hi,rankable
+standard,new models,unseen target ID,all,timing and new-ID rule,1,1,8,1,0.025,1,1,0.99682,0.991958,0.999929,4.55459,0.700574,8.96149,False
+standard,new models,unseen target ID,malfunction,timing and new-ID rule,1,1,8,1,0.025,1,1,0.99682,0.991958,0.999929,4.55459,0.700574,8.96149,False
+standard,new models,seen target ID,all,timing and new-ID rule,2,3,50,1,0.158114,1,1,0.999394,0.998609,0.999771,4.55459,0.700574,8.96149,False
+standard,new models,seen target ID,fuzzy,timing and new-ID rule,1,1,8,1,0.025,1,1,0.999143,0.998112,0.999609,4.55459,0.700574,8.96149,False
+standard,new models,seen target ID,malfunction,timing and new-ID rule,1,2,42,1,0.025,1,1,0.999441,0.998731,0.999777,4.55459,0.700574,8.96149,False
+standard,new models,not aimed at one ID,all,timing and new-ID rule,5,11,203,0.940887,0.736044,1,1,0.999118,0.994097,1,4.55459,0.700574,8.96149,False
+standard,new models,not aimed at one ID,flooding,timing and new-ID rule,2,2,19,1,0.158114,1,1,1,1,1,4.55459,0.700574,8.96149,False
+standard,new models,not aimed at one ID,fuzzy,timing and new-ID rule,2,3,92,0.869565,0.636364,1,1,0.998075,0.990775,1,4.55459,0.700574,8.96149,False
+standard,new models,not aimed at one ID,replay,timing and new-ID rule,1,6,92,1,0.025,1,1,0.99998,0.999937,1,4.55459,0.700574,8.96149,False
+standard,known models,seen target ID,all,timing and new-ID rule,5,13,549,0.848816,0.59204,0.999163,0.923077,0.956487,0.880886,0.999981,0.424214,0.168774,0.781946,False
+standard,known models,seen target ID,flooding,timing and new-ID rule,1,3,237,1,0.025,1,1,0.999999,0.999997,1,0.424214,0.168774,0.781946,False
+standard,known models,seen target ID,fuzzy,timing and new-ID rule,2,3,111,0.990991,0.982759,1,1,0.999844,0.999566,0.999997,0.424214,0.168774,0.781946,False
+standard,known models,seen target ID,malfunction,timing and new-ID rule,2,7,201,0.59204,0.52907,0.965517,0.857143,0.88124,0.860295,0.999311,0.424214,0.168774,0.781946,False
+standard,known models,not aimed at one ID,all,timing and new-ID rule,9,37,1008,0.883929,0.68299,0.988444,0.945946,0.999644,0.999351,0.999846,0.424214,0.168774,0.781946,False
+standard,known models,not aimed at one ID,flooding,timing and new-ID rule,5,8,228,0.605263,0.181321,0.995887,0.875,0.99957,0.999158,0.999963,0.424214,0.168774,0.781946,False
+standard,known models,not aimed at one ID,fuzzy,timing and new-ID rule,5,15,536,0.960821,0.607132,0.996764,0.933333,0.999722,0.999352,0.999916,0.424214,0.168774,0.781946,False
+standard,known models,not aimed at one ID,replay,timing and new-ID rule,3,14,244,0.97541,0.75,1,1,0.999544,0.984902,0.999972,0.424214,0.168774,0.781946,False
+standard,new models,unseen target ID,all,isolation forest,1,1,8,1,0.025,1,1,0.999533,0.998578,1,5.37524,2.25522,8.84848,False
+standard,new models,unseen target ID,malfunction,isolation forest,1,1,8,1,0.025,1,1,0.999533,0.998578,1,5.37524,2.25522,8.84848,False
+standard,new models,seen target ID,all,isolation forest,2,3,50,1,0.158114,1,1,0.999719,0.999198,1,5.37524,2.25522,8.84848,False
+standard,new models,seen target ID,fuzzy,isolation forest,1,1,8,1,0.025,1,1,0.999554,0.998674,1,5.37524,2.25522,8.84848,False
+standard,new models,seen target ID,malfunction,isolation forest,1,2,42,1,0.025,1,1,0.999751,0.999199,0.999833,5.37524,2.25522,8.84848,False
+standard,new models,not aimed at one ID,all,isolation forest,5,11,203,0.561576,0.0726709,1,0.818182,0.918064,0.732576,0.999709,5.37524,2.25522,8.84848,False
+standard,new models,not aimed at one ID,flooding,isolation forest,2,2,19,0.736842,0.166667,1,1,0.990856,0.95604,1,5.37524,2.25522,8.84848,False
+standard,new models,not aimed at one ID,fuzzy,isolation forest,2,3,92,0.0869565,0,0.135593,0.333333,0.821274,0.618051,0.926429,5.37524,2.25522,8.84848,False
+standard,new models,not aimed at one ID,replay,isolation forest,1,6,92,1,0.025,1,1,0.999821,0.999442,1,5.37524,2.25522,8.84848,False
+standard,known models,seen target ID,all,isolation forest,5,13,549,0.916211,0.7733,1,0.923077,0.978296,0.942257,0.999969,0.774191,0.314178,1.29057,False
+standard,known models,seen target ID,flooding,isolation forest,1,3,237,1,0.025,1,1,0.999972,0.999908,0.999996,0.774191,0.314178,1.29057,False
+standard,known models,seen target ID,fuzzy,isolation forest,2,3,111,1,0.158114,1,1,0.999883,0.99967,0.999995,0.774191,0.314178,1.29057,False
+standard,known models,seen target ID,malfunction,isolation forest,2,7,201,0.771144,0.738372,0.965517,0.857143,0.940817,0.927308,0.998988,0.774191,0.314178,1.29057,False
+standard,known models,not aimed at one ID,all,isolation forest,9,37,1008,0.344246,0.186968,0.585508,0.540541,0.954293,0.927535,0.986505,0.774191,0.314178,1.29057,False
+standard,known models,not aimed at one ID,flooding,isolation forest,5,8,228,0.429825,0,0.98,0.5,0.935927,0.868174,0.999845,0.774191,0.314178,1.29057,False
+standard,known models,not aimed at one ID,fuzzy,isolation forest,5,15,536,0.188433,0,0.561151,0.466667,0.941944,0.88271,0.980996,0.774191,0.314178,1.29057,False
+standard,known models,not aimed at one ID,replay,isolation forest,3,14,244,0.606557,0.53202,1,0.642857,0.99858,0.956717,0.999719,0.774191,0.314178,1.29057,False
+standard,new models,unseen target ID,all,logistic regression,1,1,8,1,0.025,1,1,0.807743,0.730438,0.863989,208.075,148.902,283.152,False
+standard,new models,unseen target ID,malfunction,logistic regression,1,1,8,1,0.025,1,1,0.807743,0.730438,0.863989,208.075,148.902,283.152,False
+standard,new models,seen target ID,all,logistic regression,2,3,50,1,0.158114,1,1,0.995745,0.992584,0.998403,208.075,148.902,283.152,False
+standard,new models,seen target ID,fuzzy,logistic regression,1,1,8,1,0.025,1,1,0.996066,0.993695,0.998547,208.075,148.902,283.152,False
+standard,new models,seen target ID,malfunction,logistic regression,1,2,42,1,0.025,1,1,0.995684,0.992395,0.997072,208.075,148.902,283.152,False
+standard,new models,not aimed at one ID,all,logistic regression,5,11,203,1,0.478176,1,1,0.992596,0.974233,0.999562,208.075,148.902,283.152,False
+standard,new models,not aimed at one ID,flooding,logistic regression,2,2,19,1,0.158114,1,1,0.99803,0.995819,0.999848,208.075,148.902,283.152,False
+standard,new models,not aimed at one ID,fuzzy,logistic regression,2,3,92,1,0.158114,1,1,0.986851,0.959855,0.999656,208.075,148.902,283.152,False
+standard,new models,not aimed at one ID,replay,logistic regression,1,6,92,1,0.025,1,1,0.997219,0.994584,0.99956,208.075,148.902,283.152,False
+standard,known models,seen target ID,all,logistic regression,5,13,549,0.772313,0.688338,1,0.923077,0.782789,0.694299,0.999997,0.434819,0.186341,0.789909,False
+standard,known models,seen target ID,flooding,logistic regression,1,3,237,0.662447,0.662447,0.662447,1,0.662458,0.662447,0.662467,0.434819,0.186341,0.789909,False
+standard,known models,seen target ID,fuzzy,logistic regression,2,3,111,1,0.158114,1,1,0.999998,0.999992,1,0.434819,0.186341,0.789909,False
+standard,known models,seen target ID,malfunction,logistic regression,2,7,201,0.776119,0.744186,0.965517,0.857143,0.80472,0.770476,0.99939,0.434819,0.186341,0.789909,False
+standard,known models,not aimed at one ID,all,logistic regression,9,37,1008,0.991071,0.976283,1,1,0.999385,0.997391,0.999987,0.434819,0.186341,0.789909,False
+standard,known models,not aimed at one ID,flooding,logistic regression,5,8,228,1,0.478176,1,1,0.999899,0.999698,1,0.434819,0.186341,0.789909,False
+standard,known models,not aimed at one ID,fuzzy,logistic regression,5,15,536,1,0.478176,1,1,0.999991,0.999908,0.999999,0.434819,0.186341,0.789909,False
+standard,known models,not aimed at one ID,replay,logistic regression,3,14,244,0.963115,0.75,1,1,0.997575,0.868125,0.999991,0.434819,0.186341,0.789909,False
+standard,new models,unseen target ID,all,random forest,1,1,8,1,0.025,1,1,0.964843,0.930072,0.994131,329.162,275.977,397.603,False
+standard,new models,unseen target ID,malfunction,random forest,1,1,8,1,0.025,1,1,0.964843,0.930072,0.994131,329.162,275.977,397.603,False
+standard,new models,seen target ID,all,random forest,2,3,50,1,0.158114,1,1,0.98329,0.973032,0.996118,329.162,275.977,397.603,False
+standard,new models,seen target ID,fuzzy,random forest,1,1,8,1,0.025,1,1,0.994317,0.987915,0.997388,329.162,275.977,397.603,False
+standard,new models,seen target ID,malfunction,random forest,1,2,42,1,0.025,1,1,0.98119,0.967825,0.994234,329.162,275.977,397.603,False
+standard,new models,not aimed at one ID,all,random forest,5,11,203,1,0.478176,1,1,0.993992,0.985101,0.998709,329.162,275.977,397.603,False
+standard,new models,not aimed at one ID,flooding,random forest,2,2,19,1,0.158114,1,1,0.977555,0.951327,0.998641,329.162,275.977,397.603,False
+standard,new models,not aimed at one ID,fuzzy,random forest,2,3,92,1,0.158114,1,1,0.992532,0.987009,0.999046,329.162,275.977,397.603,False
+standard,new models,not aimed at one ID,replay,random forest,1,6,92,1,0.025,1,1,0.998847,0.997762,0.999773,329.162,275.977,397.603,False
+standard,known models,seen target ID,all,random forest,5,13,549,0.919854,0.783375,1,0.923077,0.951451,0.867894,1,0.583294,0.212248,1.08695,False
+standard,known models,seen target ID,flooding,random forest,1,3,237,1,0.025,1,1,0.999998,0.999995,1,0.583294,0.212248,1.08695,False
+standard,known models,seen target ID,fuzzy,random forest,2,3,111,1,0.158114,1,1,1,1,1,0.583294,0.212248,1.08695,False
+standard,known models,seen target ID,malfunction,random forest,2,7,201,0.781095,0.75,0.965517,0.857143,0.8674,0.841706,0.9975,0.583294,0.212248,1.08695,False
+standard,known models,not aimed at one ID,all,random forest,9,37,1008,0.999008,0.995266,1,1,0.999995,0.999985,1,0.583294,0.212248,1.08695,False
+standard,known models,not aimed at one ID,flooding,random forest,5,8,228,1,0.478176,1,1,0.999986,0.999959,1,0.583294,0.212248,1.08695,False
+standard,known models,not aimed at one ID,fuzzy,random forest,5,15,536,1,0.478176,1,1,0.999999,0.999998,1,0.583294,0.212248,1.08695,False
+standard,known models,not aimed at one ID,replay,random forest,3,14,244,0.995902,0.75,1,1,0.999995,0.999691,1,0.583294,0.212248,1.08695,False
+standard,new models,unseen target ID,all,gradient boosting,1,1,8,1,0.025,1,1,0.946663,0.900401,0.986595,333.511,280.203,401.883,False
+standard,new models,unseen target ID,malfunction,gradient boosting,1,1,8,1,0.025,1,1,0.946663,0.900401,0.986595,333.511,280.203,401.883,False
+standard,new models,seen target ID,all,gradient boosting,2,3,50,1,0.158114,1,1,0.984699,0.968634,0.997373,333.511,280.203,401.883,False
+standard,new models,seen target ID,fuzzy,gradient boosting,1,1,8,1,0.025,1,1,0.986557,0.969842,0.99486,333.511,280.203,401.883,False
+standard,new models,seen target ID,malfunction,gradient boosting,1,2,42,1,0.025,1,1,0.984345,0.969531,0.997521,333.511,280.203,401.883,False
+standard,new models,not aimed at one ID,all,gradient boosting,5,11,203,1,0.478176,1,1,0.983494,0.960903,0.997588,333.511,280.203,401.883,False
+standard,new models,not aimed at one ID,flooding,gradient boosting,2,2,19,1,0.158114,1,1,0.979728,0.928942,0.997333,333.511,280.203,401.883,False
+standard,new models,not aimed at one ID,fuzzy,gradient boosting,2,3,92,1,0.158114,1,1,0.978142,0.955828,0.996415,333.511,280.203,401.883,False
+standard,new models,not aimed at one ID,replay,gradient boosting,1,6,92,1,0.025,1,1,0.989623,0.976645,0.998367,333.511,280.203,401.883,False
+standard,known models,seen target ID,all,gradient boosting,5,13,549,0.921676,0.788413,1,1,0.953582,0.873724,1,0.636321,0.432454,0.930841,False
+standard,known models,seen target ID,flooding,gradient boosting,1,3,237,1,0.025,1,1,1,1,1,0.636321,0.432454,0.930841,False
+standard,known models,seen target ID,fuzzy,gradient boosting,2,3,111,1,0.158114,1,1,1,0.999999,1,0.636321,0.432454,0.930841,False
+standard,known models,seen target ID,malfunction,gradient boosting,2,7,201,0.78607,0.755814,0.965517,1,0.873216,0.850013,0.990809,0.636321,0.432454,0.930841,False
+standard,known models,not aimed at one ID,all,gradient boosting,9,37,1008,0.998016,0.994253,1,1,0.999501,0.997685,0.999998,0.636321,0.432454,0.930841,False
+standard,known models,not aimed at one ID,flooding,gradient boosting,5,8,228,1,0.478176,1,1,1,1,1,0.636321,0.432454,0.930841,False
+standard,known models,not aimed at one ID,fuzzy,gradient boosting,5,15,536,1,0.478176,1,1,0.999994,0.999969,1,0.636321,0.432454,0.930841,False
+standard,known models,not aimed at one ID,replay,gradient boosting,3,14,244,0.991803,0.75,1,1,0.99795,0.878296,0.999998,0.636321,0.432454,0.930841,False
+standard,new models,unseen target ID,all,XGBoost,1,1,8,1,0.025,1,1,0.987588,0.970792,0.998452,198.392,155.933,257.122,False
+standard,new models,unseen target ID,malfunction,XGBoost,1,1,8,1,0.025,1,1,0.987588,0.970792,0.998452,198.392,155.933,257.122,False
+standard,new models,seen target ID,all,XGBoost,2,3,50,1,0.158114,1,1,0.982657,0.962236,0.995381,198.392,155.933,257.122,False
+standard,new models,seen target ID,fuzzy,XGBoost,1,1,8,1,0.025,1,1,0.980646,0.958807,0.9912,198.392,155.933,257.122,False
+standard,new models,seen target ID,malfunction,XGBoost,1,2,42,1,0.025,1,1,0.98304,0.968348,0.995786,198.392,155.933,257.122,False
+standard,new models,not aimed at one ID,all,XGBoost,5,11,203,1,0.478176,1,1,0.985253,0.967617,0.997614,198.392,155.933,257.122,False
+standard,new models,not aimed at one ID,flooding,XGBoost,2,2,19,1,0.158114,1,1,0.987164,0.965151,0.998042,198.392,155.933,257.122,False
+standard,new models,not aimed at one ID,fuzzy,XGBoost,2,3,92,1,0.158114,1,1,0.98544,0.969261,0.997448,198.392,155.933,257.122,False
+standard,new models,not aimed at one ID,replay,XGBoost,1,6,92,1,0.025,1,1,0.98467,0.965738,0.997712,198.392,155.933,257.122,False
+standard,known models,seen target ID,all,XGBoost,5,13,549,0.921676,0.788413,1,1,0.965555,0.907782,1,0.699953,0.197197,1.34847,False
+standard,known models,seen target ID,flooding,XGBoost,1,3,237,1,0.025,1,1,0.999994,0.999983,1,0.699953,0.197197,1.34847,False
+standard,known models,seen target ID,fuzzy,XGBoost,2,3,111,1,0.158114,1,1,0.999999,0.999997,1,0.699953,0.197197,1.34847,False
+standard,known models,seen target ID,malfunction,XGBoost,2,7,201,0.78607,0.755814,0.965517,1,0.905926,0.888542,0.983864,0.699953,0.197197,1.34847,False
+standard,known models,not aimed at one ID,all,XGBoost,9,37,1008,0.999008,0.995266,1,1,0.99968,0.998491,1,0.699953,0.197197,1.34847,False
+standard,known models,not aimed at one ID,flooding,XGBoost,5,8,228,1,0.478176,1,1,0.999996,0.99999,1,0.699953,0.197197,1.34847,False
+standard,known models,not aimed at one ID,fuzzy,XGBoost,5,15,536,1,0.478176,1,1,0.999997,0.999991,1,0.699953,0.197197,1.34847,False
+standard,known models,not aimed at one ID,replay,XGBoost,3,14,244,0.995902,0.75,1,1,0.998688,0.921396,1,0.699953,0.197197,1.34847,False
+full,new models,unseen target ID,all,timing and new-ID rule,5,6,136,0.477941,0,1,0.5,0.78987,0.514689,0.998934,5.43223,2.93222,7.96829,False
+full,new models,unseen target ID,malfunction,timing and new-ID rule,5,6,136,0.477941,0,1,0.5,0.78987,0.514689,0.998934,5.43223,2.93222,7.96829,False
+full,new models,seen target ID,all,timing and new-ID rule,7,10,352,0.46875,0.110117,1,0.7,0.838625,0.702337,0.999604,5.43223,2.93222,7.96829,False
+full,new models,seen target ID,fuzzy,timing and new-ID rule,2,3,27,0.888889,0.842105,1,1,0.991584,0.987494,0.999162,5.43223,2.93222,7.96829,False
+full,new models,seen target ID,malfunction,timing and new-ID rule,5,7,325,0.433846,0,1,0.571429,0.825917,0.669536,0.999963,5.43223,2.93222,7.96829,False
+full,new models,not aimed at one ID,all,timing and new-ID rule,15,41,750,0.916,0.791494,0.968376,0.926829,0.993265,0.975465,0.999053,5.43223,2.93222,7.96829,True
+full,new models,not aimed at one ID,flooding,timing and new-ID rule,6,9,151,0.834437,0.323077,1,0.777778,0.972873,0.867444,1,5.43223,2.93222,7.96829,False
+full,new models,not aimed at one ID,fuzzy,timing and new-ID rule,5,11,290,0.896552,0.304509,0.987395,0.909091,0.997851,0.989616,0.999393,5.43223,2.93222,7.96829,False
+full,new models,not aimed at one ID,replay,timing and new-ID rule,4,21,309,0.97411,0.9,0.995634,1,0.998927,0.996095,0.999912,5.43223,2.93222,7.96829,False
+full,known models,seen target ID,all,timing and new-ID rule,14,38,1582,0.783186,0.52832,0.944598,0.789474,0.919371,0.812134,0.986453,0.49039,0.261096,0.767083,True
+full,known models,seen target ID,flooding,timing and new-ID rule,3,7,399,0.994987,0.987342,1,1,0.999833,0.999471,1,0.49039,0.261096,0.767083,False
+full,known models,seen target ID,fuzzy,timing and new-ID rule,3,4,119,0.966387,0.625,1,1,0.999821,0.999351,0.999996,0.49039,0.261096,0.767083,False
+full,known models,seen target ID,malfunction,timing and new-ID rule,8,27,1064,0.683271,0.307984,0.914484,0.703704,0.8802,0.714035,0.975113,0.49039,0.261096,0.767083,False
+full,known models,not aimed at one ID,all,timing and new-ID rule,23,137,3005,0.843927,0.715598,0.91683,0.905109,0.999541,0.999315,0.999716,0.49039,0.261096,0.767083,True
+full,known models,not aimed at one ID,flooding,timing and new-ID rule,10,25,664,0.572289,0.19186,0.868041,0.72,0.999306,0.99882,0.999608,0.49039,0.261096,0.767083,True
+full,known models,not aimed at one ID,fuzzy,timing and new-ID rule,11,43,1129,0.900797,0.749332,0.973541,0.883721,0.999594,0.999369,0.999791,0.49039,0.261096,0.767083,True
+full,known models,not aimed at one ID,replay,timing and new-ID rule,6,69,1212,0.939769,0.920823,0.97619,0.985507,0.99962,0.999183,0.999845,0.49039,0.261096,0.767083,False
+full,new models,unseen target ID,all,isolation forest,5,6,136,0.551471,0,1,0.5,0.709294,0.356668,0.999883,8.73751,5.83124,13.2745,False
+full,new models,unseen target ID,malfunction,isolation forest,5,6,136,0.551471,0,1,0.5,0.709294,0.356668,0.999883,8.73751,5.83124,13.2745,False
+full,new models,seen target ID,all,isolation forest,7,10,352,0.542614,0.236956,1,0.8,0.891359,0.773123,0.999872,8.73751,5.83124,13.2745,False
+full,new models,seen target ID,fuzzy,isolation forest,2,3,27,0.925926,0.894737,1,1,0.986325,0.97817,0.999914,8.73751,5.83124,13.2745,False
+full,new models,seen target ID,malfunction,isolation forest,5,7,325,0.510769,0.13587,1,0.714286,0.88347,0.747354,0.999972,8.73751,5.83124,13.2745,False
+full,new models,not aimed at one ID,all,isolation forest,15,41,750,0.550667,0.30254,0.77331,0.780488,0.86327,0.723982,0.95409,8.73751,5.83124,13.2745,True
+full,new models,not aimed at one ID,flooding,isolation forest,6,9,151,0.397351,0.0827756,0.921486,0.666667,0.684728,0.453497,0.997525,8.73751,5.83124,13.2745,False
+full,new models,not aimed at one ID,fuzzy,isolation forest,5,11,290,0.255172,0,0.357298,0.454545,0.812825,0.519555,0.872562,8.73751,5.83124,13.2745,False
+full,new models,not aimed at one ID,replay,isolation forest,4,21,309,0.902913,0.45,1,1,0.997862,0.994376,0.999849,8.73751,5.83124,13.2745,False
+full,known models,seen target ID,all,isolation forest,14,38,1582,0.815424,0.571423,0.956771,0.815789,0.90067,0.754108,0.984057,0.628229,0.378348,0.918269,True
+full,known models,seen target ID,flooding,isolation forest,3,7,399,0.997494,0.993671,1,1,0.999606,0.998958,0.999984,0.628229,0.378348,0.918269,False
+full,known models,seen target ID,fuzzy,isolation forest,3,4,119,1,0.292402,1,1,0.999843,0.999493,0.999971,0.628229,0.378348,0.918269,False
+full,known models,seen target ID,malfunction,isolation forest,8,27,1064,0.726504,0.348637,0.926766,0.740741,0.852477,0.584263,0.972703,0.628229,0.378348,0.918269,False
+full,known models,not aimed at one ID,all,isolation forest,23,137,3005,0.392679,0.163863,0.596257,0.518248,0.935454,0.883137,0.968038,0.628229,0.378348,0.918269,True
+full,known models,not aimed at one ID,flooding,isolation forest,10,25,664,0.14759,0,0.517162,0.16,0.825735,0.725711,0.914457,0.628229,0.378348,0.918269,True
+full,known models,not aimed at one ID,fuzzy,isolation forest,11,43,1129,0.116918,0.0339335,0.241519,0.27907,0.931509,0.904373,0.956457,0.628229,0.378348,0.918269,True
+full,known models,not aimed at one ID,replay,isolation forest,6,69,1212,0.783828,0.607967,0.923413,0.797101,0.99924,0.998032,0.999637,0.628229,0.378348,0.918269,False
+full,new models,unseen target ID,all,logistic regression,5,6,136,0.647059,0.266667,0.977509,0.833333,0.805247,0.657134,0.921428,178.804,154.892,210.54,False
+full,new models,unseen target ID,malfunction,logistic regression,5,6,136,0.647059,0.266667,0.977509,0.833333,0.805247,0.657134,0.921428,178.804,154.892,210.54,False
+full,new models,seen target ID,all,logistic regression,7,10,352,0.696023,0.435256,1,1,0.785764,0.63433,0.992524,178.804,154.892,210.54,False
+full,new models,seen target ID,fuzzy,logistic regression,2,3,27,0.962963,0.947368,1,1,0.967819,0.953774,0.99443,178.804,154.892,210.54,False
+full,new models,seen target ID,malfunction,logistic regression,5,7,325,0.673846,0.351351,1,1,0.770639,0.601342,0.994405,178.804,154.892,210.54,False
+full,new models,not aimed at one ID,all,logistic regression,15,41,750,0.930667,0.841491,0.994311,1,0.948998,0.893101,0.983071,178.804,154.892,210.54,True
+full,new models,not aimed at one ID,flooding,logistic regression,6,9,151,0.900662,0.558752,1,1,0.918101,0.637659,0.99545,178.804,154.892,210.54,False
+full,new models,not aimed at one ID,fuzzy,logistic regression,5,11,290,1,0.478176,1,1,0.986784,0.955691,0.993557,178.804,154.892,210.54,False
+full,new models,not aimed at one ID,replay,logistic regression,4,21,309,0.880259,0.55,0.995434,1,0.928633,0.859258,0.986274,178.804,154.892,210.54,False
+full,known models,seen target ID,all,logistic regression,14,38,1582,0.758534,0.521871,0.915169,0.789474,0.855007,0.723805,0.957523,0.52485,0.273423,0.823421,True
+full,known models,seen target ID,flooding,logistic regression,3,7,399,0.796992,0.662447,1,1,0.7995,0.662449,1,0.52485,0.273423,0.823421,False
+full,known models,seen target ID,fuzzy,logistic regression,3,4,119,1,0.292402,1,1,0.999993,0.99991,1,0.52485,0.273423,0.823421,False
+full,known models,seen target ID,malfunction,logistic regression,8,27,1064,0.717105,0.318053,0.925479,0.703704,0.859607,0.676824,0.971084,0.52485,0.273423,0.823421,False
+full,known models,not aimed at one ID,all,logistic regression,23,137,3005,0.972047,0.951068,0.995849,0.985401,0.999212,0.998212,0.99991,0.52485,0.273423,0.823421,True
+full,known models,not aimed at one ID,flooding,logistic regression,10,25,664,0.996988,0.992672,1,1,0.999894,0.999788,0.999958,0.52485,0.273423,0.823421,True
+full,known models,not aimed at one ID,fuzzy,logistic regression,11,43,1129,0.998229,0.995391,1,1,0.999976,0.999941,0.999995,0.52485,0.273423,0.823421,True
+full,known models,not aimed at one ID,replay,logistic regression,6,69,1212,0.933993,0.918411,0.971022,0.971014,0.998127,0.994068,0.99975,0.52485,0.273423,0.823421,False
+full,new models,unseen target ID,all,random forest,5,6,136,0.735294,0.410256,1,1,0.833452,0.635161,0.984664,289.616,261.731,326.892,False
+full,new models,unseen target ID,malfunction,random forest,5,6,136,0.735294,0.410256,1,1,0.833452,0.635161,0.984664,289.616,261.731,326.892,False
+full,new models,seen target ID,all,random forest,7,10,352,0.784091,0.599944,1,1,0.780137,0.618172,0.99293,289.616,261.731,326.892,False
+full,new models,seen target ID,fuzzy,random forest,2,3,27,1,0.158114,1,1,0.988351,0.98158,0.998504,289.616,261.731,326.892,False
+full,new models,seen target ID,malfunction,random forest,5,7,325,0.766154,0.540541,1,1,0.762839,0.581594,0.994025,289.616,261.731,326.892,False
+full,new models,not aimed at one ID,all,random forest,15,41,750,0.982667,0.92287,1,1,0.989008,0.967263,0.997178,289.616,261.731,326.892,True
+full,new models,not aimed at one ID,flooding,random forest,6,9,151,0.913907,0.558752,1,1,0.961986,0.837235,0.997766,289.616,261.731,326.892,False
+full,new models,not aimed at one ID,fuzzy,random forest,5,11,290,1,0.478176,1,1,0.994426,0.991107,0.999286,289.616,261.731,326.892,False
+full,new models,not aimed at one ID,replay,random forest,4,21,309,1,0.397635,1,1,0.997129,0.994049,0.999612,289.616,261.731,326.892,False
+full,known models,seen target ID,all,random forest,14,38,1582,0.824905,0.58968,0.96847,0.842105,0.921154,0.804249,0.990271,0.38701,0.253285,0.566183,True
+full,known models,seen target ID,flooding,random forest,3,7,399,1,0.292402,1,1,0.999996,0.999992,0.999999,0.38701,0.253285,0.566183,False
+full,known models,seen target ID,fuzzy,random forest,3,4,119,1,0.292402,1,1,0.999999,0.999995,1,0.38701,0.253285,0.566183,False
+full,known models,seen target ID,malfunction,random forest,8,27,1064,0.739662,0.380254,0.945723,0.777778,0.88277,0.704406,0.98353,0.38701,0.253285,0.566183,False
+full,known models,not aimed at one ID,all,random forest,23,137,3005,0.998669,0.996998,1,1,0.999994,0.999988,0.999999,0.38701,0.253285,0.566183,True
+full,known models,not aimed at one ID,flooding,random forest,10,25,664,1,0.691503,1,1,0.999992,0.999982,0.999999,0.38701,0.253285,0.566183,True
+full,known models,not aimed at one ID,fuzzy,random forest,11,43,1129,1,0.715086,1,1,0.999999,0.999997,1,0.38701,0.253285,0.566183,True
+full,known models,not aimed at one ID,replay,random forest,6,69,1212,0.9967,0.988471,1,1,0.99999,0.999976,0.999999,0.38701,0.253285,0.566183,False
+full,new models,unseen target ID,all,gradient boosting,5,6,136,0.735294,0.410256,1,1,0.808256,0.577885,0.975859,295.038,267.665,329.806,False
+full,new models,unseen target ID,malfunction,gradient boosting,5,6,136,0.735294,0.410256,1,1,0.808256,0.577885,0.975859,295.038,267.665,329.806,False
+full,new models,seen target ID,all,gradient boosting,7,10,352,0.798295,0.611317,1,1,0.827235,0.679647,0.994093,295.038,267.665,329.806,False
+full,new models,seen target ID,fuzzy,gradient boosting,2,3,27,1,0.158114,1,1,0.987665,0.980177,0.995134,295.038,267.665,329.806,False
+full,new models,seen target ID,malfunction,gradient boosting,5,7,325,0.781538,0.556962,1,1,0.813907,0.644335,0.994871,295.038,267.665,329.806,False
+full,new models,not aimed at one ID,all,gradient boosting,15,41,750,0.994667,0.976268,1,1,0.980748,0.962317,0.991458,295.038,267.665,329.806,True
+full,new models,not aimed at one ID,flooding,gradient boosting,6,9,151,0.97351,0.864231,1,1,0.968808,0.8681,0.995972,295.038,267.665,329.806,False
+full,new models,not aimed at one ID,fuzzy,gradient boosting,5,11,290,1,0.478176,1,1,0.984914,0.976058,0.994509,295.038,267.665,329.806,False
+full,new models,not aimed at one ID,replay,gradient boosting,4,21,309,1,0.397635,1,1,0.982673,0.965729,0.994608,295.038,267.665,329.806,False
+full,known models,seen target ID,all,gradient boosting,14,38,1582,0.824273,0.586109,0.96847,0.842105,0.923725,0.801141,0.992958,0.543405,0.418883,0.686274,True
+full,known models,seen target ID,flooding,gradient boosting,3,7,399,1,0.292402,1,1,0.999999,0.999979,1,0.543405,0.418883,0.686274,False
+full,known models,seen target ID,fuzzy,gradient boosting,3,4,119,1,0.292402,1,1,1,0.999999,1,0.543405,0.418883,0.686274,False
+full,known models,seen target ID,malfunction,gradient boosting,8,27,1064,0.738722,0.374354,0.94397,0.777778,0.886591,0.695372,0.98703,0.543405,0.418883,0.686274,False
+full,known models,not aimed at one ID,all,gradient boosting,23,137,3005,0.997338,0.994838,0.999441,1,0.999598,0.999031,0.99999,0.543405,0.418883,0.686274,True
+full,known models,not aimed at one ID,flooding,gradient boosting,10,25,664,1,0.691503,1,1,1,1,1,0.543405,0.418883,0.686274,True
+full,known models,not aimed at one ID,fuzzy,gradient boosting,11,43,1129,1,0.715086,1,1,0.999996,0.999989,0.999999,0.543405,0.418883,0.686274,True
+full,known models,not aimed at one ID,replay,gradient boosting,6,69,1212,0.993399,0.985587,0.997295,1,0.999006,0.995457,0.999977,0.543405,0.418883,0.686274,False
+full,new models,unseen target ID,all,XGBoost,5,6,136,0.742647,0.410256,1,1,0.846573,0.643491,0.992849,157.315,136.48,186.622,False
+full,new models,unseen target ID,malfunction,XGBoost,5,6,136,0.742647,0.410256,1,1,0.846573,0.643491,0.992849,157.315,136.48,186.622,False
+full,new models,seen target ID,all,XGBoost,7,10,352,0.715909,0.504074,1,1,0.822813,0.707773,0.988846,157.315,136.48,186.622,False
+full,new models,seen target ID,fuzzy,XGBoost,2,3,27,0.962963,0.947368,1,1,0.983173,0.976542,0.991936,157.315,136.48,186.622,False
+full,new models,seen target ID,malfunction,XGBoost,5,7,325,0.695385,0.461957,1,1,0.809491,0.680991,0.990166,157.315,136.48,186.622,False
+full,new models,not aimed at one ID,all,XGBoost,15,41,750,0.985333,0.934736,1,1,0.986946,0.970037,0.994569,157.315,136.48,186.622,True
+full,new models,not aimed at one ID,flooding,XGBoost,6,9,151,0.927152,0.626636,1,1,0.968719,0.880259,0.993519,157.315,136.48,186.622,False
+full,new models,not aimed at one ID,fuzzy,XGBoost,5,11,290,1,0.478176,1,1,0.993099,0.985591,0.996695,157.315,136.48,186.622,False
+full,new models,not aimed at one ID,replay,XGBoost,4,21,309,1,0.397635,1,1,0.990079,0.982463,0.995734,157.315,136.48,186.622,False
+full,known models,seen target ID,all,XGBoost,14,38,1582,0.824905,0.588936,0.96847,0.868421,0.926061,0.79758,0.993795,0.442676,0.229024,0.782024,True
+full,known models,seen target ID,flooding,XGBoost,3,7,399,1,0.292402,1,1,0.999993,0.999983,1,0.442676,0.229024,0.782024,False
+full,known models,seen target ID,fuzzy,XGBoost,3,4,119,1,0.292402,1,1,0.999999,0.999996,1,0.442676,0.229024,0.782024,False
+full,known models,seen target ID,malfunction,XGBoost,8,27,1064,0.739662,0.37765,0.944847,0.814815,0.890067,0.683578,0.988748,0.442676,0.229024,0.782024,False
+full,known models,not aimed at one ID,all,XGBoost,23,137,3005,0.998336,0.997057,0.999492,1,0.999564,0.999011,0.999949,0.442676,0.229024,0.782024,True
+full,known models,not aimed at one ID,flooding,XGBoost,10,25,664,0.998494,0.99681,1,1,0.998905,0.99768,1,0.442676,0.229024,0.782024,True
+full,known models,not aimed at one ID,fuzzy,XGBoost,11,43,1129,1,0.715086,1,1,0.999996,0.999988,1,0.442676,0.229024,0.782024,True
+full,known models,not aimed at one ID,replay,XGBoost,6,69,1212,0.9967,0.988827,0.998612,1,0.999524,0.997486,0.999984,0.442676,0.229024,0.782024,False

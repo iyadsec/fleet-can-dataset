@@ -1,0 +1,132 @@
+VERSION ""
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: ABS BCM BMS CLU ECM EPS TCM
+
+
+BO_ 896 H_VEH_SPEED: 8 ABS
+ SG_ H_VEH_SPEED_Checksum : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ H_VEH_SPEED_Counter : 48|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HAccel : 16|16@1- (0.001,0) [-32.768|32.767] "m/s^2" Vector__XXX
+ SG_ HSpeed : 0|16@1+ (0.01,0) [0|655.35] "km/h" Vector__XXX
+
+BO_ 672 H_ENGINE: 8 ECM
+ SG_ H_ENGINE_Checksum : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ H_ENGINE_Counter : 48|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HThrottle : 32|8@1+ (0.4,0) [0|102] "%" Vector__XXX
+ SG_ HTorque : 16|12@1+ (0.5,0) [0|2047.5] "Nm" Vector__XXX
+ SG_ HRpm : 0|16@1+ (0.25,0) [0|16383.75] "rpm" Vector__XXX
+
+BO_ 852 H_PEDALS: 8 ECM
+ SG_ H_PEDALS_Checksum : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ H_PEDALS_Counter : 48|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HBrake_on : 8|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ HPedal : 0|8@1+ (0.4,0) [0|102] "%" Vector__XXX
+
+BO_ 892 H_STEERING: 8 EPS
+ SG_ H_STEERING_Checksum : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ H_STEERING_Counter : 48|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HYaw : 16|16@1- (0.01,0) [-327.68|327.67] "deg/s" Vector__XXX
+ SG_ HAngle : 0|16@1- (0.1,0) [-3276.8|3276.7] "deg" Vector__XXX
+
+BO_ 696 H_BRAKE: 8 ABS
+ SG_ H_BRAKE_Checksum : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ H_BRAKE_Counter : 48|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HDecel : 8|16@1+ (0.001,0) [0|65.535] "m/s^2" Vector__XXX
+ SG_ HBrake_on : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 899 H_WHEEL_SPEEDS: 8 ABS
+ SG_ HWrr : 48|16@1+ (0.01,0) [0|655.35] "km/h" Vector__XXX
+ SG_ HWrl : 32|16@1+ (0.01,0) [0|655.35] "km/h" Vector__XXX
+ SG_ HWfr : 16|16@1+ (0.01,0) [0|655.35] "km/h" Vector__XXX
+ SG_ HWfl : 0|16@1+ (0.01,0) [0|655.35] "km/h" Vector__XXX
+
+BO_ 960 H_CHASSIS: 8 ABS
+ SG_ H_CHASSIS_Checksum : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ H_CHASSIS_Counter : 48|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HYaw : 16|16@1- (0.01,0) [-327.68|327.67] "deg/s" Vector__XXX
+ SG_ HLat : 0|16@1- (0.001,0) [-32.768|32.767] "m/s^2" Vector__XXX
+
+BO_ 1120 H_CLUSTER: 8 CLU
+ SG_ H_CLUSTER_Checksum : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ H_CLUSTER_Counter : 48|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HFuel : 16|8@1+ (0.4,0) [0|102] "%" Vector__XXX
+ SG_ HDisp_rpm : 8|8@1+ (32,0) [0|8160] "rpm" Vector__XXX
+ SG_ HDisp_speed : 0|8@1+ (1,0) [0|255] "km/h" Vector__XXX
+
+BO_ 1016 H_HEARTBEAT_ECM: 8 ECM
+ SG_ H_HEARTBEAT_ECM_Config : 0|32@1+ (1,0) [0|4294967295] "" Vector__XXX
+
+BO_ 902 H_BATTERY: 8 BMS
+ SG_ H_BATTERY_Counter : 56|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ HBatt : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+
+BO_ 1212 H_BODY: 8 BCM
+ SG_ HLock : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ HHead : 2|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ HTurn : 0|2@1+ (1,0) [0|3] "" Vector__XXX
+
+BO_ 1180 H_HEARTBEAT_BCM: 8 BCM
+ SG_ H_HEARTBEAT_BCM_Config : 0|32@1+ (1,0) [0|4294967295] "" Vector__XXX
+
+BO_ 1364 H_TRANSMISSION: 8 TCM
+ SG_ HGear : 0|4@1+ (1,0) [0|15] "" Vector__XXX
+
+BO_ 905 H_TURN_LAMP: 1 BCM
+ SG_ HTurn : 0|2@1+ (1,0) [0|3] "" Vector__XXX
+
+BO_ 908 H_FUEL_ODO: 4 CLU
+ SG_ HOdo : 8|24@1+ (0.1,0) [0|1677721.5] "km" Vector__XXX
+ SG_ HFuel : 0|8@1+ (0.4,0) [0|102] "%" Vector__XXX
+
+BO_ 911 H_TEMPS: 3 ECM
+ SG_ HAmbient : 16|8@1+ (0.5,-40) [-40|87.5] "C" Vector__XXX
+ SG_ HOil : 8|8@1+ (1,-40) [-40|215] "C" Vector__XXX
+ SG_ HCoolant : 0|8@1+ (1,-40) [-40|215] "C" Vector__XXX
+
+BO_ 914 H_COMFORT_REQUEST: 8 BCM
+ SG_ H_COMFORT_REQUEST_Code : 0|3@1+ (1,0) [0|7] "" Vector__XXX
+
+
+
+
+
+
+
+
+
+
+
+

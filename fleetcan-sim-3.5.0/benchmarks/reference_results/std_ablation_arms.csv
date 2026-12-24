@@ -1,0 +1,769 @@
+cars,method,measure,arm,value,lo,hi,seconds,sessions
+lightweight,timing alone,"false alarms, all normal",full,0.818913,0.353837,1.67107,891426,84
+lightweight,timing alone,"false alarms, all normal",without irregular,1.15321,0.652094,1.9022,891426,84
+lightweight,timing alone,"false alarms, all normal",volume control,0.818913,0.353837,1.67107,891426,84
+lightweight,logistic regression,"false alarms, all normal",full,6.75098,2.93163,11.3077,891426,84
+lightweight,logistic regression,"false alarms, all normal",without irregular,1.53574,0.769424,2.67539,891426,84
+lightweight,logistic regression,"false alarms, all normal",volume control,6.19569,2.66075,10.3833,891426,84
+lightweight,isolation forest,"false alarms, all normal",full,0.934458,0.763854,1.14148,891426,84
+lightweight,isolation forest,"false alarms, all normal",without irregular,0.825643,0.699757,0.956003,891426,84
+lightweight,isolation forest,"false alarms, all normal",volume control,0.830131,0.684179,1.00849,891426,84
+lightweight,random forest,"false alarms, all normal",full,9.47134,4.05786,16.2052,891426,84
+lightweight,random forest,"false alarms, all normal",without irregular,0,0,42.9649,891426,84
+lightweight,random forest,"false alarms, all normal",volume control,9.39169,4.08898,15.9768,891426,84
+lightweight,gradient boosting,"false alarms, all normal",full,9.79778,4.40555,16.6364,891426,84
+lightweight,gradient boosting,"false alarms, all normal",without irregular,0.463303,0.265784,0.709363,891426,84
+lightweight,gradient boosting,"false alarms, all normal",volume control,9.35692,4.13509,15.8581,891426,84
+lightweight,timing and new-ID rule,"false alarms, all normal",full,0.920996,0.428603,1.74094,891426,84
+lightweight,timing and new-ID rule,"false alarms, all normal",without irregular,1.15321,0.625861,1.94696,891426,84
+lightweight,timing and new-ID rule,"false alarms, all normal",volume control,0.920996,0.428603,1.74094,891426,84
+lightweight,XGBoost,"false alarms, all normal",full,5.90178,2.67584,10.0614,891426,84
+lightweight,XGBoost,"false alarms, all normal",without irregular,1.23061,0.545907,2.13924,891426,84
+lightweight,XGBoost,"false alarms, all normal",volume control,5.6662,2.51883,9.75299,891426,84
+lightweight,known-ID list alone,"false alarms, all normal",full,1.30241,0.132378,2.92087,891426,84
+lightweight,known-ID list alone,"false alarms, all normal",without irregular,0.830131,0.0382798,2.02843,891426,84
+lightweight,known-ID list alone,"false alarms, all normal",volume control,1.30241,0.132378,2.92087,891426,84
+lightweight,timing alone,"false alarms, all irregular",full,19.9432,7.86609,44.487,36604,83
+lightweight,timing alone,"false alarms, all irregular",without irregular,28.0844,14.861,53.029,36604,83
+lightweight,timing alone,"false alarms, all irregular",volume control,19.9432,7.86609,44.487,36604,83
+lightweight,logistic regression,"false alarms, all irregular",full,56.0321,18.1746,105.061,36604,83
+lightweight,logistic regression,"false alarms, all irregular",without irregular,31.5266,14.6231,64.0229,36604,83
+lightweight,logistic regression,"false alarms, all irregular",volume control,55.0486,17.5138,103.578,36604,83
+lightweight,isolation forest,"false alarms, all irregular",full,10.2721,6.53895,17.2421,36604,83
+lightweight,isolation forest,"false alarms, all irregular",without irregular,9.2886,5.78153,15.6046,36604,83
+lightweight,isolation forest,"false alarms, all irregular",volume control,10.3541,6.56228,17.4299,36604,83
+lightweight,random forest,"false alarms, all irregular",full,39.176,11.024,77.0206,36604,83
+lightweight,random forest,"false alarms, all irregular",without irregular,0,0,43.4712,36604,83
+lightweight,random forest,"false alarms, all irregular",volume control,39.941,12.0608,77.3015,36604,83
+lightweight,gradient boosting,"false alarms, all irregular",full,39.3673,11.7522,75.8164,36604,83
+lightweight,gradient boosting,"false alarms, all irregular",without irregular,11.0917,6.89937,17.111,36604,83
+lightweight,gradient boosting,"false alarms, all irregular",volume control,40.5693,12.4901,77.494,36604,83
+lightweight,timing and new-ID rule,"false alarms, all irregular",full,22.4292,9.68901,46.7537,36604,83
+lightweight,timing and new-ID rule,"false alarms, all irregular",without irregular,28.0844,14.5802,52.3841,36604,83
+lightweight,timing and new-ID rule,"false alarms, all irregular",volume control,22.4292,9.68901,46.7537,36604,83
+lightweight,XGBoost,"false alarms, all irregular",full,39.1214,10.6281,75.3639,36604,83
+lightweight,XGBoost,"false alarms, all irregular",without irregular,29.8601,14.4417,51.1629,36604,83
+lightweight,XGBoost,"false alarms, all irregular",volume control,40.5147,12.1297,77.4479,36604,83
+lightweight,known-ID list alone,"false alarms, all irregular",full,29.1498,1.07557,65.2783,36604,83
+lightweight,known-ID list alone,"false alarms, all irregular",without irregular,20.2164,1.1733,45.913,36604,83
+lightweight,known-ID list alone,"false alarms, all irregular",volume control,29.1498,1.07557,65.2783,36604,83
+lightweight,timing alone,"false alarms, B-diag",full,14.4872,1.45369,33.1003,5177,62
+lightweight,timing alone,"false alarms, B-diag",without irregular,60.6529,28.6971,89.3219,5177,62
+lightweight,timing alone,"false alarms, B-diag",volume control,14.4872,1.45369,33.1003,5177,62
+lightweight,logistic regression,"false alarms, B-diag",full,42.6888,18.0004,75.6808,5177,62
+lightweight,logistic regression,"false alarms, B-diag",without irregular,69.3452,32.6818,106.606,5177,62
+lightweight,logistic regression,"false alarms, B-diag",volume control,39.4051,15.5087,73.1786,5177,62
+lightweight,isolation forest,"false alarms, B-diag",full,4.44273,0.703709,10.3026,5177,62
+lightweight,isolation forest,"false alarms, B-diag",without irregular,0.772648,0,2.33804,5177,62
+lightweight,isolation forest,"false alarms, B-diag",volume control,6.56751,1.11369,15.7389,5177,62
+lightweight,random forest,"false alarms, B-diag",full,19.3162,1.1317,49.5686,5177,62
+lightweight,random forest,"false alarms, B-diag",without irregular,0,0,57.7626,5177,62
+lightweight,random forest,"false alarms, B-diag",volume control,20.8615,1.93905,50.2759,5177,62
+lightweight,gradient boosting,"false alarms, B-diag",full,21.441,3.13431,50.6964,5177,62
+lightweight,gradient boosting,"false alarms, B-diag",without irregular,44.8136,24.3689,68.9599,5177,62
+lightweight,gradient boosting,"false alarms, B-diag",volume control,21.2478,2.20236,52.5727,5177,62
+lightweight,timing and new-ID rule,"false alarms, B-diag",full,31.4854,7.45692,66.0722,5177,62
+lightweight,timing and new-ID rule,"false alarms, B-diag",without irregular,71.0836,34.3877,107.805,5177,62
+lightweight,timing and new-ID rule,"false alarms, B-diag",volume control,31.4854,7.45692,66.0722,5177,62
+lightweight,XGBoost,"false alarms, B-diag",full,18.5436,0.454501,48.6038,5177,62
+lightweight,XGBoost,"false alarms, B-diag",without irregular,41.3367,18.7408,71.1032,5177,62
+lightweight,XGBoost,"false alarms, B-diag",volume control,18.7367,0,48.6535,5177,62
+lightweight,known-ID list alone,"false alarms, B-diag",full,17.1914,0,47.0761,5177,62
+lightweight,known-ID list alone,"false alarms, B-diag",without irregular,18.7367,0,47.518,5177,62
+lightweight,known-ID list alone,"false alarms, B-diag",volume control,17.1914,0,47.0761,5177,62
+lightweight,timing alone,"false alarms, B-reset",full,3.7037,0,12.5469,540,66
+lightweight,timing alone,"false alarms, B-reset",without irregular,3.7037,0,12.5469,540,66
+lightweight,timing alone,"false alarms, B-reset",volume control,3.7037,0,12.5469,540,66
+lightweight,logistic regression,"false alarms, B-reset",full,3.7037,0,11.4449,540,66
+lightweight,logistic regression,"false alarms, B-reset",without irregular,0,0,54.3588,540,66
+lightweight,logistic regression,"false alarms, B-reset",volume control,3.7037,0,11.4449,540,66
+lightweight,isolation forest,"false alarms, B-reset",full,27.7778,14.3136,45.921,540,66
+lightweight,isolation forest,"false alarms, B-reset",without irregular,22.2222,7.66284,41.8703,540,66
+lightweight,isolation forest,"false alarms, B-reset",volume control,22.2222,10.1611,37.7358,540,66
+lightweight,random forest,"false alarms, B-reset",full,3.7037,0,11.4449,540,66
+lightweight,random forest,"false alarms, B-reset",without irregular,0,0,54.3588,540,66
+lightweight,random forest,"false alarms, B-reset",volume control,3.7037,0,11.4449,540,66
+lightweight,gradient boosting,"false alarms, B-reset",full,5.55556,0,14.2862,540,66
+lightweight,gradient boosting,"false alarms, B-reset",without irregular,0,0,54.3588,540,66
+lightweight,gradient boosting,"false alarms, B-reset",volume control,1.85185,0,6.25131,540,66
+lightweight,timing and new-ID rule,"false alarms, B-reset",full,3.7037,0,12.5469,540,66
+lightweight,timing and new-ID rule,"false alarms, B-reset",without irregular,3.7037,0,12.5469,540,66
+lightweight,timing and new-ID rule,"false alarms, B-reset",volume control,3.7037,0,12.5469,540,66
+lightweight,XGBoost,"false alarms, B-reset",full,3.7037,0,11.4449,540,66
+lightweight,XGBoost,"false alarms, B-reset",without irregular,0,0,54.3588,540,66
+lightweight,XGBoost,"false alarms, B-reset",volume control,5.55556,0,14.2862,540,66
+lightweight,known-ID list alone,"false alarms, B-reset",full,0,0,54.3588,540,66
+lightweight,known-ID list alone,"false alarms, B-reset",without irregular,3.7037,0,12.5469,540,66
+lightweight,known-ID list alone,"false alarms, B-reset",volume control,0,0,54.3588,540,66
+lightweight,timing alone,"false alarms, B-drop",full,0,0,56.0091,674,64
+lightweight,timing alone,"false alarms, B-drop",without irregular,0,0,56.0091,674,64
+lightweight,timing alone,"false alarms, B-drop",volume control,0,0,56.0091,674,64
+lightweight,logistic regression,"false alarms, B-drop",full,1.48368,0,5.37659,674,64
+lightweight,logistic regression,"false alarms, B-drop",without irregular,0,0,56.0091,674,64
+lightweight,logistic regression,"false alarms, B-drop",volume control,1.48368,0,5.37659,674,64
+lightweight,isolation forest,"false alarms, B-drop",full,13.3531,3.76826,26.3169,674,64
+lightweight,isolation forest,"false alarms, B-drop",without irregular,22.2552,7.71575,39.5749,674,64
+lightweight,isolation forest,"false alarms, B-drop",volume control,13.3531,2.95771,28.3299,674,64
+lightweight,random forest,"false alarms, B-drop",full,7.4184,0,17.9575,674,64
+lightweight,random forest,"false alarms, B-drop",without irregular,0,0,56.0091,674,64
+lightweight,random forest,"false alarms, B-drop",volume control,7.4184,0,17.9575,674,64
+lightweight,gradient boosting,"false alarms, B-drop",full,10.3858,1.59975,21.8887,674,64
+lightweight,gradient boosting,"false alarms, B-drop",without irregular,0,0,56.0091,674,64
+lightweight,gradient boosting,"false alarms, B-drop",volume control,8.90208,1.45519,19.462,674,64
+lightweight,timing and new-ID rule,"false alarms, B-drop",full,0,0,56.0091,674,64
+lightweight,timing and new-ID rule,"false alarms, B-drop",without irregular,0,0,56.0091,674,64
+lightweight,timing and new-ID rule,"false alarms, B-drop",volume control,0,0,56.0091,674,64
+lightweight,XGBoost,"false alarms, B-drop",full,7.4184,0,17.9575,674,64
+lightweight,XGBoost,"false alarms, B-drop",without irregular,0,0,56.0091,674,64
+lightweight,XGBoost,"false alarms, B-drop",volume control,4.45104,0,11.63,674,64
+lightweight,known-ID list alone,"false alarms, B-drop",full,0,0,56.0091,674,64
+lightweight,known-ID list alone,"false alarms, B-drop",without irregular,0,0,56.0091,674,64
+lightweight,known-ID list alone,"false alarms, B-drop",volume control,0,0,56.0091,674,64
+lightweight,timing alone,"false alarms, B-spike",full,212.779,163.932,270.73,1612,69
+lightweight,timing alone,"false alarms, B-spike",without irregular,273.573,215.927,338.743,1612,69
+lightweight,timing alone,"false alarms, B-spike",volume control,212.779,163.932,270.73,1612,69
+lightweight,logistic regression,"false alarms, B-spike",full,241.315,182.436,307.769,1612,69
+lightweight,logistic regression,"false alarms, B-spike",without irregular,183.002,138.084,236.679,1612,69
+lightweight,logistic regression,"false alarms, B-spike",volume control,241.315,183.03,308.263,1612,69
+lightweight,isolation forest,"false alarms, B-spike",full,187.965,144.502,241.749,1612,69
+lightweight,isolation forest,"false alarms, B-spike",without irregular,183.002,138.079,236.75,1612,69
+lightweight,isolation forest,"false alarms, B-spike",volume control,187.345,141.773,241.199,1612,69
+lightweight,random forest,"false alarms, B-spike",full,79.4045,53.0465,114.125,1612,69
+lightweight,random forest,"false alarms, B-spike",without irregular,0,0,52.0581,1612,69
+lightweight,random forest,"false alarms, B-spike",volume control,89.9504,62.4523,126.687,1612,69
+lightweight,gradient boosting,"false alarms, B-spike",full,116.005,87.0888,152.292,1612,69
+lightweight,gradient boosting,"false alarms, B-spike",without irregular,0.620347,0,1.96697,1612,69
+lightweight,gradient boosting,"false alarms, B-spike",volume control,107.94,81.4274,142.082,1612,69
+lightweight,timing and new-ID rule,"false alarms, B-spike",full,214.64,166.576,271.846,1612,69
+lightweight,timing and new-ID rule,"false alarms, B-spike",without irregular,194.789,147.881,249.813,1612,69
+lightweight,timing and new-ID rule,"false alarms, B-spike",volume control,214.64,166.576,271.846,1612,69
+lightweight,XGBoost,"false alarms, B-spike",full,41.5633,22.6768,67.3787,1612,69
+lightweight,XGBoost,"false alarms, B-spike",without irregular,27.2953,13.4686,44.1095,1612,69
+lightweight,XGBoost,"false alarms, B-spike",volume control,45.9057,24.9253,73.0026,1612,69
+lightweight,known-ID list alone,"false alarms, B-spike",full,3.10174,0,10.1235,1612,69
+lightweight,known-ID list alone,"false alarms, B-spike",without irregular,0,0,52.0581,1612,69
+lightweight,known-ID list alone,"false alarms, B-spike",volume control,3.10174,0,10.1235,1612,69
+lightweight,timing alone,"false alarms, F-rollout",full,66.3812,0,337.594,4670,6
+lightweight,timing alone,"false alarms, F-rollout",without irregular,58.03,0,295.123,4670,6
+lightweight,timing alone,"false alarms, F-rollout",volume control,66.3812,0,337.594,4670,6
+lightweight,logistic regression,"false alarms, F-rollout",full,99.7859,0,507.481,4670,6
+lightweight,logistic regression,"false alarms, F-rollout",without irregular,100,0,458.25,4670,6
+lightweight,logistic regression,"false alarms, F-rollout",volume control,97.0021,0,493.323,4670,6
+lightweight,isolation forest,"false alarms, F-rollout",full,2.35546,0,7.23655,4670,6
+lightweight,isolation forest,"false alarms, F-rollout",without irregular,0.642398,0,1.08901,4670,6
+lightweight,isolation forest,"false alarms, F-rollout",volume control,1.49893,0,3.26704,4670,6
+lightweight,random forest,"false alarms, F-rollout",full,3.42612,0,9.56009,4670,6
+lightweight,random forest,"false alarms, F-rollout",without irregular,0,0,459.258,4670,6
+lightweight,random forest,"false alarms, F-rollout",volume control,3.64026,0,10.1576,4670,6
+lightweight,gradient boosting,"false alarms, F-rollout",full,0.642398,0,1.21852,4670,6
+lightweight,gradient boosting,"false alarms, F-rollout",without irregular,0.214133,0,1.08901,4670,6
+lightweight,gradient boosting,"false alarms, F-rollout",volume control,1.07066,0,2.17803,4670,6
+lightweight,timing and new-ID rule,"false alarms, F-rollout",full,66.3812,0,337.594,4670,6
+lightweight,timing and new-ID rule,"false alarms, F-rollout",without irregular,73.6617,0,322.348,4670,6
+lightweight,timing and new-ID rule,"false alarms, F-rollout",volume control,66.3812,0,337.594,4670,6
+lightweight,XGBoost,"false alarms, F-rollout",full,0.856531,0,1.44998,4670,6
+lightweight,XGBoost,"false alarms, F-rollout",without irregular,142.184,96.8731,215.613,4670,6
+lightweight,XGBoost,"false alarms, F-rollout",volume control,1.92719,0,3.58503,4670,6
+lightweight,known-ID list alone,"false alarms, F-rollout",full,0,0,459.258,4670,6
+lightweight,known-ID list alone,"false alarms, F-rollout",without irregular,137.045,0,332.149,4670,6
+lightweight,known-ID list alone,"false alarms, F-rollout",volume control,0,0,459.258,4670,6
+lightweight,timing alone,"false alarms, F-mode",full,0,0,264.648,23306,12
+lightweight,timing alone,"false alarms, F-mode",without irregular,0,0,264.648,23306,12
+lightweight,timing alone,"false alarms, F-mode",volume control,0,0,264.648,23306,12
+lightweight,logistic regression,"false alarms, F-mode",full,41.706,0,98.7573,23306,12
+lightweight,logistic regression,"false alarms, F-mode",without irregular,1.41594,0,4.5986,23306,12
+lightweight,logistic regression,"false alarms, F-mode",volume control,41.4486,0,98.1695,23306,12
+lightweight,isolation forest,"false alarms, F-mode",full,0.643611,0.223745,1.18776,23306,12
+lightweight,isolation forest,"false alarms, F-mode",without irregular,0.429074,0.211019,0.755332,23306,12
+lightweight,isolation forest,"false alarms, F-mode",volume control,0.600704,0.275586,1.05721,23306,12
+lightweight,random forest,"false alarms, F-mode",full,50.7166,9.05449,109.287,23306,12
+lightweight,random forest,"false alarms, F-mode",without irregular,0,0,264.648,23306,12
+lightweight,random forest,"false alarms, F-mode",volume control,50.8024,9.01309,109.189,23306,12
+lightweight,gradient boosting,"false alarms, F-mode",full,48.4425,7.0181,106.373,23306,12
+lightweight,gradient boosting,"false alarms, F-mode",without irregular,7.38007,3.78942,11.8893,23306,12
+lightweight,gradient boosting,"false alarms, F-mode",volume control,50.974,9.17428,109.455,23306,12
+lightweight,timing and new-ID rule,"false alarms, F-mode",full,0,0,264.648,23306,12
+lightweight,timing and new-ID rule,"false alarms, F-mode",without irregular,0,0,264.648,23306,12
+lightweight,timing and new-ID rule,"false alarms, F-mode",volume control,0,0,264.648,23306,12
+lightweight,XGBoost,"false alarms, F-mode",full,53.9346,12.9464,113.145,23306,12
+lightweight,XGBoost,"false alarms, F-mode",without irregular,4.20493,0,11.8302,23306,12
+lightweight,XGBoost,"false alarms, F-mode",volume control,55.5651,14.3252,112.166,23306,12
+lightweight,known-ID list alone,"false alarms, F-mode",full,41.7489,0,99.0853,23306,12
+lightweight,known-ID list alone,"false alarms, F-mode",without irregular,0,0,264.648,23306,12
+lightweight,known-ID list alone,"false alarms, F-mode",volume control,41.7489,0,99.0853,23306,12
+lightweight,timing alone,"false alarms, F-poll",full,0,0,521.824,625,5
+lightweight,timing alone,"false alarms, F-poll",without irregular,0,0,521.824,625,5
+lightweight,timing alone,"false alarms, F-poll",volume control,0,0,521.824,625,5
+lightweight,logistic regression,"false alarms, F-poll",full,0,0,521.824,625,5
+lightweight,logistic regression,"false alarms, F-poll",without irregular,0,0,521.824,625,5
+lightweight,logistic regression,"false alarms, F-poll",volume control,0,0,521.824,625,5
+lightweight,isolation forest,"false alarms, F-poll",full,0,0,521.824,625,5
+lightweight,isolation forest,"false alarms, F-poll",without irregular,1.6,0,2.7917,625,5
+lightweight,isolation forest,"false alarms, F-poll",volume control,1.6,0,2.7917,625,5
+lightweight,random forest,"false alarms, F-poll",full,1.6,0,2.7917,625,5
+lightweight,random forest,"false alarms, F-poll",without irregular,0,0,521.824,625,5
+lightweight,random forest,"false alarms, F-poll",volume control,1.6,0,2.7917,625,5
+lightweight,gradient boosting,"false alarms, F-poll",full,1.6,0,2.7917,625,5
+lightweight,gradient boosting,"false alarms, F-poll",without irregular,0,0,521.824,625,5
+lightweight,gradient boosting,"false alarms, F-poll",volume control,1.6,0,2.7917,625,5
+lightweight,timing and new-ID rule,"false alarms, F-poll",full,0,0,521.824,625,5
+lightweight,timing and new-ID rule,"false alarms, F-poll",without irregular,0,0,521.824,625,5
+lightweight,timing and new-ID rule,"false alarms, F-poll",volume control,0,0,521.824,625,5
+lightweight,XGBoost,"false alarms, F-poll",full,1.6,0,2.7917,625,5
+lightweight,XGBoost,"false alarms, F-poll",without irregular,116.8,65.8436,179.775,625,5
+lightweight,XGBoost,"false alarms, F-poll",volume control,3.2,0,5.58341,625,5
+lightweight,known-ID list alone,"false alarms, F-poll",full,0,0,521.824,625,5
+lightweight,known-ID list alone,"false alarms, F-poll",without irregular,1.6,0,7.31755,625,5
+lightweight,known-ID list alone,"false alarms, F-poll",volume control,0,0,521.824,625,5
+lightweight,timing alone,"false alarms, E-event",full,0,0,43.4712,75339,83
+lightweight,timing alone,"false alarms, E-event",without irregular,0,0,43.4712,75339,83
+lightweight,timing alone,"false alarms, E-event",volume control,0,0,43.4712,75339,83
+lightweight,logistic regression,"false alarms, E-event",full,4.65894,1.18334,10.2695,75339,83
+lightweight,logistic regression,"false alarms, E-event",without irregular,0,0,43.4712,75339,83
+lightweight,logistic regression,"false alarms, E-event",volume control,3.72981,0.854304,8.50226,75339,83
+lightweight,isolation forest,"false alarms, E-event",full,0.265467,0.117192,0.469327,75339,83
+lightweight,isolation forest,"false alarms, E-event",without irregular,0.0265467,0,0.0736288,75339,83
+lightweight,isolation forest,"false alarms, E-event",volume control,0.185827,0.078362,0.333605,75339,83
+lightweight,random forest,"false alarms, E-event",full,9.57008,2.9716,20.0355,75339,83
+lightweight,random forest,"false alarms, E-event",without irregular,0,0,43.4712,75339,83
+lightweight,random forest,"false alarms, E-event",volume control,9.27806,2.94755,19.2203,75339,83
+lightweight,gradient boosting,"false alarms, E-event",full,9.72936,3.03969,20.3024,75339,83
+lightweight,gradient boosting,"false alarms, E-event",without irregular,0.03982,0,0.117599,75339,83
+lightweight,gradient boosting,"false alarms, E-event",volume control,9.54353,3.24022,19.7024,75339,83
+lightweight,timing and new-ID rule,"false alarms, E-event",full,0,0,43.4712,75339,83
+lightweight,timing and new-ID rule,"false alarms, E-event",without irregular,0,0,43.4712,75339,83
+lightweight,timing and new-ID rule,"false alarms, E-event",volume control,0,0,43.4712,75339,83
+lightweight,XGBoost,"false alarms, E-event",full,4.9775,1.44932,10.8009,75339,83
+lightweight,XGBoost,"false alarms, E-event",without irregular,0.0132733,0,0.0468757,75339,83
+lightweight,XGBoost,"false alarms, E-event",volume control,4.53948,1.19021,10.1078,75339,83
+lightweight,known-ID list alone,"false alarms, E-event",full,0.252193,0.0270055,0.647302,75339,83
+lightweight,known-ID list alone,"false alarms, E-event",without irregular,0,0,43.4712,75339,83
+lightweight,known-ID list alone,"false alarms, E-event",volume control,0.252193,0.0270055,0.647302,75339,83
+lightweight,timing alone,"false alarms, P-ordinary",full,0,0,45.064,152689,80
+lightweight,timing alone,"false alarms, P-ordinary",without irregular,0,0,45.064,152689,80
+lightweight,timing alone,"false alarms, P-ordinary",volume control,0,0,45.064,152689,80
+lightweight,logistic regression,"false alarms, P-ordinary",full,0,0,45.064,152689,80
+lightweight,logistic regression,"false alarms, P-ordinary",without irregular,0,0,45.064,152689,80
+lightweight,logistic regression,"false alarms, P-ordinary",volume control,0,0,45.064,152689,80
+lightweight,isolation forest,"false alarms, P-ordinary",full,0.484645,0.341745,0.641319,152689,80
+lightweight,isolation forest,"false alarms, P-ordinary",without irregular,0.687672,0.397628,1.00008,152689,80
+lightweight,isolation forest,"false alarms, P-ordinary",volume control,0.458448,0.30895,0.635817,152689,80
+lightweight,random forest,"false alarms, P-ordinary",full,0.111337,0.0629554,0.174911,152689,80
+lightweight,random forest,"false alarms, P-ordinary",without irregular,0,0,45.064,152689,80
+lightweight,random forest,"false alarms, P-ordinary",volume control,0.117887,0.068586,0.176722,152689,80
+lightweight,gradient boosting,"false alarms, P-ordinary",full,0.432251,0.327303,0.556805,152689,80
+lightweight,gradient boosting,"false alarms, P-ordinary",without irregular,0,0,45.064,152689,80
+lightweight,gradient boosting,"false alarms, P-ordinary",volume control,0.157182,0.101563,0.203329,152689,80
+lightweight,timing and new-ID rule,"false alarms, P-ordinary",full,0,0,45.064,152689,80
+lightweight,timing and new-ID rule,"false alarms, P-ordinary",without irregular,0,0,45.064,152689,80
+lightweight,timing and new-ID rule,"false alarms, P-ordinary",volume control,0,0,45.064,152689,80
+lightweight,XGBoost,"false alarms, P-ordinary",full,0.0589433,0.0214111,0.109513,152689,80
+lightweight,XGBoost,"false alarms, P-ordinary",without irregular,0,0,45.064,152689,80
+lightweight,XGBoost,"false alarms, P-ordinary",volume control,0.0327463,0.00873572,0.0626858,152689,80
+lightweight,known-ID list alone,"false alarms, P-ordinary",full,0,0,45.064,152689,80
+lightweight,known-ID list alone,"false alarms, P-ordinary",without irregular,0,0,45.064,152689,80
+lightweight,known-ID list alone,"false alarms, P-ordinary",volume control,0,0,45.064,152689,80
+lightweight,timing alone,"false alarms, N-attack-session",full,0,0,53.5697,605912,67
+lightweight,timing alone,"false alarms, N-attack-session",without irregular,0,0,53.5697,605912,67
+lightweight,timing alone,"false alarms, N-attack-session",volume control,0,0,53.5697,605912,67
+lightweight,logistic regression,"false alarms, N-attack-session",full,5.78962,2.05681,10.2526,605912,67
+lightweight,logistic regression,"false alarms, N-attack-session",without irregular,0.354837,0.0441695,0.775723,605912,67
+lightweight,logistic regression,"false alarms, N-attack-session",volume control,5.16577,1.78297,9.30152,605912,67
+lightweight,isolation forest,"false alarms, N-attack-session",full,0.567739,0.404468,0.757746,605912,67
+lightweight,isolation forest,"false alarms, N-attack-session",without irregular,0.452211,0.351106,0.566124,605912,67
+lightweight,isolation forest,"false alarms, N-attack-session",volume control,0.430756,0.318731,0.535219,605912,67
+lightweight,random forest,"false alarms, N-attack-session",full,10.046,3.52982,17.6989,605912,67
+lightweight,random forest,"false alarms, N-attack-session",without irregular,0,0,53.5697,605912,67
+lightweight,random forest,"false alarms, N-attack-session",volume control,9.92223,3.59312,17.3934,605912,67
+lightweight,gradient boosting,"false alarms, N-attack-session",full,10.4091,3.89501,18.164,605912,67
+lightweight,gradient boosting,"false alarms, N-attack-session",without irregular,0.00660162,0.00137811,0.0132837,605912,67
+lightweight,gradient boosting,"false alarms, N-attack-session",volume control,9.80505,3.57383,17.208,605912,67
+lightweight,timing and new-ID rule,"false alarms, N-attack-session",full,0,0,53.5697,605912,67
+lightweight,timing and new-ID rule,"false alarms, N-attack-session",without irregular,0,0,53.5697,605912,67
+lightweight,timing and new-ID rule,"false alarms, N-attack-session",volume control,0,0,53.5697,605912,67
+lightweight,XGBoost,"false alarms, N-attack-session",full,5.46779,1.93355,9.61382,605912,67
+lightweight,XGBoost,"false alarms, N-attack-session",without irregular,0.00495121,0,0.0123014,605912,67
+lightweight,XGBoost,"false alarms, N-attack-session",volume control,5.1014,1.69476,9.2346,605912,67
+lightweight,known-ID list alone,"false alarms, N-attack-session",full,0.12378,0.0400704,0.232949,605912,67
+lightweight,known-ID list alone,"false alarms, N-attack-session",without irregular,0,0,53.5697,605912,67
+lightweight,known-ID list alone,"false alarms, N-attack-session",volume control,0.12378,0.0400704,0.232949,605912,67
+lightweight,timing alone,"recall, flooding",full,0.580143,0.346292,0.76653,3787,33
+lightweight,timing alone,"recall, flooding",without irregular,0.61315,0.373209,0.805137,3787,33
+lightweight,timing alone,"recall, flooding",volume control,0.580143,0.346292,0.76653,3787,33
+lightweight,logistic regression,"recall, flooding",full,0.970953,0.919286,0.998834,3787,33
+lightweight,logistic regression,"recall, flooding",without irregular,0.890415,0.776664,0.962309,3787,33
+lightweight,logistic regression,"recall, flooding",volume control,0.969897,0.917966,0.997821,3787,33
+lightweight,isolation forest,"recall, flooding",full,0.620016,0.375828,0.814808,3787,33
+lightweight,isolation forest,"recall, flooding",without irregular,0.616847,0.376011,0.806963,3787,33
+lightweight,isolation forest,"recall, flooding",volume control,0.623449,0.377717,0.818236,3787,33
+lightweight,random forest,"recall, flooding",full,0.999736,0.999245,1,3787,33
+lightweight,random forest,"recall, flooding",without irregular,0,0,0.105763,3787,33
+lightweight,random forest,"recall, flooding",volume control,0.999736,0.999245,1,3787,33
+lightweight,gradient boosting,"recall, flooding",full,0.999736,0.999245,1,3787,33
+lightweight,gradient boosting,"recall, flooding",without irregular,0.0308952,0.00029613,0.0805273,3787,33
+lightweight,gradient boosting,"recall, flooding",volume control,0.999208,0.998081,1,3787,33
+lightweight,timing and new-ID rule,"recall, flooding",full,0.874835,0.777053,0.943721,3787,33
+lightweight,timing and new-ID rule,"recall, flooding",without irregular,0.841035,0.719878,0.924069,3787,33
+lightweight,timing and new-ID rule,"recall, flooding",volume control,0.874835,0.777053,0.943721,3787,33
+lightweight,XGBoost,"recall, flooding",full,0.999472,0.998775,1,3787,33
+lightweight,XGBoost,"recall, flooding",without irregular,0.450224,0.249065,0.633474,3787,33
+lightweight,XGBoost,"recall, flooding",volume control,0.999736,0.999245,1,3787,33
+lightweight,known-ID list alone,"recall, flooding",full,0.366517,0.172515,0.616201,3787,33
+lightweight,known-ID list alone,"recall, flooding",without irregular,0.290996,0.119183,0.509287,3787,33
+lightweight,known-ID list alone,"recall, flooding",volume control,0.366517,0.172515,0.616201,3787,33
+lightweight,timing alone,"recall, fuzzy",full,0.258491,0.166162,0.334846,4387,27
+lightweight,timing alone,"recall, fuzzy",without irregular,0.276271,0.184858,0.36146,4387,27
+lightweight,timing alone,"recall, fuzzy",volume control,0.258491,0.166162,0.334846,4387,27
+lightweight,logistic regression,"recall, fuzzy",full,0.997037,0.994021,0.998905,4387,27
+lightweight,logistic regression,"recall, fuzzy",without irregular,0.786642,0.713738,0.892003,4387,27
+lightweight,logistic regression,"recall, fuzzy",volume control,0.996125,0.993069,0.997993,4387,27
+lightweight,isolation forest,"recall, fuzzy",full,0.368361,0.272279,0.457677,4387,27
+lightweight,isolation forest,"recall, fuzzy",without irregular,0.329382,0.234218,0.410206,4387,27
+lightweight,isolation forest,"recall, fuzzy",volume control,0.373148,0.267218,0.463898,4387,27
+lightweight,random forest,"recall, fuzzy",full,1,0.872297,1,4387,27
+lightweight,random forest,"recall, fuzzy",without irregular,0,0,0.127703,4387,27
+lightweight,random forest,"recall, fuzzy",volume control,1,0.872297,1,4387,27
+lightweight,gradient boosting,"recall, fuzzy",full,1,0.872297,1,4387,27
+lightweight,gradient boosting,"recall, fuzzy",without irregular,0.0490084,0.0149,0.0731143,4387,27
+lightweight,gradient boosting,"recall, fuzzy",volume control,0.997493,0.99611,0.999693,4387,27
+lightweight,timing and new-ID rule,"recall, fuzzy",full,0.791657,0.718537,0.888346,4387,27
+lightweight,timing and new-ID rule,"recall, fuzzy",without irregular,0.76909,0.695089,0.867522,4387,27
+lightweight,timing and new-ID rule,"recall, fuzzy",volume control,0.791657,0.718537,0.888346,4387,27
+lightweight,XGBoost,"recall, fuzzy",full,0.999772,0.999039,1,4387,27
+lightweight,XGBoost,"recall, fuzzy",without irregular,0.669022,0.589333,0.74526,4387,27
+lightweight,XGBoost,"recall, fuzzy",volume control,0.999772,0.999039,1,4387,27
+lightweight,known-ID list alone,"recall, fuzzy",full,0.649647,0.540249,0.774709,4387,27
+lightweight,known-ID list alone,"recall, fuzzy",without irregular,0.529975,0.42111,0.688848,4387,27
+lightweight,known-ID list alone,"recall, fuzzy",volume control,0.649647,0.540249,0.774709,4387,27
+lightweight,timing alone,"recall, malfunction",full,0.569493,0.391282,0.761635,3691,22
+lightweight,timing alone,"recall, malfunction",without irregular,0.612842,0.443277,0.835313,3691,22
+lightweight,timing alone,"recall, malfunction",volume control,0.569493,0.391282,0.761635,3691,22
+lightweight,logistic regression,"recall, malfunction",full,0.593335,0.433931,0.790265,3691,22
+lightweight,logistic regression,"recall, malfunction",without irregular,0.521268,0.368493,0.704305,3691,22
+lightweight,logistic regression,"recall, malfunction",volume control,0.590626,0.429151,0.786149,3691,22
+lightweight,isolation forest,"recall, malfunction",full,0.642102,0.467379,0.836999,3691,22
+lightweight,isolation forest,"recall, malfunction",without irregular,0.6123,0.432275,0.801305,3691,22
+lightweight,isolation forest,"recall, malfunction",volume control,0.629369,0.464966,0.847125,3691,22
+lightweight,random forest,"recall, malfunction",full,0.661609,0.493319,0.864896,3691,22
+lightweight,random forest,"recall, malfunction",without irregular,0,0,0.154373,3691,22
+lightweight,random forest,"recall, malfunction",volume control,0.662693,0.499003,0.865468,3691,22
+lightweight,gradient boosting,"recall, malfunction",full,0.675156,0.509813,0.882754,3691,22
+lightweight,gradient boosting,"recall, malfunction",without irregular,0.0276348,0.00861317,0.0380741,3691,22
+lightweight,gradient boosting,"recall, malfunction",volume control,0.66486,0.499578,0.866872,3691,22
+lightweight,timing and new-ID rule,"recall, malfunction",full,0.569493,0.391282,0.761635,3691,22
+lightweight,timing and new-ID rule,"recall, malfunction",without irregular,0.498781,0.340138,0.66353,3691,22
+lightweight,timing and new-ID rule,"recall, malfunction",volume control,0.569493,0.391282,0.761635,3691,22
+lightweight,XGBoost,"recall, malfunction",full,0.665131,0.497625,0.8675,3691,22
+lightweight,XGBoost,"recall, malfunction",without irregular,0.188838,0.146168,0.282881,3691,22
+lightweight,XGBoost,"recall, malfunction",volume control,0.642102,0.438113,0.836594,3691,22
+lightweight,known-ID list alone,"recall, malfunction",full,0,0,0.154373,3691,22
+lightweight,known-ID list alone,"recall, malfunction",without irregular,0,0,0.154373,3691,22
+lightweight,known-ID list alone,"recall, malfunction",volume control,0,0,0.154373,3691,22
+lightweight,timing alone,"recall, replay",full,0.981503,0.967017,0.99458,4271,25
+lightweight,timing alone,"recall, replay",without irregular,0.98923,0.983189,0.996199,4271,25
+lightweight,timing alone,"recall, replay",volume control,0.981503,0.967017,0.99458,4271,25
+lightweight,logistic regression,"recall, replay",full,0.978225,0.96456,0.991987,4271,25
+lightweight,logistic regression,"recall, replay",without irregular,0.973542,0.958462,0.9886,4271,25
+lightweight,logistic regression,"recall, replay",volume control,0.978928,0.965268,0.991987,4271,25
+lightweight,isolation forest,"recall, replay",full,0.859752,0.812074,0.913261,4271,25
+lightweight,isolation forest,"recall, replay",without irregular,0.675954,0.613812,0.80356,4271,25
+lightweight,isolation forest,"recall, replay",volume control,0.936081,0.908951,0.980597,4271,25
+lightweight,random forest,"recall, replay",full,0.997659,0.996209,0.999644,4271,25
+lightweight,random forest,"recall, replay",without irregular,0,0,0.137185,4271,25
+lightweight,random forest,"recall, replay",volume control,0.997659,0.996209,0.999644,4271,25
+lightweight,gradient boosting,"recall, replay",full,0.995317,0.993427,0.997676,4271,25
+lightweight,gradient boosting,"recall, replay",without irregular,0.0571295,0.0331745,0.113113,4271,25
+lightweight,gradient boosting,"recall, replay",volume control,0.995317,0.991608,0.999274,4271,25
+lightweight,timing and new-ID rule,"recall, replay",full,0.981503,0.967017,0.99458,4271,25
+lightweight,timing and new-ID rule,"recall, replay",without irregular,0.976586,0.961787,0.991498,4271,25
+lightweight,timing and new-ID rule,"recall, replay",volume control,0.981503,0.967017,0.99458,4271,25
+lightweight,XGBoost,"recall, replay",full,0.99719,0.995763,0.998893,4271,25
+lightweight,XGBoost,"recall, replay",without irregular,0.274643,0.189952,0.395275,4271,25
+lightweight,XGBoost,"recall, replay",volume control,0.997893,0.99661,0.999644,4271,25
+lightweight,known-ID list alone,"recall, replay",full,0.000234137,0,0.000931153,4271,25
+lightweight,known-ID list alone,"recall, replay",without irregular,0,0,0.137185,4271,25
+lightweight,known-ID list alone,"recall, replay",volume control,0.000234137,0,0.000931153,4271,25
+comprehensive_TL,timing alone,"false alarms, all normal",full,0.428218,0.288678,0.592913,252208,35
+comprehensive_TL,timing alone,"false alarms, all normal",without irregular,0.658187,0.14274,1.29725,252208,35
+comprehensive_TL,timing alone,"false alarms, all normal",volume control,0.428218,0.288678,0.592913,252208,35
+comprehensive_TL,logistic regression,"false alarms, all normal",full,0.333058,0.216018,0.487177,252208,35
+comprehensive_TL,logistic regression,"false alarms, all normal",without irregular,0.674047,0.106018,1.35437,252208,35
+comprehensive_TL,logistic regression,"false alarms, all normal",volume control,0.404428,0.265139,0.588734,252208,35
+comprehensive_TL,isolation forest,"false alarms, all normal",full,0.785066,0.545709,1.03588,252208,35
+comprehensive_TL,isolation forest,"false alarms, all normal",without irregular,0.733522,0.517557,0.960927,252208,35
+comprehensive_TL,isolation forest,"false alarms, all normal",volume control,0.749381,0.521577,0.976852,252208,35
+comprehensive_TL,random forest,"false alarms, all normal",full,9.0243,4.09615,14.8657,252208,35
+comprehensive_TL,random forest,"false alarms, all normal",without irregular,1.83975,1.23153,2.55753,252208,35
+comprehensive_TL,random forest,"false alarms, all normal",volume control,9.00447,4.06409,14.8734,252208,35
+comprehensive_TL,gradient boosting,"false alarms, all normal",full,1.08244,0.84543,1.30147,252208,35
+comprehensive_TL,gradient boosting,"false alarms, all normal",without irregular,0.808856,0.492685,1.17552,252208,35
+comprehensive_TL,gradient boosting,"false alarms, all normal",volume control,1.67322,1.36757,1.95007,252208,35
+comprehensive_TL,timing and new-ID rule,"false alarms, all normal",full,0.428218,0.288678,0.592913,252208,35
+comprehensive_TL,timing and new-ID rule,"false alarms, all normal",without irregular,0.630432,0.0712712,1.31732,252208,35
+comprehensive_TL,timing and new-ID rule,"false alarms, all normal",volume control,0.428218,0.288678,0.592913,252208,35
+comprehensive_TL,XGBoost,"false alarms, all normal",full,0.606642,0.484006,0.743239,252208,35
+comprehensive_TL,XGBoost,"false alarms, all normal",without irregular,1.29655,0.77241,1.97613,252208,35
+comprehensive_TL,XGBoost,"false alarms, all normal",volume control,2.13316,1.73519,2.48024,252208,35
+comprehensive_TL,known-ID list alone,"false alarms, all normal",full,0,0,100.032,252208,35
+comprehensive_TL,known-ID list alone,"false alarms, all normal",without irregular,1.03486,0.391047,1.75082,252208,35
+comprehensive_TL,known-ID list alone,"false alarms, all normal",volume control,0,0,100.032,252208,35
+comprehensive_TL,timing alone,"false alarms, all irregular",full,5.96918,2.4148,15.1866,9214,34
+comprehensive_TL,timing alone,"false alarms, all irregular",without irregular,17.9075,3.62363,48.2225,9214,34
+comprehensive_TL,timing alone,"false alarms, all irregular",volume control,5.96918,2.4148,15.1866,9214,34
+comprehensive_TL,logistic regression,"false alarms, all irregular",full,4.66681,1.64634,13.0833,9214,34
+comprehensive_TL,logistic regression,"false alarms, all irregular",without irregular,18.0161,2.62001,49.0096,9214,34
+comprehensive_TL,logistic regression,"false alarms, all irregular",volume control,4.77534,1.817,12.8866,9214,34
+comprehensive_TL,isolation forest,"false alarms, all irregular",full,3.79857,2.09424,7.02798,9214,34
+comprehensive_TL,isolation forest,"false alarms, all irregular",without irregular,4.9924,2.88499,9.5239,9214,34
+comprehensive_TL,isolation forest,"false alarms, all irregular",volume control,4.34122,2.52288,7.97321,9214,34
+comprehensive_TL,random forest,"false alarms, all irregular",full,13.1322,4.30515,32.4014,9214,34
+comprehensive_TL,random forest,"false alarms, all irregular",without irregular,50.3582,27.003,107.888,9214,34
+comprehensive_TL,random forest,"false alarms, all irregular",volume control,12.6981,3.94448,31.487,9214,34
+comprehensive_TL,gradient boosting,"false alarms, all irregular",full,2.27914,1.26296,4.41693,9214,34
+comprehensive_TL,gradient boosting,"false alarms, all irregular",without irregular,22.1402,11.2771,47.6292,9214,34
+comprehensive_TL,gradient boosting,"false alarms, all irregular",volume control,1.30237,0.371292,2.43496,9214,34
+comprehensive_TL,timing and new-ID rule,"false alarms, all irregular",full,5.96918,2.4148,15.1866,9214,34
+comprehensive_TL,timing and new-ID rule,"false alarms, all irregular",without irregular,17.2563,2.06661,48.4296,9214,34
+comprehensive_TL,timing and new-ID rule,"false alarms, all irregular",volume control,5.96918,2.4148,15.1866,9214,34
+comprehensive_TL,XGBoost,"false alarms, all irregular",full,3.79857,1.21826,10.716,9214,34
+comprehensive_TL,XGBoost,"false alarms, all irregular",without irregular,35.4895,15.8776,80.5855,9214,34
+comprehensive_TL,XGBoost,"false alarms, all irregular",volume control,1.51943,0.31351,3.26077,9214,34
+comprehensive_TL,known-ID list alone,"false alarms, all irregular",full,0,0,102.818,9214,34
+comprehensive_TL,known-ID list alone,"false alarms, all irregular",without irregular,28.3265,10.3902,63.0942,9214,34
+comprehensive_TL,known-ID list alone,"false alarms, all irregular",volume control,0,0,102.818,9214,34
+comprehensive_TL,timing alone,"false alarms, B-diag",full,1.8226,0,5.25763,1646,25
+comprehensive_TL,timing alone,"false alarms, B-diag",without irregular,83.2321,0,162.733,1646,25
+comprehensive_TL,timing alone,"false alarms, B-diag",volume control,1.8226,0,5.25763,1646,25
+comprehensive_TL,logistic regression,"false alarms, B-diag",full,0.607533,0,2.26992,1646,25
+comprehensive_TL,logistic regression,"false alarms, B-diag",without irregular,97.8129,12.8473,182.009,1646,25
+comprehensive_TL,logistic regression,"false alarms, B-diag",volume control,0.607533,0,2.26992,1646,25
+comprehensive_TL,isolation forest,"false alarms, B-diag",full,1.21507,0,3.31158,1646,25
+comprehensive_TL,isolation forest,"false alarms, B-diag",without irregular,1.21507,0,3.31158,1646,25
+comprehensive_TL,isolation forest,"false alarms, B-diag",volume control,1.21507,0,3.31158,1646,25
+comprehensive_TL,random forest,"false alarms, B-diag",full,14.5808,0,48.1075,1646,25
+comprehensive_TL,random forest,"false alarms, B-diag",without irregular,281.896,207.595,377.156,1646,25
+comprehensive_TL,random forest,"false alarms, B-diag",volume control,14.5808,0,48.1075,1646,25
+comprehensive_TL,gradient boosting,"false alarms, B-diag",full,0,0,137.185,1646,25
+comprehensive_TL,gradient boosting,"false alarms, B-diag",without irregular,123.937,82.4502,176.143,1646,25
+comprehensive_TL,gradient boosting,"false alarms, B-diag",volume control,1.21507,0,2.64473,1646,25
+comprehensive_TL,timing and new-ID rule,"false alarms, B-diag",full,1.8226,0,5.25763,1646,25
+comprehensive_TL,timing and new-ID rule,"false alarms, B-diag",without irregular,88.6999,1.44282,174.26,1646,25
+comprehensive_TL,timing and new-ID rule,"false alarms, B-diag",volume control,1.8226,0,5.25763,1646,25
+comprehensive_TL,XGBoost,"false alarms, B-diag",full,0,0,137.185,1646,25
+comprehensive_TL,XGBoost,"false alarms, B-diag",without irregular,198.663,135.794,273.812,1646,25
+comprehensive_TL,XGBoost,"false alarms, B-diag",volume control,0,0,137.185,1646,25
+comprehensive_TL,known-ID list alone,"false alarms, B-diag",full,0,0,137.185,1646,25
+comprehensive_TL,known-ID list alone,"false alarms, B-diag",without irregular,158.566,67.1892,250.882,1646,25
+comprehensive_TL,known-ID list alone,"false alarms, B-diag",volume control,0,0,137.185,1646,25
+comprehensive_TL,timing alone,"false alarms, B-reset",full,0,0,161.098,121,21
+comprehensive_TL,timing alone,"false alarms, B-reset",without irregular,0,0,161.098,121,21
+comprehensive_TL,timing alone,"false alarms, B-reset",volume control,0,0,161.098,121,21
+comprehensive_TL,logistic regression,"false alarms, B-reset",full,0,0,161.098,121,21
+comprehensive_TL,logistic regression,"false alarms, B-reset",without irregular,0,0,161.098,121,21
+comprehensive_TL,logistic regression,"false alarms, B-reset",volume control,0,0,161.098,121,21
+comprehensive_TL,isolation forest,"false alarms, B-reset",full,181.818,116.98,253.532,121,21
+comprehensive_TL,isolation forest,"false alarms, B-reset",without irregular,280.992,204.055,372.166,121,21
+comprehensive_TL,isolation forest,"false alarms, B-reset",volume control,223.14,151.494,312.55,121,21
+comprehensive_TL,random forest,"false alarms, B-reset",full,0,0,161.098,121,21
+comprehensive_TL,random forest,"false alarms, B-reset",without irregular,0,0,161.098,121,21
+comprehensive_TL,random forest,"false alarms, B-reset",volume control,0,0,161.098,121,21
+comprehensive_TL,gradient boosting,"false alarms, B-reset",full,0,0,161.098,121,21
+comprehensive_TL,gradient boosting,"false alarms, B-reset",without irregular,0,0,161.098,121,21
+comprehensive_TL,gradient boosting,"false alarms, B-reset",volume control,0,0,161.098,121,21
+comprehensive_TL,timing and new-ID rule,"false alarms, B-reset",full,0,0,161.098,121,21
+comprehensive_TL,timing and new-ID rule,"false alarms, B-reset",without irregular,0,0,161.098,121,21
+comprehensive_TL,timing and new-ID rule,"false alarms, B-reset",volume control,0,0,161.098,121,21
+comprehensive_TL,XGBoost,"false alarms, B-reset",full,0,0,161.098,121,21
+comprehensive_TL,XGBoost,"false alarms, B-reset",without irregular,0,0,161.098,121,21
+comprehensive_TL,XGBoost,"false alarms, B-reset",volume control,0,0,161.098,121,21
+comprehensive_TL,known-ID list alone,"false alarms, B-reset",full,0,0,161.098,121,21
+comprehensive_TL,known-ID list alone,"false alarms, B-reset",without irregular,0,0,161.098,121,21
+comprehensive_TL,known-ID list alone,"false alarms, B-reset",volume control,0,0,161.098,121,21
+comprehensive_TL,timing alone,"false alarms, B-drop",full,0,0,161.098,169,21
+comprehensive_TL,timing alone,"false alarms, B-drop",without irregular,0,0,161.098,169,21
+comprehensive_TL,timing alone,"false alarms, B-drop",volume control,0,0,161.098,169,21
+comprehensive_TL,logistic regression,"false alarms, B-drop",full,0,0,161.098,169,21
+comprehensive_TL,logistic regression,"false alarms, B-drop",without irregular,0,0,161.098,169,21
+comprehensive_TL,logistic regression,"false alarms, B-drop",volume control,0,0,161.098,169,21
+comprehensive_TL,isolation forest,"false alarms, B-drop",full,11.8343,0,32.4346,169,21
+comprehensive_TL,isolation forest,"false alarms, B-drop",without irregular,11.8343,0,32.4346,169,21
+comprehensive_TL,isolation forest,"false alarms, B-drop",volume control,5.91716,0,16.2173,169,21
+comprehensive_TL,random forest,"false alarms, B-drop",full,0,0,161.098,169,21
+comprehensive_TL,random forest,"false alarms, B-drop",without irregular,0,0,161.098,169,21
+comprehensive_TL,random forest,"false alarms, B-drop",volume control,0,0,161.098,169,21
+comprehensive_TL,gradient boosting,"false alarms, B-drop",full,17.7515,0,51.436,169,21
+comprehensive_TL,gradient boosting,"false alarms, B-drop",without irregular,0,0,161.098,169,21
+comprehensive_TL,gradient boosting,"false alarms, B-drop",volume control,11.8343,0,34.188,169,21
+comprehensive_TL,timing and new-ID rule,"false alarms, B-drop",full,0,0,161.098,169,21
+comprehensive_TL,timing and new-ID rule,"false alarms, B-drop",without irregular,0,0,161.098,169,21
+comprehensive_TL,timing and new-ID rule,"false alarms, B-drop",volume control,0,0,161.098,169,21
+comprehensive_TL,XGBoost,"false alarms, B-drop",full,5.91716,0,21.0545,169,21
+comprehensive_TL,XGBoost,"false alarms, B-drop",without irregular,0,0,161.098,169,21
+comprehensive_TL,XGBoost,"false alarms, B-drop",volume control,17.7515,0,51.436,169,21
+comprehensive_TL,known-ID list alone,"false alarms, B-drop",full,0,0,161.098,169,21
+comprehensive_TL,known-ID list alone,"false alarms, B-drop",without irregular,0,0,161.098,169,21
+comprehensive_TL,known-ID list alone,"false alarms, B-drop",volume control,0,0,161.098,169,21
+comprehensive_TL,timing alone,"false alarms, B-spike",full,148.81,71.1431,250.818,336,24
+comprehensive_TL,timing alone,"false alarms, B-spike",without irregular,83.3333,20.3488,173.434,336,24
+comprehensive_TL,timing alone,"false alarms, B-spike",volume control,148.81,71.1431,250.818,336,24
+comprehensive_TL,logistic regression,"false alarms, B-spike",full,122.024,48.5713,219.615,336,24
+comprehensive_TL,logistic regression,"false alarms, B-spike",without irregular,14.881,0,49.8826,336,24
+comprehensive_TL,logistic regression,"false alarms, B-spike",volume control,119.048,47.7646,214.932,336,24
+comprehensive_TL,isolation forest,"false alarms, B-spike",full,0,0,142.474,336,24
+comprehensive_TL,isolation forest,"false alarms, B-spike",without irregular,2.97619,0,8.04344,336,24
+comprehensive_TL,isolation forest,"false alarms, B-spike",volume control,2.97619,0,8.04344,336,24
+comprehensive_TL,random forest,"false alarms, B-spike",full,65.4762,13.1266,139.327,336,24
+comprehensive_TL,random forest,"false alarms, B-spike",without irregular,0,0,142.474,336,24
+comprehensive_TL,random forest,"false alarms, B-spike",volume control,50.5952,12.8995,107.324,336,24
+comprehensive_TL,gradient boosting,"false alarms, B-spike",full,20.8333,3.12263,49.7108,336,24
+comprehensive_TL,gradient boosting,"false alarms, B-spike",without irregular,0,0,142.474,336,24
+comprehensive_TL,gradient boosting,"false alarms, B-spike",volume control,0,0,142.474,336,24
+comprehensive_TL,timing and new-ID rule,"false alarms, B-spike",full,148.81,71.1431,250.818,336,24
+comprehensive_TL,timing and new-ID rule,"false alarms, B-spike",without irregular,38.6905,0,92.1057,336,24
+comprehensive_TL,timing and new-ID rule,"false alarms, B-spike",volume control,148.81,71.1431,250.818,336,24
+comprehensive_TL,XGBoost,"false alarms, B-spike",full,98.2143,35.5839,191.832,336,24
+comprehensive_TL,XGBoost,"false alarms, B-spike",without irregular,0,0,142.474,336,24
+comprehensive_TL,XGBoost,"false alarms, B-spike",volume control,0,0,142.474,336,24
+comprehensive_TL,known-ID list alone,"false alarms, B-spike",full,0,0,142.474,336,24
+comprehensive_TL,known-ID list alone,"false alarms, B-spike",without irregular,0,0,142.474,336,24
+comprehensive_TL,known-ID list alone,"false alarms, B-spike",volume control,0,0,142.474,336,24
+comprehensive_TL,timing alone,"false alarms, F-rollout",full,0,0,521.824,2122,5
+comprehensive_TL,timing alone,"false alarms, F-rollout",without irregular,0,0,521.824,2122,5
+comprehensive_TL,timing alone,"false alarms, F-rollout",volume control,0,0,521.824,2122,5
+comprehensive_TL,logistic regression,"false alarms, F-rollout",full,0,0,521.824,2122,5
+comprehensive_TL,logistic regression,"false alarms, F-rollout",without irregular,0,0,521.824,2122,5
+comprehensive_TL,logistic regression,"false alarms, F-rollout",volume control,0,0,521.824,2122,5
+comprehensive_TL,isolation forest,"false alarms, F-rollout",full,0,0,521.824,2122,5
+comprehensive_TL,isolation forest,"false alarms, F-rollout",without irregular,0,0,521.824,2122,5
+comprehensive_TL,isolation forest,"false alarms, F-rollout",volume control,0,0,521.824,2122,5
+comprehensive_TL,random forest,"false alarms, F-rollout",full,27.804,0,83.3357,2122,5
+comprehensive_TL,random forest,"false alarms, F-rollout",without irregular,0,0,521.824,2122,5
+comprehensive_TL,random forest,"false alarms, F-rollout",volume control,28.2752,0,83.3357,2122,5
+comprehensive_TL,gradient boosting,"false alarms, F-rollout",full,0.471254,0,1.38889,2122,5
+comprehensive_TL,gradient boosting,"false alarms, F-rollout",without irregular,0,0,521.824,2122,5
+comprehensive_TL,gradient boosting,"false alarms, F-rollout",volume control,0,0,521.824,2122,5
+comprehensive_TL,timing and new-ID rule,"false alarms, F-rollout",full,0,0,521.824,2122,5
+comprehensive_TL,timing and new-ID rule,"false alarms, F-rollout",without irregular,0,0,521.824,2122,5
+comprehensive_TL,timing and new-ID rule,"false alarms, F-rollout",volume control,0,0,521.824,2122,5
+comprehensive_TL,XGBoost,"false alarms, F-rollout",full,0,0,521.824,2122,5
+comprehensive_TL,XGBoost,"false alarms, F-rollout",without irregular,0,0,521.824,2122,5
+comprehensive_TL,XGBoost,"false alarms, F-rollout",volume control,0,0,521.824,2122,5
+comprehensive_TL,known-ID list alone,"false alarms, F-rollout",full,0,0,521.824,2122,5
+comprehensive_TL,known-ID list alone,"false alarms, F-rollout",without irregular,0,0,521.824,2122,5
+comprehensive_TL,known-ID list alone,"false alarms, F-rollout",volume control,0,0,521.824,2122,5
+comprehensive_TL,timing alone,"false alarms, F-mode",full,0.269469,0,0.45106,3711,2
+comprehensive_TL,timing alone,"false alarms, F-mode",without irregular,0,0,841.886,3711,2
+comprehensive_TL,timing alone,"false alarms, F-mode",volume control,0.269469,0,0.45106,3711,2
+comprehensive_TL,logistic regression,"false alarms, F-mode",full,0.269469,0,0.45106,3711,2
+comprehensive_TL,logistic regression,"false alarms, F-mode",without irregular,0,0,841.886,3711,2
+comprehensive_TL,logistic regression,"false alarms, F-mode",volume control,0.808407,0,1.35318,3711,2
+comprehensive_TL,isolation forest,"false alarms, F-mode",full,1.88628,0,3.15742,3711,2
+comprehensive_TL,isolation forest,"false alarms, F-mode",without irregular,1.88628,0,3.15742,3711,2
+comprehensive_TL,isolation forest,"false alarms, F-mode",volume control,1.88628,0,3.15742,3711,2
+comprehensive_TL,random forest,"false alarms, F-mode",full,0,0,841.886,3711,2
+comprehensive_TL,random forest,"false alarms, F-mode",without irregular,0,0,841.886,3711,2
+comprehensive_TL,random forest,"false alarms, F-mode",volume control,0,0,841.886,3711,2
+comprehensive_TL,gradient boosting,"false alarms, F-mode",full,1.61681,1.35318,2.00803,3711,2
+comprehensive_TL,gradient boosting,"false alarms, F-mode",without irregular,0,0,841.886,3711,2
+comprehensive_TL,gradient boosting,"false alarms, F-mode",volume control,1.61681,0.45106,3.34672,3711,2
+comprehensive_TL,timing and new-ID rule,"false alarms, F-mode",full,0.269469,0,0.45106,3711,2
+comprehensive_TL,timing and new-ID rule,"false alarms, F-mode",without irregular,0,0,841.886,3711,2
+comprehensive_TL,timing and new-ID rule,"false alarms, F-mode",volume control,0.269469,0,0.45106,3711,2
+comprehensive_TL,XGBoost,"false alarms, F-mode",full,0,0,841.886,3711,2
+comprehensive_TL,XGBoost,"false alarms, F-mode",without irregular,0,0,841.886,3711,2
+comprehensive_TL,XGBoost,"false alarms, F-mode",volume control,1.07788,0.45106,2.00803,3711,2
+comprehensive_TL,known-ID list alone,"false alarms, F-mode",full,0,0,841.886,3711,2
+comprehensive_TL,known-ID list alone,"false alarms, F-mode",without irregular,0,0,841.886,3711,2
+comprehensive_TL,known-ID list alone,"false alarms, F-mode",volume control,0,0,841.886,3711,2
+comprehensive_TL,timing alone,"false alarms, F-poll",full,0.901713,0,2.52505,1109,4
+comprehensive_TL,timing alone,"false alarms, F-poll",without irregular,0,0,602.365,1109,4
+comprehensive_TL,timing alone,"false alarms, F-poll",volume control,0.901713,0,2.52505,1109,4
+comprehensive_TL,logistic regression,"false alarms, F-poll",full,0,0,602.365,1109,4
+comprehensive_TL,logistic regression,"false alarms, F-poll",without irregular,0,0,602.365,1109,4
+comprehensive_TL,logistic regression,"false alarms, F-poll",volume control,0,0,602.365,1109,4
+comprehensive_TL,isolation forest,"false alarms, F-poll",full,1.80343,0,3.01205,1109,4
+comprehensive_TL,isolation forest,"false alarms, F-poll",without irregular,0,0,602.365,1109,4
+comprehensive_TL,isolation forest,"false alarms, F-poll",volume control,1.80343,0,23.8095,1109,4
+comprehensive_TL,random forest,"false alarms, F-poll",full,14.4274,0,40.4008,1109,4
+comprehensive_TL,random forest,"false alarms, F-poll",without irregular,0,0,602.365,1109,4
+comprehensive_TL,random forest,"false alarms, F-poll",volume control,14.4274,0,40.4008,1109,4
+comprehensive_TL,gradient boosting,"false alarms, F-poll",full,3.60685,0,9.03614,1109,4
+comprehensive_TL,gradient boosting,"false alarms, F-poll",without irregular,0,0,602.365,1109,4
+comprehensive_TL,gradient boosting,"false alarms, F-poll",volume control,1.80343,0,6.0241,1109,4
+comprehensive_TL,timing and new-ID rule,"false alarms, F-poll",full,0.901713,0,2.52505,1109,4
+comprehensive_TL,timing and new-ID rule,"false alarms, F-poll",without irregular,0,0,602.365,1109,4
+comprehensive_TL,timing and new-ID rule,"false alarms, F-poll",volume control,0.901713,0,2.52505,1109,4
+comprehensive_TL,XGBoost,"false alarms, F-poll",full,0.901713,0,3.01205,1109,4
+comprehensive_TL,XGBoost,"false alarms, F-poll",without irregular,0,0,602.365,1109,4
+comprehensive_TL,XGBoost,"false alarms, F-poll",volume control,6.31199,0,18.0723,1109,4
+comprehensive_TL,known-ID list alone,"false alarms, F-poll",full,0,0,602.365,1109,4
+comprehensive_TL,known-ID list alone,"false alarms, F-poll",without irregular,0,0,602.365,1109,4
+comprehensive_TL,known-ID list alone,"false alarms, F-poll",volume control,0,0,602.365,1109,4
+comprehensive_TL,timing alone,"false alarms, E-event",full,0.201227,0,0.5023,9939,35
+comprehensive_TL,timing alone,"false alarms, E-event",without irregular,0,0,100.032,9939,35
+comprehensive_TL,timing alone,"false alarms, E-event",volume control,0.201227,0,0.5023,9939,35
+comprehensive_TL,logistic regression,"false alarms, E-event",full,0.100614,0,0.28021,9939,35
+comprehensive_TL,logistic regression,"false alarms, E-event",without irregular,0,0,100.032,9939,35
+comprehensive_TL,logistic regression,"false alarms, E-event",volume control,0.100614,0,0.345482,9939,35
+comprehensive_TL,isolation forest,"false alarms, E-event",full,0.704296,0.206715,1.30503,9939,35
+comprehensive_TL,isolation forest,"false alarms, E-event",without irregular,0.905524,0.331873,1.45387,9939,35
+comprehensive_TL,isolation forest,"false alarms, E-event",volume control,0.503069,0.110624,1.00382,9939,35
+comprehensive_TL,random forest,"false alarms, E-event",full,14.7902,4.14101,28.9597,9939,35
+comprehensive_TL,random forest,"false alarms, E-event",without irregular,0,0,100.032,9939,35
+comprehensive_TL,random forest,"false alarms, E-event",volume control,14.7902,4.14101,28.9597,9939,35
+comprehensive_TL,gradient boosting,"false alarms, E-event",full,0.402455,0.107573,0.703965,9939,35
+comprehensive_TL,gradient boosting,"false alarms, E-event",without irregular,0,0,100.032,9939,35
+comprehensive_TL,gradient boosting,"false alarms, E-event",volume control,1.20736,0.452331,2.21153,9939,35
+comprehensive_TL,timing and new-ID rule,"false alarms, E-event",full,0.201227,0,0.5023,9939,35
+comprehensive_TL,timing and new-ID rule,"false alarms, E-event",without irregular,0,0,100.032,9939,35
+comprehensive_TL,timing and new-ID rule,"false alarms, E-event",volume control,0.201227,0,0.5023,9939,35
+comprehensive_TL,XGBoost,"false alarms, E-event",full,0.201227,0,0.484403,9939,35
+comprehensive_TL,XGBoost,"false alarms, E-event",without irregular,0,0,100.032,9939,35
+comprehensive_TL,XGBoost,"false alarms, E-event",volume control,1.91166,1.01306,2.90836,9939,35
+comprehensive_TL,known-ID list alone,"false alarms, E-event",full,0,0,100.032,9939,35
+comprehensive_TL,known-ID list alone,"false alarms, E-event",without irregular,0,0,100.032,9939,35
+comprehensive_TL,known-ID list alone,"false alarms, E-event",volume control,0,0,100.032,9939,35
+comprehensive_TL,timing alone,"false alarms, P-ordinary",full,0.152216,0.0729648,0.236783,65696,35
+comprehensive_TL,timing alone,"false alarms, P-ordinary",without irregular,0,0,100.032,65696,35
+comprehensive_TL,timing alone,"false alarms, P-ordinary",volume control,0.152216,0.0729648,0.236783,65696,35
+comprehensive_TL,logistic regression,"false alarms, P-ordinary",full,0.18266,0.0507043,0.342519,65696,35
+comprehensive_TL,logistic regression,"false alarms, P-ordinary",without irregular,0.0152216,0,0.0451217,65696,35
+comprehensive_TL,logistic regression,"false alarms, P-ordinary",volume control,0.289211,0.0812918,0.511584,65696,35
+comprehensive_TL,isolation forest,"false alarms, P-ordinary",full,0.821968,0.343859,1.26705,65696,35
+comprehensive_TL,isolation forest,"false alarms, P-ordinary",without irregular,0.65453,0.340321,0.998572,65696,35
+comprehensive_TL,isolation forest,"false alarms, P-ordinary",volume control,0.791525,0.355201,1.18986,65696,35
+comprehensive_TL,random forest,"false alarms, P-ordinary",full,13.7756,3.84693,26.8986,65696,35
+comprehensive_TL,random forest,"false alarms, P-ordinary",without irregular,0,0,100.032,65696,35
+comprehensive_TL,random forest,"false alarms, P-ordinary",volume control,13.7756,3.84693,26.8986,65696,35
+comprehensive_TL,gradient boosting,"false alarms, P-ordinary",full,1.08074,0.773318,1.39137,65696,35
+comprehensive_TL,gradient boosting,"false alarms, P-ordinary",without irregular,0,0,100.032,65696,35
+comprehensive_TL,gradient boosting,"false alarms, P-ordinary",volume control,1.76571,1.18714,2.25365,65696,35
+comprehensive_TL,timing and new-ID rule,"false alarms, P-ordinary",full,0.152216,0.0729648,0.236783,65696,35
+comprehensive_TL,timing and new-ID rule,"false alarms, P-ordinary",without irregular,0,0,100.032,65696,35
+comprehensive_TL,timing and new-ID rule,"false alarms, P-ordinary",volume control,0.152216,0.0729648,0.236783,65696,35
+comprehensive_TL,XGBoost,"false alarms, P-ordinary",full,0.532757,0.293425,0.747754,65696,35
+comprehensive_TL,XGBoost,"false alarms, P-ordinary",without irregular,0,0,100.032,65696,35
+comprehensive_TL,XGBoost,"false alarms, P-ordinary",volume control,1.99403,1.37812,2.58486,65696,35
+comprehensive_TL,known-ID list alone,"false alarms, P-ordinary",full,0,0,100.032,65696,35
+comprehensive_TL,known-ID list alone,"false alarms, P-ordinary",without irregular,0,0,100.032,65696,35
+comprehensive_TL,known-ID list alone,"false alarms, P-ordinary",volume control,0,0,100.032,65696,35
+comprehensive_TL,timing alone,"false alarms, N-attack-session",full,0.249013,0.155046,0.361526,160634,28
+comprehensive_TL,timing alone,"false alarms, N-attack-session",without irregular,0,0,123.436,160634,28
+comprehensive_TL,timing alone,"false alarms, N-attack-session",volume control,0.249013,0.155046,0.361526,160634,28
+comprehensive_TL,logistic regression,"false alarms, N-attack-session",full,0.161859,0.0758773,0.261577,160634,28
+comprehensive_TL,logistic regression,"false alarms, N-attack-session",without irregular,0.018676,0,0.0422556,160634,28
+comprehensive_TL,logistic regression,"false alarms, N-attack-session",volume control,0.224112,0.116106,0.342401,160634,28
+comprehensive_TL,isolation forest,"false alarms, N-attack-session",full,0.622533,0.355482,0.929913,160634,28
+comprehensive_TL,isolation forest,"false alarms, N-attack-session",without irregular,0.529153,0.292807,0.786199,160634,28
+comprehensive_TL,isolation forest,"false alarms, N-attack-session",volume control,0.56028,0.303962,0.84008,160634,28
+comprehensive_TL,random forest,"false alarms, N-attack-session",full,6.30004,1.61654,11.789,160634,28
+comprehensive_TL,random forest,"false alarms, N-attack-session",without irregular,0,0,123.436,160634,28
+comprehensive_TL,random forest,"false alarms, N-attack-session",volume control,6.30004,1.61654,11.789,160634,28
+comprehensive_TL,gradient boosting,"false alarms, N-attack-session",full,1.04586,0.723414,1.33633,160634,28
+comprehensive_TL,gradient boosting,"false alarms, N-attack-session",without irregular,0,0,123.436,160634,28
+comprehensive_TL,gradient boosting,"false alarms, N-attack-session",volume control,1.70574,1.25957,2.11985,160634,28
+comprehensive_TL,timing and new-ID rule,"false alarms, N-attack-session",full,0.249013,0.155046,0.361526,160634,28
+comprehensive_TL,timing and new-ID rule,"false alarms, N-attack-session",without irregular,0,0,123.436,160634,28
+comprehensive_TL,timing and new-ID rule,"false alarms, N-attack-session",volume control,0.249013,0.155046,0.361526,160634,28
+comprehensive_TL,XGBoost,"false alarms, N-attack-session",full,0.491801,0.326063,0.637283,160634,28
+comprehensive_TL,XGBoost,"false alarms, N-attack-session",without irregular,0,0,123.436,160634,28
+comprehensive_TL,XGBoost,"false alarms, N-attack-session",volume control,2.24734,1.66331,2.76509,160634,28
+comprehensive_TL,known-ID list alone,"false alarms, N-attack-session",full,0,0,123.436,160634,28
+comprehensive_TL,known-ID list alone,"false alarms, N-attack-session",without irregular,0,0,123.436,160634,28
+comprehensive_TL,known-ID list alone,"false alarms, N-attack-session",volume control,0,0,123.436,160634,28
+comprehensive_TL,timing alone,"recall, flooding",full,0.436553,0.187865,0.700545,2112,14
+comprehensive_TL,timing alone,"recall, flooding",without irregular,0.436553,0.187865,0.700545,2112,14
+comprehensive_TL,timing alone,"recall, flooding",volume control,0.436553,0.187865,0.700545,2112,14
+comprehensive_TL,logistic regression,"recall, flooding",full,0.99858,0.996492,1,2112,14
+comprehensive_TL,logistic regression,"recall, flooding",without irregular,0.996686,0.993205,0.999172,2112,14
+comprehensive_TL,logistic regression,"recall, flooding",volume control,0.99858,0.996492,1,2112,14
+comprehensive_TL,isolation forest,"recall, flooding",full,0.439394,0.193727,0.700121,2112,14
+comprehensive_TL,isolation forest,"recall, flooding",without irregular,0.436553,0.192799,0.696197,2112,14
+comprehensive_TL,isolation forest,"recall, flooding",volume control,0.43608,0.191401,0.697154,2112,14
+comprehensive_TL,random forest,"recall, flooding",full,1,0.768364,1,2112,14
+comprehensive_TL,random forest,"recall, flooding",without irregular,0.921875,0.827571,0.996814,2112,14
+comprehensive_TL,random forest,"recall, flooding",volume control,0.999527,0.99798,1,2112,14
+comprehensive_TL,gradient boosting,"recall, flooding",full,0.999527,0.99798,1,2112,14
+comprehensive_TL,gradient boosting,"recall, flooding",without irregular,0.836648,0.612143,0.996422,2112,14
+comprehensive_TL,gradient boosting,"recall, flooding",volume control,0.999527,0.99798,1,2112,14
+comprehensive_TL,timing and new-ID rule,"recall, flooding",full,0.997633,0.995156,0.999396,2112,14
+comprehensive_TL,timing and new-ID rule,"recall, flooding",without irregular,0.994318,0.989329,0.998183,2112,14
+comprehensive_TL,timing and new-ID rule,"recall, flooding",volume control,0.997633,0.995156,0.999396,2112,14
+comprehensive_TL,XGBoost,"recall, flooding",full,0.99858,0.996622,1,2112,14
+comprehensive_TL,XGBoost,"recall, flooding",without irregular,0.691761,0.531987,0.842489,2112,14
+comprehensive_TL,XGBoost,"recall, flooding",volume control,0.999053,0.997391,1,2112,14
+comprehensive_TL,known-ID list alone,"recall, flooding",full,0.5625,0.297774,0.811274,2112,14
+comprehensive_TL,known-ID list alone,"recall, flooding",without irregular,0.560606,0.29526,0.807658,2112,14
+comprehensive_TL,known-ID list alone,"recall, flooding",volume control,0.5625,0.297774,0.811274,2112,14
+comprehensive_TL,timing alone,"recall, fuzzy",full,0.682822,0.491591,0.828927,1630,13
+comprehensive_TL,timing alone,"recall, fuzzy",without irregular,0.455828,0.222203,0.682884,1630,13
+comprehensive_TL,timing alone,"recall, fuzzy",volume control,0.682822,0.491591,0.828927,1630,13
+comprehensive_TL,logistic regression,"recall, fuzzy",full,0.998773,0.997333,1,1630,13
+comprehensive_TL,logistic regression,"recall, fuzzy",without irregular,0.994479,0.98719,0.998325,1630,13
+comprehensive_TL,logistic regression,"recall, fuzzy",volume control,0.997546,0.994583,0.999503,1630,13
+comprehensive_TL,isolation forest,"recall, fuzzy",full,0.797546,0.558904,0.948554,1630,13
+comprehensive_TL,isolation forest,"recall, fuzzy",without irregular,0.782209,0.541331,0.937169,1630,13
+comprehensive_TL,isolation forest,"recall, fuzzy",volume control,0.784663,0.539091,0.94257,1630,13
+comprehensive_TL,random forest,"recall, fuzzy",full,0.999387,0.997997,1,1630,13
+comprehensive_TL,random forest,"recall, fuzzy",without irregular,0.892025,0.718467,0.99061,1630,13
+comprehensive_TL,random forest,"recall, fuzzy",volume control,0.999387,0.997997,1,1630,13
+comprehensive_TL,gradient boosting,"recall, fuzzy",full,0.939877,0.835555,0.996366,1630,13
+comprehensive_TL,gradient boosting,"recall, fuzzy",without irregular,0.878528,0.705051,0.983158,1630,13
+comprehensive_TL,gradient boosting,"recall, fuzzy",volume control,0.901227,0.739575,0.993758,1630,13
+comprehensive_TL,timing and new-ID rule,"recall, fuzzy",full,0.996933,0.992444,1,1630,13
+comprehensive_TL,timing and new-ID rule,"recall, fuzzy",without irregular,0.992025,0.982944,0.996935,1630,13
+comprehensive_TL,timing and new-ID rule,"recall, fuzzy",volume control,0.996933,0.992444,1,1630,13
+comprehensive_TL,XGBoost,"recall, fuzzy",full,0.996933,0.994017,0.999457,1630,13
+comprehensive_TL,XGBoost,"recall, fuzzy",without irregular,0.732515,0.528556,0.871614,1630,13
+comprehensive_TL,XGBoost,"recall, fuzzy",volume control,0.892638,0.715092,0.993758,1630,13
+comprehensive_TL,known-ID list alone,"recall, fuzzy",full,0.657055,0.479183,0.850748,1630,13
+comprehensive_TL,known-ID list alone,"recall, fuzzy",without irregular,0.653988,0.475957,0.849074,1630,13
+comprehensive_TL,known-ID list alone,"recall, fuzzy",volume control,0.657055,0.479183,0.850748,1630,13
+comprehensive_TL,timing alone,"recall, malfunction",full,0.871851,0.798474,0.943253,913,8
+comprehensive_TL,timing alone,"recall, malfunction",without irregular,0.86747,0.795111,0.939275,913,8
+comprehensive_TL,timing alone,"recall, malfunction",volume control,0.871851,0.798474,0.943253,913,8
+comprehensive_TL,logistic regression,"recall, malfunction",full,0.872946,0.798474,0.943253,913,8
+comprehensive_TL,logistic regression,"recall, malfunction",without irregular,0.86966,0.798323,0.939275,913,8
+comprehensive_TL,logistic regression,"recall, malfunction",volume control,0.872946,0.798474,0.943253,913,8
+comprehensive_TL,isolation forest,"recall, malfunction",full,0.691128,0.380065,0.924306,913,8
+comprehensive_TL,isolation forest,"recall, malfunction",without irregular,0.605696,0.202762,0.87409,913,8
+comprehensive_TL,isolation forest,"recall, malfunction",volume control,0.576123,0.168292,0.871569,913,8
+comprehensive_TL,random forest,"recall, malfunction",full,0.876232,0.799932,0.946781,913,8
+comprehensive_TL,random forest,"recall, malfunction",without irregular,0.870756,0.798392,0.939275,913,8
+comprehensive_TL,random forest,"recall, malfunction",volume control,0.876232,0.799932,0.946781,913,8
+comprehensive_TL,gradient boosting,"recall, malfunction",full,0.877327,0.8,0.946781,913,8
+comprehensive_TL,gradient boosting,"recall, malfunction",without irregular,0.868565,0.797962,0.939275,913,8
+comprehensive_TL,gradient boosting,"recall, malfunction",volume control,0.877327,0.8,0.946781,913,8
+comprehensive_TL,timing and new-ID rule,"recall, malfunction",full,0.871851,0.798474,0.943253,913,8
+comprehensive_TL,timing and new-ID rule,"recall, malfunction",without irregular,0.861993,0.786804,0.939275,913,8
+comprehensive_TL,timing and new-ID rule,"recall, malfunction",volume control,0.871851,0.798474,0.943253,913,8
+comprehensive_TL,XGBoost,"recall, malfunction",full,0.872946,0.79846,0.939275,913,8
+comprehensive_TL,XGBoost,"recall, malfunction",without irregular,0.692223,0.436591,0.883529,913,8
+comprehensive_TL,XGBoost,"recall, malfunction",volume control,0.877327,0.8,0.946781,913,8
+comprehensive_TL,known-ID list alone,"recall, malfunction",full,0,0,0.369417,913,8
+comprehensive_TL,known-ID list alone,"recall, malfunction",without irregular,0,0,0.369417,913,8
+comprehensive_TL,known-ID list alone,"recall, malfunction",volume control,0,0,0.369417,913,8
+comprehensive_TL,timing alone,"recall, replay",full,0.990111,0.970264,0.997364,1719,6
+comprehensive_TL,timing alone,"recall, replay",without irregular,0.983711,0.958784,0.993345,1719,6
+comprehensive_TL,timing alone,"recall, replay",volume control,0.990111,0.970264,0.997364,1719,6
+comprehensive_TL,logistic regression,"recall, replay",full,0.994764,0.990941,0.995788,1719,6
+comprehensive_TL,logistic regression,"recall, replay",without irregular,0.982548,0.969231,0.993345,1719,6
+comprehensive_TL,logistic regression,"recall, replay",volume control,0.994764,0.990941,0.995788,1719,6
+comprehensive_TL,isolation forest,"recall, replay",full,0.826643,0.613321,0.919761,1719,6
+comprehensive_TL,isolation forest,"recall, replay",without irregular,0.758581,0.458963,0.810538,1719,6
+comprehensive_TL,isolation forest,"recall, replay",volume control,0.802792,0.568771,0.893617,1719,6
+comprehensive_TL,random forest,"recall, replay",full,0.995346,0.990941,0.997364,1719,6
+comprehensive_TL,random forest,"recall, replay",without irregular,0.987202,0.970264,0.995012,1719,6
+comprehensive_TL,random forest,"recall, replay",volume control,0.994764,0.990941,0.997364,1719,6
+comprehensive_TL,gradient boosting,"recall, replay",full,0.994183,0.990941,0.997364,1719,6
+comprehensive_TL,gradient boosting,"recall, replay",without irregular,0.982548,0.958784,0.993345,1719,6
+comprehensive_TL,gradient boosting,"recall, replay",volume control,0.994183,0.992677,1,1719,6
+comprehensive_TL,timing and new-ID rule,"recall, replay",full,0.990111,0.970264,0.997364,1719,6
+comprehensive_TL,timing and new-ID rule,"recall, replay",without irregular,0.975567,0.953237,0.993345,1719,6
+comprehensive_TL,timing and new-ID rule,"recall, replay",volume control,0.990111,0.970264,0.997364,1719,6
+comprehensive_TL,XGBoost,"recall, replay",full,0.991856,0.980198,0.995012,1719,6
+comprehensive_TL,XGBoost,"recall, replay",without irregular,0.787667,0.564384,0.820577,1719,6
+comprehensive_TL,XGBoost,"recall, replay",volume control,0.993019,0.990941,0.997364,1719,6
+comprehensive_TL,known-ID list alone,"recall, replay",full,0,0,0.459258,1719,6
+comprehensive_TL,known-ID list alone,"recall, replay",without irregular,0,0,0.459258,1719,6
+comprehensive_TL,known-ID list alone,"recall, replay",volume control,0,0,0.459258,1719,6

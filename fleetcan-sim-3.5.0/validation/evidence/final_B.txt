@@ -1,0 +1,116 @@
+2026-12-21T04:42:29Z
+ef176d1114ded3f76e7e8942bb2f8bbbab6c5024
+453288abdcfc597b7371ca8e23adcece36e9e7ded0f0f65dfc305351ecbaec26  final/f0_data.py
+5ab89cceb4164fcd1405f13ac141cebd8622f6de7b84c2e09b272530d5e00600  final/f1_extract.py
+b994a3763f7b432cc1dccbe0a6f6da780ee35924705094f33fdad43910ecb9be  final/f2_drive.py
+196b78d912411e76b4033287170883a7e8cd342e72404c1c10bfa63f9e57191a  final/f3_struct.py
+cd6c52e8b57a87f54d01bdcfbc59ed5fef927130fdf817f1865bd3a8310745a0  final/f4_stats.py
+ac802847fdd8f15d410f35c5c6c5b15a40196cd23833abb2ed570db7b7c43040  final/f5_autohack.py
+e78ad1b0cdadc8ac978583dcfc007a897e6f842684763a015231f2c7e6fbe44a  final/f9_make.py
+extracted 192 failed 0
+verification/stage4/evidence/f1_frames_sealedB.csv 192
+sealedB recordings 192 platforms 8 vehicles 96
+distance to real cars, 1 = typical distance between two real platforms
+                measure  g331  g340  change_lo  change_hi          verdict
+0  SCORE (mean of nine)  0.85  0.81      -0.11       0.04  no clear change
+1          acceleration  1.02  1.03      -0.05       0.08  no clear change
+2                  jerk  1.89  2.07       0.04       0.32            worse
+3     braking to a stop  0.61  0.57      -0.12       0.08  no clear change
+4                launch  0.50  0.53      -0.03       0.04  no clear change
+5      lateral per turn  0.78  0.76      -0.05       0.02  no clear change
+6          brake length  0.44  0.68      -0.31       0.48  no clear change
+7         brakes per km  1.73  0.93      -1.06      -0.22         improved
+8       time stationary  0.40  0.38      -0.09       0.07  no clear change
+9          stops per km  0.25  0.29      -0.11       0.10  no clear change
+      a_sd  a_p5  a_p95  j_sd  j_p99  stop_dec  launch  brk_km  brk_ukm  brk_dur  still_brk  still   lat  n_stop  n_turn
+real  0.89 -1.64   1.43  0.47   1.71      1.76    1.85    2.81     5.23      3.0       0.64   0.11  2.75    41.0   110.0
+g331  0.88 -1.64   1.67  0.45   1.91      1.95    1.94    4.06     4.15      2.9       0.76   0.12  2.62   512.0  1168.0
+g340  0.89 -1.65   1.67  0.45   1.92      1.96    1.94    3.48     4.16      3.6       0.76   0.12  2.62   502.0  1159.0
+platform medians: time stationary 0.101, stops per km 0.470 | simulated {'g331': (np.float64(0.12), np.float64(0.415)), 'g340': (np.float64(0.119), np.float64(0.405))}
+
+Amendment 10 section 3.4: brake applications per km by speed at which braking began (below / above 60 km/h)
+      town  fast  town_share
+real  5.23  0.81        0.45
+g331  4.15  3.84        0.69
+g340  4.16  2.08        0.67
+town distance |log ratio| 3.3.1 0.23, 3.4.0 0.23, change interval -0.04 to 0.04 no clear change
+fast distance |log ratio| 3.3.1 1.56, 3.4.0 0.94, change interval -0.69 to -0.56 improved
+recordings per platform; classic CAN:
+                       size  mean
+platform                         
+MAZDA_CX5_2022           24   1.0
+MAZDA_CX9_2021           24   1.0
+SUBARU_FORESTER          24   1.0
+SUBARU_IMPREZA           24   1.0
+SUBARU_OUTBACK           24   1.0
+VOLKSWAGEN_GOLF_MK7      24   1.0
+VOLKSWAGEN_JETTA_MK7     24   1.0
+VOLKSWAGEN_TIGUAN_MK2    24   1.0
+
+==== comprehensive_TL usable reference platforms []
+NO DECISION: fewer than 3 platforms
+
+==== comprehensive_HL usable reference platforms []
+NO DECISION: fewer than 3 platforms
+Traceback (most recent call last):
+  File "verification/stage4/final/f3_struct.py", line 28, in <module>
+    pd.concat(out).to_csv(G.E3+f'g4_structure_{part}.csv')
+    ~~~~~~~~~^^^^^
+  File "fleetcan_work/Generate-Dataset-2.0.1/.venv/lib/python3.13/site-packages/pandas/core/reshape/concat.py", line 382, in concat
+    op = _Concatenator(
+        objs,
+    ...<8 lines>...
+        sort=sort,
+    )
+  File "fleetcan_work/Generate-Dataset-2.0.1/.venv/lib/python3.13/site-packages/pandas/core/reshape/concat.py", line 445, in __init__
+    objs, keys = self._clean_keys_and_objs(objs, keys)
+                 ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "fleetcan_work/Generate-Dataset-2.0.1/.venv/lib/python3.13/site-packages/pandas/core/reshape/concat.py", line 507, in _clean_keys_and_objs
+    raise ValueError("No objects to concatenate")
+ValueError: No objects to concatenate
+DRIVING sealedB recordings 192 models 8 cars 96 | runs {'3.0': 12, '3.1': 24, '3.2': 48, '3.3.1': 48, 'final': 48}
+                                   3.0   3.1   3.2  3.3.1  final     final 95%  proposed limit classification (protocol v2.0 section 4) value outside
+MEAN                             21.52  1.71  1.25   0.85   0.81  0.76 to 1.19             NaN                                                       
+acceleration                      5.40  1.95  1.47   1.02   1.03  0.81 to 1.51            1.56                                   WITHIN            no
+jerk                              8.89  2.28  2.86   1.89   2.07  1.58 to 2.82            1.80                             INCONCLUSIVE           yes
+braking to a stop                 6.92  0.56  0.54   0.61   0.57  0.38 to 1.44            1.57                                   WITHIN            no
+launch                            1.63  0.79  0.62   0.50   0.53  0.36 to 1.89            1.47                             INCONCLUSIVE            no
+sideways acceleration per turn   11.52  0.78  0.81   0.78   0.76  0.33 to 2.09            1.62                             INCONCLUSIVE            no
+brake length                      3.45  3.28  2.82   0.44   0.68  0.43 to 1.24            1.48                                   WITHIN            no
+brakes per km                   149.24  0.64  0.42   1.73   0.93  0.02 to 2.01            2.26                                   WITHIN            no
+time stationary                   3.72  2.68  1.41   0.40   0.38  0.03 to 1.43            2.05                                   WITHIN            no
+stops per km                      2.90  2.42  0.33   0.25   0.29  0.02 to 1.54            2.06                                   WITHIN            no
+physical description
+       a_sd  a_p5  a_p95  j_sd  j_p99  stop_dec  launch  brk_km  brk_ukm  brk_dur  still_brk  still   lat  n_stop  n_turn
+real   0.89 -1.64   1.43  0.47   1.71      1.76    1.85    2.81     5.23      3.0       0.64   0.11  2.75    41.0   110.0
+3.0    1.64 -4.50   1.98  1.02   4.27      4.50    2.27  109.81   127.04      0.1       0.01   0.28  7.92   308.0   403.0
+3.1    1.09 -1.96   1.82  0.44   1.86      2.01    1.78    3.27     3.94      8.4       0.79   0.23  2.82   481.0   746.0
+3.2    1.02 -1.91   1.77  0.46   2.03      2.03    1.85    2.51     3.07      7.2       0.63   0.03  2.84   554.0  1638.0
+3.3.1  0.88 -1.64   1.67  0.45   1.91      1.95    1.94    4.06     4.15      2.9       0.76   0.12  2.62   512.0  1168.0
+final  0.89 -1.65   1.67  0.45   1.92      1.96    1.94    3.48     4.16      3.6       0.76   0.12  2.62   502.0  1159.0
+
+TRAFFIC AND PAYLOAD; recordings on classic CAN 192 of 192
+models 8 ['MAZDA_CX5_2022', 'MAZDA_CX9_2021', 'SUBARU_FORESTER', 'SUBARU_IMPREZA', 'SUBARU_OUTBACK', 'VOLKSWAGEN_GOLF_MK7', 'VOLKSWAGEN_JETTA_MK7', 'VOLKSWAGEN_TIGUAN_MK2']
+                 measure  real_median  real_min  real_max  detailed  lightweight  distance detailed  95% detailed  distance lightweight 95% lightweight
+0           entropy_norm        0.827     0.820     0.866     0.763        0.810              1.694  1.40 to 1.95                 0.639    0.34 to 0.90
+1                   gini        0.609     0.542     0.674     0.729        0.485              1.060  0.74 to 1.36                 1.261    0.96 to 1.58
+2         top10pct_share        0.396     0.368     0.475     0.509        0.329              0.956  0.64 to 1.22                 0.882    0.62 to 1.20
+3       noncyclic_frames        0.009     0.004     0.011     0.008        0.003              0.474  0.28 to 0.68                 1.220    0.81 to 1.58
+4       n_period_classes        9.000     8.000    11.000    10.000        5.000              1.250  1.00 to 1.50                 4.500    3.62 to 5.50
+5   period_extended_list        0.938     0.826     0.955     0.908        1.000              0.769  0.60 to 0.98                 1.432    0.97 to 2.09
+6             static_ids        0.354     0.021     0.473     0.646        0.000              2.162  1.53 to 2.82                 1.514    0.86 to 2.14
+7               slow_ids        0.047     0.000     0.071     0.025        0.000              0.753  0.61 to 0.91                 0.913    0.41 to 1.38
+8        every_frame_ids        0.463     0.308     0.979     0.110        0.962              1.555  1.02 to 2.12                 1.104    0.54 to 1.61
+9         const_bits_med        0.848     0.711     0.969     1.000        0.461              2.034  1.33 to 2.78                 4.730    3.99 to 5.44
+10              dlc8_ids        0.981     0.951     1.000     0.826        0.750              1.039  0.97 to 1.10                 1.545    1.47 to 1.61
+11           context_ids        0.122     0.000     0.155     0.609        0.000              2.502  2.27 to 2.74                 0.413    0.18 to 0.64
+12            cooc_bound        0.179     0.145     0.235     0.100        0.190              1.342  1.04 to 1.64                 0.378    0.22 to 0.56
+13       next_id_entropy        0.504     0.379     0.585     0.823        0.681              3.165  2.69 to 3.62                 1.783    1.31 to 2.24
+14     cochange_mean_abs        0.146     0.128     0.165     0.143        0.144              0.572  0.31 to 0.87                 0.555    0.28 to 0.84
+15    distinct_per_frame        0.219     0.180     0.475     0.177        0.445              2.778  0.63 to 5.03                 3.746    1.96 to 5.43
+16                   ids      103.000    37.000   122.000    79.000       10.000                NaN           NaN                   NaN             NaN
+17                  rate     1930.935  1062.041  2362.306   992.867      304.217                NaN           NaN                   NaN             NaN
+18             load_500k        0.460     0.259     0.577     0.231        0.073                NaN           NaN                   NaN             NaN
+19       flips_per_frame        4.425     3.808     5.375     2.110        4.728                NaN           NaN                   NaN             NaN
+median distance, 16 measures: {'distance detailed': 1.3, 'distance lightweight': 1.24}
+2026-12-21T04:45:14Z

@@ -1,0 +1,225 @@
+cars,method,setting,value,sessions,attacked_sessions,recall,recall_lo,recall_hi,false_per_1000,false_lo,false_hi
+lightweight,timing and new-ID rule,clock_class,good,39,30,0.824297,0.741786,0.913494,1.39534,0.390846,3.4099
+lightweight,timing and new-ID rule,clock_class,moderate,27,21,0.772727,0.581376,0.888838,0.558561,0.21739,1.01456
+lightweight,timing and new-ID rule,clock_class,poor,18,16,0.818751,0.673139,0.945169,0.538569,0.178975,1.06602
+lightweight,timing and new-ID rule,offline,all online,44,37,0.802921,0.709086,0.91015,0.551595,0.321204,0.84807
+lightweight,timing and new-ID rule,offline,some vehicles offline,40,30,0.824577,0.713962,0.893337,1.46112,0.386663,3.61962
+lightweight,timing and new-ID rule,fleet,100,19,16,0.941331,0.901726,0.967538,0.80015,0.430771,1.26945
+lightweight,timing and new-ID rule,fleet,20,30,23,0.893434,0.807721,0.946325,0.637681,0.206951,1.14326
+lightweight,timing and new-ID rule,fleet,200,4,3,0.373272,0.0782123,0.977778,0.193228,0.0273969,0.350281
+lightweight,timing and new-ID rule,fleet,50,31,25,0.705373,0.622044,0.811755,1.58159,0.281856,3.87594
+lightweight,timing and new-ID rule,road_network,U1_town_centre,19,15,0.899357,0.782885,0.961104,0.646666,0.238189,1.21824
+lightweight,timing and new-ID rule,road_network,U2_suburb,17,13,0.765027,0.617456,0.889531,0.794345,0.280505,1.47816
+lightweight,timing and new-ID rule,road_network,U3_mixed_town,11,10,0.733077,0.632267,0.914395,0.728855,0.132201,1.45996
+lightweight,timing and new-ID rule,road_network,U4_ring_road,14,11,0.833611,0.513353,0.964568,0.375469,0.121502,0.743587
+lightweight,timing and new-ID rule,road_network,U5_outskirts,11,8,0.82402,0.463966,0.946995,2.8094,0.120707,8.90534
+lightweight,timing and new-ID rule,road_network,U6_expressway,12,10,0.839823,0.618759,0.953079,0.50876,0.179481,1.11178
+lightweight,timing and new-ID rule,scenario,S0-plain,7,0,,,,0.441151,0.0361247,1.45433
+lightweight,timing and new-ID rule,scenario,S0-sync,10,0,,,,0.291248,0,0.501493
+lightweight,timing and new-ID rule,scenario,S1,6,6,0.297619,0.0535714,0.786885,6.97088,1.21002,18.2377
+lightweight,timing and new-ID rule,scenario,S2-cc,4,4,0.595833,0.268786,0.84808,0.337308,0.0467639,1.08926
+lightweight,timing and new-ID rule,scenario,S2-ovl,6,6,0.879018,0.581213,0.946501,0.268067,0,0.589783
+lightweight,timing and new-ID rule,scenario,S2-sep,6,6,0.955922,0.866822,0.988253,0.236282,0.0442706,0.488348
+lightweight,timing and new-ID rule,scenario,S3,11,11,0.803802,0.728374,0.945752,0.847852,0,1.62814
+lightweight,timing and new-ID rule,scenario,S4,17,17,0.826396,0.668227,0.927411,0.629551,0.189354,1.20347
+lightweight,timing and new-ID rule,scenario,S5,10,10,0.726981,0.591866,0.955545,1.09575,0.358649,1.89282
+lightweight,timing and new-ID rule,scenario,S6,7,7,0.819305,0.614915,0.931339,0.277797,0.0782416,0.335338
+lightweight,timing and new-ID rule,campaign pattern,chain,10,10,0.765306,0.532016,0.908348,,,
+lightweight,timing and new-ID rule,campaign pattern,simultaneous,23,23,0.735681,0.621573,0.881048,,,
+lightweight,timing and new-ID rule,campaign pattern,tree,5,5,0.725182,0.316402,0.99562,,,
+lightweight,timing and new-ID rule,campaign pattern,waves,7,7,0.906851,0.702562,0.953224,,,
+lightweight,random forest,clock_class,good,39,30,0.94485,0.858342,0.992829,12.622,2.00968,24
+lightweight,random forest,clock_class,moderate,27,21,0.909366,0.771047,0.983726,7.62197,0.352058,19.6275
+lightweight,random forest,clock_class,poor,18,16,0.905091,0.774768,0.99974,5.99891,0.969341,16.4425
+lightweight,random forest,offline,all online,44,37,0.908715,0.807305,0.991536,7.04795,1.63175,13.9703
+lightweight,random forest,offline,some vehicles offline,40,30,0.945889,0.857703,0.988772,13.0147,1.5906,25.3533
+lightweight,random forest,fleet,100,19,16,0.997572,0.996323,0.999138,14.8255,4.08449,28.4742
+lightweight,random forest,fleet,20,30,23,0.976906,0.939648,0.99933,8.65809,3.59528,16.0767
+lightweight,random forest,fleet,200,4,3,0.62212,0.0837989,1,0.233206,0.149292,0.314132
+lightweight,random forest,fleet,50,31,25,0.860293,0.745969,0.974978,7.99441,0.441498,20.1381
+lightweight,random forest,road_network,U1_town_centre,19,15,0.976517,0.914315,1,10.6329,1.0947,26.1068
+lightweight,random forest,road_network,U2_suburb,17,13,0.96771,0.906989,0.999525,20.9043,2.77407,43.5365
+lightweight,random forest,road_network,U3_mixed_town,11,10,0.877643,0.719373,0.999666,0.615934,0.303545,1.24055
+lightweight,random forest,road_network,U4_ring_road,14,11,0.883527,0.590343,0.997829,5.30111,0.205972,16.5521
+lightweight,random forest,road_network,U5_outskirts,11,8,0.969975,0.839293,1,0.291465,0.123721,0.57639
+lightweight,random forest,road_network,U6_expressway,12,10,0.90177,0.680975,0.998064,10.7317,0.491172,29.0207
+lightweight,random forest,scenario,S0-plain,7,0,,,,1.86544,0.110917,8.73728
+lightweight,random forest,scenario,S0-sync,10,0,,,,2.07234,0.438505,6.04227
+lightweight,random forest,scenario,S1,6,6,0.630952,0.218487,1,20.8779,0.208061,51.8493
+lightweight,random forest,scenario,S2-cc,4,4,0.828125,0.301136,1,2.58041,0.314289,20.004
+lightweight,random forest,scenario,S2-ovl,6,6,0.974284,0.833659,0.999619,15.8633,0.189376,41.8825
+lightweight,random forest,scenario,S2-sep,6,6,0.9977,0.996092,0.999467,19.9396,0.328204,45.0362
+lightweight,random forest,scenario,S3,11,11,0.976918,0.911926,0.999104,8.69565,0.169846,24.2142
+lightweight,random forest,scenario,S4,17,17,0.922556,0.773863,0.998621,8.64059,0.487925,22.7899
+lightweight,random forest,scenario,S5,10,10,0.810897,0.692682,1,23.4335,0.353984,63.9948
+lightweight,random forest,scenario,S6,7,7,0.955985,0.888997,1,2.13556,0.139089,11.1782
+lightweight,random forest,campaign pattern,chain,10,10,0.99898,0.994887,1,,,
+lightweight,random forest,campaign pattern,simultaneous,23,23,0.872482,0.729812,0.985921,,,
+lightweight,random forest,campaign pattern,tree,5,5,0.746973,0.324663,1,,,
+lightweight,random forest,campaign pattern,waves,7,7,0.976905,0.87541,0.998043,,,
+lightweight,XGBoost,clock_class,good,39,30,0.946559,0.86315,0.993122,7.83948,1.03963,15.1366
+lightweight,XGBoost,clock_class,moderate,27,21,0.909917,0.771327,0.98415,4.36954,0.231625,11.1064
+lightweight,XGBoost,clock_class,poor,18,16,0.904432,0.774545,0.998534,4.42586,1.21528,10.6524
+lightweight,XGBoost,offline,all online,44,37,0.909484,0.808323,0.991452,4.29753,1.13889,8.12353
+lightweight,XGBoost,offline,some vehicles offline,40,30,0.946064,0.85767,0.988998,8.24743,0.956811,16.0782
+lightweight,XGBoost,fleet,100,19,16,0.996965,0.994784,0.998621,8.95203,2.69223,17.0147
+lightweight,XGBoost,fleet,20,30,23,0.979132,0.94825,0.999066,5.26311,2.09857,9.88764
+lightweight,XGBoost,fleet,200,4,3,0.619816,0.0782123,1,0.0666302,0.0136984,0.135066
+lightweight,XGBoost,fleet,50,31,25,0.860991,0.746684,0.975591,5.44009,0.450358,13.9459
+lightweight,XGBoost,road_network,U1_town_centre,19,15,0.975678,0.91337,0.998673,5.8518,0.742515,14.2989
+lightweight,XGBoost,road_network,U2_suburb,17,13,0.968703,0.911085,0.999167,13.8809,2.07643,28.7619
+lightweight,XGBoost,road_network,U3_mixed_town,11,10,0.878283,0.72036,1,0.667262,0.295435,1.36412
+lightweight,XGBoost,road_network,U4_ring_road,14,11,0.882696,0.589633,0.997286,3.30921,0.0910299,10.0728
+lightweight,XGBoost,road_network,U5_outskirts,11,8,0.969975,0.839293,1,0.186214,0.0839101,0.301916
+lightweight,XGBoost,road_network,U6_expressway,12,10,0.905752,0.69009,0.998064,6.26411,0.410899,16.4083
+lightweight,XGBoost,scenario,S0-plain,7,0,,,,0.554589,0.0147892,2.55011
+lightweight,XGBoost,scenario,S0-sync,10,0,,,,1.62427,0.393914,4.16592
+lightweight,XGBoost,scenario,S1,6,6,0.630952,0.218487,1,11.595,0.0396259,28.8075
+lightweight,XGBoost,scenario,S2-cc,4,4,0.828125,0.296875,1,2.09131,0.0224492,18.1901
+lightweight,XGBoost,scenario,S2-ovl,6,6,0.973115,0.831703,0.998326,9.24042,0.071449,24.3379
+lightweight,XGBoost,scenario,S2-sep,6,6,0.997317,0.995646,0.999467,11.0265,0.125379,24.8087
+lightweight,XGBoost,scenario,S3,11,11,0.977936,0.915361,0.999104,4.97338,0.17432,13.6776
+lightweight,XGBoost,scenario,S4,17,17,0.922556,0.773351,0.998759,6.13288,0.647494,15.4831
+lightweight,XGBoost,scenario,S5,10,10,0.81148,0.694153,1,17.0781,0.253003,46.4453
+lightweight,XGBoost,scenario,S6,7,7,0.96139,0.905553,0.998059,0.989652,0.0706664,5.01331
+lightweight,XGBoost,campaign pattern,chain,10,10,0.99898,0.994887,1,,,
+lightweight,XGBoost,campaign pattern,simultaneous,23,23,0.874584,0.732221,0.986852,,,
+lightweight,XGBoost,campaign pattern,tree,5,5,0.746973,0.324663,1,,,
+lightweight,XGBoost,campaign pattern,waves,7,7,0.976905,0.870492,0.998043,,,
+lightweight,signal check,clock_class,good,39,30,0.618017,0.493093,0.756525,1.39239,0.7196,2.45165
+lightweight,signal check,clock_class,moderate,27,21,0.428651,0.280338,0.615993,1.38534,0.518087,2.65737
+lightweight,signal check,clock_class,poor,18,16,0.592105,0.482247,0.710913,1.22864,0.456547,2.15413
+lightweight,signal check,offline,all online,44,37,0.56049,0.471938,0.653308,0.652277,0.377896,1.04316
+lightweight,signal check,offline,some vehicles offline,40,30,0.574273,0.39705,0.727386,2.39917,1.32851,3.87627
+lightweight,signal check,fleet,100,19,16,0.591913,0.404987,0.775085,0.920234,0.619449,1.30427
+lightweight,signal check,fleet,20,30,23,0.482387,0.360513,0.576866,0.692182,0.406278,1.00924
+lightweight,signal check,fleet,200,4,3,0.652074,0.348148,1,0.746259,0.0518935,1.79165
+lightweight,signal check,fleet,50,31,25,0.582065,0.45447,0.706816,2.49495,1.16829,4.26172
+lightweight,signal check,road_network,U1_town_centre,19,15,0.494515,0.368895,0.629327,1.01228,0.502007,1.56357
+lightweight,signal check,road_network,U2_suburb,17,13,0.607505,0.453825,0.750337,2.35421,0.525919,5.19759
+lightweight,signal check,road_network,U3_mixed_town,11,10,0.647021,0.518636,0.893786,0.605669,0.422175,0.816673
+lightweight,signal check,road_network,U4_ring_road,14,11,0.634696,0.540815,0.787188,1.48059,0.598102,3.09382
+lightweight,signal check,road_network,U5_outskirts,11,8,0.342786,0.0467528,0.810427,0.6477,0.265491,1.34174
+lightweight,signal check,road_network,U6_expressway,12,10,0.510421,0.243348,0.777816,1.47515,0.763641,2.02278
+lightweight,signal check,scenario,S0-plain,7,0,,,,2.68049,0.459523,8.01289
+lightweight,signal check,scenario,S0-sync,10,0,,,,0.676331,0.405841,0.978633
+lightweight,signal check,scenario,S1,6,6,0.27381,0.0970874,0.618115,2.32374,0.527983,5.08769
+lightweight,signal check,scenario,S2-cc,4,4,0.56875,0.457353,0.665635,1.80143,0.311333,2.24831
+lightweight,signal check,scenario,S2-ovl,6,6,0.727382,0.53862,0.940137,0.649643,0.380646,0.885507
+lightweight,signal check,scenario,S2-sep,6,6,0.72265,0.558395,0.960109,0.621847,0.135147,1.00692
+lightweight,signal check,scenario,S3,11,11,0.381973,0.158525,0.527101,1.4497,0.671396,2.77822
+lightweight,signal check,scenario,S4,17,17,0.510464,0.36245,0.709682,1.95483,0.70434,4.24199
+lightweight,signal check,scenario,S5,10,10,0.597688,0.441046,0.722105,1.15998,0.674734,1.85763
+lightweight,signal check,scenario,S6,7,7,0.516318,0.197581,0.836215,0.156902,0.0549394,0.436513
+lightweight,signal check,campaign pattern,chain,10,10,0.384694,0.192597,0.787249,,,
+lightweight,signal check,campaign pattern,simultaneous,23,23,0.509532,0.350393,0.660225,,,
+lightweight,signal check,campaign pattern,tree,5,5,0.653503,0.365169,0.765816,,,
+lightweight,signal check,campaign pattern,waves,7,7,0.471901,0.362506,0.836836,,,
+comprehensive_TL,timing and new-ID rule,clock_class,good,20,17,0.973353,0.942711,0.994838,0.407391,0.281526,0.549195
+comprehensive_TL,timing and new-ID rule,clock_class,moderate,10,7,0.982242,0.931002,0.995618,0.524773,0.121341,1.19415
+comprehensive_TL,timing and new-ID rule,clock_class,poor,5,4,0.996164,0.986842,0.99883,0.374392,0.1002,0.61932
+comprehensive_TL,timing and new-ID rule,offline,all online,20,17,0.983438,0.957137,0.997991,0.370645,0.24241,0.501068
+comprehensive_TL,timing and new-ID rule,offline,some vehicles offline,15,11,0.970056,0.923006,0.993294,0.518177,0.25442,0.894017
+comprehensive_TL,timing and new-ID rule,fleet,20,15,13,0.984658,0.95936,0.995793,0.560012,0.176328,1.04425
+comprehensive_TL,timing and new-ID rule,fleet,50,20,15,0.9745,0.943745,0.995825,0.386433,0.271278,0.518809
+comprehensive_TL,timing and new-ID rule,road_network,U1_town_centre,3,3,0.992366,0.965318,1,0.546125,0,1.05411
+comprehensive_TL,timing and new-ID rule,road_network,U2_suburb,6,4,0.987938,0.931973,0.998527,0.655386,0.380773,1.1927
+comprehensive_TL,timing and new-ID rule,road_network,U3_mixed_town,9,8,0.990145,0.969473,0.997915,0.479447,0.188199,0.915151
+comprehensive_TL,timing and new-ID rule,road_network,U4_ring_road,11,8,0.967606,0.916118,0.999528,0.312659,0.147609,0.513225
+comprehensive_TL,timing and new-ID rule,road_network,U5_outskirts,4,3,0.926129,0.874699,1,0.123001,0.0387312,0.209776
+comprehensive_TL,timing and new-ID rule,road_network,U6_expressway,2,2,0.988506,0.981481,0.991667,0.255853,0,0.379651
+comprehensive_TL,timing and new-ID rule,scenario,S0-plain,2,0,,,,0.879817,0.126582,2.59665
+comprehensive_TL,timing and new-ID rule,scenario,S0-sync,5,0,,,,0.264544,0.0801625,0.479272
+comprehensive_TL,timing and new-ID rule,scenario,S1,2,2,0.84127,0,0.981481,1.74146,0,2.64443
+comprehensive_TL,timing and new-ID rule,scenario,S2-cc,2,2,0.99446,0.971831,1,0.22845,0.201979,0.244469
+comprehensive_TL,timing and new-ID rule,scenario,S2-ovl,2,2,0.997436,0.995671,1,0.309442,0.306373,0.312573
+comprehensive_TL,timing and new-ID rule,scenario,S2-sep,2,2,0.998264,0.995327,1,0.0706115,0,0.0924727
+comprehensive_TL,timing and new-ID rule,scenario,S3,4,4,1,0.397635,1,0.286642,0.0817862,0.701111
+comprehensive_TL,timing and new-ID rule,scenario,S4,10,10,0.972795,0.932422,0.995956,0.473594,0.255621,0.69139
+comprehensive_TL,timing and new-ID rule,scenario,S5,4,4,0.940556,0.878193,1,0.380228,0.0648214,0.827738
+comprehensive_TL,timing and new-ID rule,scenario,S6,2,2,0.99154,0.991127,1,0.628069,0.571494,0.684541
+comprehensive_TL,timing and new-ID rule,campaign pattern,chain,4,4,0.93512,0.869822,1,,,
+comprehensive_TL,timing and new-ID rule,campaign pattern,simultaneous,8,8,0.972321,0.888224,1,,,
+comprehensive_TL,timing and new-ID rule,campaign pattern,tree,4,4,0.994163,0.98,0.998797,,,
+comprehensive_TL,timing and new-ID rule,campaign pattern,waves,4,4,0.988327,0.961538,0.996488,,,
+comprehensive_TL,random forest,clock_class,good,20,17,0.976551,0.945903,0.997364,11.4195,4.28617,19.4815
+comprehensive_TL,random forest,clock_class,moderate,10,7,0.988901,0.943217,1,5.75441,0.378603,16.1329
+comprehensive_TL,random forest,clock_class,poor,5,4,0.997442,0.993197,1,3.63695,0,18.7365
+comprehensive_TL,random forest,offline,all online,20,17,0.985722,0.9604,0.999669,11.1844,4.16813,18.5137
+comprehensive_TL,random forest,offline,some vehicles offline,15,11,0.97493,0.928787,0.997103,5.64914,0.227414,14.3246
+comprehensive_TL,random forest,fleet,20,15,13,0.991233,0.97219,1,9.73432,2.70103,19.2709
+comprehensive_TL,random forest,fleet,50,20,15,0.976698,0.946531,0.997756,8.79919,2.4681,16.5203
+comprehensive_TL,random forest,road_network,U1_town_centre,3,3,0.992366,0.965318,1,18.3862,0,42.4134
+comprehensive_TL,random forest,road_network,U2_suburb,6,4,0.993107,0.959184,0.998527,17.2784,0.346346,33.6924
+comprehensive_TL,random forest,road_network,U3_mixed_town,9,8,0.99343,0.972222,1,0.0846083,0,0.288895
+comprehensive_TL,random forest,road_network,U4_ring_road,11,8,0.970423,0.919942,1,11.2818,2.59841,22.7
+comprehensive_TL,random forest,road_network,U5_outskirts,4,3,0.930233,0.877108,1,0,0,602.365
+comprehensive_TL,random forest,road_network,U6_expressway,2,2,0.994253,0.991667,1,16.6304,0,51.0004
+comprehensive_TL,random forest,scenario,S0-plain,2,0,,,,0.703854,0,2.30814
+comprehensive_TL,random forest,scenario,S0-sync,5,0,,,,9.28309,0,26.2886
+comprehensive_TL,random forest,scenario,S1,2,2,0.857143,0,1,18.2184,1.2205,51.0004
+comprehensive_TL,random forest,scenario,S2-cc,2,2,1,0.158114,1,0,0,841.886
+comprehensive_TL,random forest,scenario,S2-ovl,2,2,0.997436,0.995671,1,18.3731,0,36.3817
+comprehensive_TL,random forest,scenario,S2-sep,2,2,1,0.158114,1,10.0268,0,42.4134
+comprehensive_TL,random forest,scenario,S3,4,4,1,0.397635,1,6.59278,0,33.5041
+comprehensive_TL,random forest,scenario,S4,10,10,0.976548,0.937201,0.999102,5.88609,0.203327,13.3752
+comprehensive_TL,random forest,scenario,S5,4,4,0.94535,0.888016,1,6.65399,0,16.0949
+comprehensive_TL,random forest,scenario,S6,2,2,0.99577,0.995563,1,21.754,0,43.5478
+comprehensive_TL,random forest,campaign pattern,chain,4,4,0.940762,0.87574,1,,,
+comprehensive_TL,random forest,campaign pattern,simultaneous,8,8,0.975,0.890373,1,,,
+comprehensive_TL,random forest,campaign pattern,tree,4,4,0.998054,0.9869,1,,,
+comprehensive_TL,random forest,campaign pattern,waves,4,4,0.989624,0.963563,0.998243,,,
+comprehensive_TL,XGBoost,clock_class,good,20,17,0.974419,0.94388,0.995463,0.520207,0.382728,0.677973
+comprehensive_TL,XGBoost,clock_class,moderate,10,7,0.984462,0.940039,0.997397,0.886685,0.611023,1.28107
+comprehensive_TL,XGBoost,clock_class,poor,5,4,0.994885,0.986842,0.998371,0.561587,0.152282,0.849165
+comprehensive_TL,XGBoost,offline,all online,20,17,0.984009,0.957911,0.998569,0.520203,0.381337,0.660237
+comprehensive_TL,XGBoost,offline,some vehicles offline,15,11,0.971448,0.924816,0.993688,0.741704,0.504743,0.993796
+comprehensive_TL,XGBoost,fleet,20,15,13,0.986849,0.965104,0.997127,0.675308,0.3624,1.01856
+comprehensive_TL,XGBoost,fleet,50,20,15,0.97494,0.944924,0.996043,0.584872,0.444143,0.71391
+comprehensive_TL,XGBoost,road_network,U1_town_centre,3,3,0.991094,0.959538,1,0.364083,0.154643,0.878426
+comprehensive_TL,XGBoost,road_network,U2_suburb,6,4,0.989661,0.945578,0.997054,0.575945,0.175612,1.15316
+comprehensive_TL,XGBoost,road_network,U3_mixed_town,9,8,0.990145,0.969129,0.998058,0.803779,0.614132,0.987445
+comprehensive_TL,XGBoost,road_network,U4_ring_road,11,8,0.96831,0.918024,0.999501,0.599263,0.439412,0.736782
+comprehensive_TL,XGBoost,road_network,U5_outskirts,4,3,0.930233,0.877108,1,0.533005,0.464774,0.629327
+comprehensive_TL,XGBoost,road_network,U6_expressway,2,2,0.988506,0.981481,0.991667,0,0,841.886
+comprehensive_TL,XGBoost,scenario,S0-plain,2,0,,,,1.14376,0.506329,2.59665
+comprehensive_TL,XGBoost,scenario,S0-sync,5,0,,,,0.529088,0.285257,0.762796
+comprehensive_TL,XGBoost,scenario,S1,2,2,0.84127,0,0.981481,1.07167,0,1.62734
+comprehensive_TL,XGBoost,scenario,S2-cc,2,2,1,0.158114,1,0.456899,0.366703,0.605938
+comprehensive_TL,XGBoost,scenario,S2-ovl,2,2,0.997436,0.995671,1,0.464163,0.153186,0.781433
+comprehensive_TL,XGBoost,scenario,S2-sep,2,2,1,0.158114,1,0.706115,0.298686,0.832254
+comprehensive_TL,XGBoost,scenario,S3,4,4,0.998405,0.993166,1,0.859927,0.560931,1.01442
+comprehensive_TL,XGBoost,scenario,S4,10,10,0.972795,0.933925,0.995928,0.514188,0.271399,0.743047
+comprehensive_TL,XGBoost,scenario,S5,4,4,0.943432,0.884086,1,0.532319,0.252493,0.741422
+comprehensive_TL,XGBoost,scenario,S6,2,2,0.992386,0.981818,0.992902,0.685166,0.457195,0.912721
+comprehensive_TL,XGBoost,campaign pattern,chain,4,4,0.93512,0.872781,0.995984,,,
+comprehensive_TL,XGBoost,campaign pattern,simultaneous,8,8,0.973214,0.890373,0.999255,,,
+comprehensive_TL,XGBoost,campaign pattern,tree,4,4,0.996109,0.982533,1,,,
+comprehensive_TL,XGBoost,campaign pattern,waves,4,4,0.985733,0.955466,0.994728,,,
+comprehensive_TL,signal check,clock_class,good,20,17,0.413984,0.263301,0.625821,0.388588,0.228542,0.566661
+comprehensive_TL,signal check,clock_class,moderate,10,7,0.493896,0.223032,0.600176,0.542869,0.323549,0.748696
+comprehensive_TL,signal check,clock_class,poor,5,4,0.144501,0.0528351,0.275261,0.481361,0.156085,1.68148
+comprehensive_TL,signal check,offline,all online,20,17,0.385208,0.222113,0.561913,0.299117,0.146561,0.508902
+comprehensive_TL,signal check,offline,some vehicles offline,15,11,0.400766,0.238734,0.714176,0.650261,0.480472,0.832801
+comprehensive_TL,signal check,fleet,20,15,13,0.546301,0.330277,0.71836,0.592954,0.272242,1.02166
+comprehensive_TL,signal check,fleet,50,20,15,0.330402,0.201352,0.51468,0.386433,0.249145,0.542257
+comprehensive_TL,signal check,road_network,U1_town_centre,3,3,0.826972,0.421965,1,0.182042,0,0.231965
+comprehensive_TL,signal check,road_network,U2_suburb,6,4,0.245836,0.0357698,0.645631,0.397204,0.206202,0.662612
+comprehensive_TL,signal check,road_network,U3_mixed_town,9,8,0.416557,0.158582,0.662817,0.60636,0.3214,0.858244
+comprehensive_TL,signal check,road_network,U4_ring_road,11,8,0.390845,0.179106,0.642933,0.273576,0.107384,0.514513
+comprehensive_TL,signal check,road_network,U5_outskirts,4,3,0.288646,0.0963855,0.549296,0.369004,0.0839842,0.92383
+comprehensive_TL,signal check,road_network,U6_expressway,2,2,0.126437,0.125,0.12963,1.66304,0.569476,3.92311
+comprehensive_TL,signal check,scenario,S0-plain,2,0,,,,0.351927,0.253165,0.577034
+comprehensive_TL,signal check,scenario,S0-sync,5,0,,,,0.288593,0.0752993,0.484753
+comprehensive_TL,signal check,scenario,S1,2,2,0.111111,0,0.12963,2.14334,1.2205,3.92311
+comprehensive_TL,signal check,scenario,S2-cc,2,2,0.108033,0,0.549296,0,0,841.886
+comprehensive_TL,signal check,scenario,S2-ovl,2,2,0.733333,0.666667,0.830189,0.464163,0.229779,0.70329
+comprehensive_TL,signal check,scenario,S2-sep,2,2,0.565972,0,0.900552,0.353057,0,0.462364
+comprehensive_TL,signal check,scenario,S3,4,4,0.61244,0.337945,0.880837,0.955475,0.32359,1.26654
+comprehensive_TL,signal check,scenario,S4,10,10,0.404784,0.191424,0.657404,0.2165,0.130309,0.329259
+comprehensive_TL,signal check,scenario,S5,4,4,0.270374,0.0825147,0.516245,0.380228,0.0697983,0.741422
+comprehensive_TL,signal check,scenario,S6,2,2,0.264805,0.245785,0.654545,0.856458,0.800091,0.912721
+comprehensive_TL,signal check,campaign pattern,chain,4,4,0.4189,0.354188,0.56391,,,
+comprehensive_TL,signal check,campaign pattern,simultaneous,8,8,0.387054,0.249994,0.703513,,,
+comprehensive_TL,signal check,campaign pattern,tree,4,4,0.809339,0.02,1,,,
+comprehensive_TL,signal check,campaign pattern,waves,4,4,0.114137,0,0.44332,,,

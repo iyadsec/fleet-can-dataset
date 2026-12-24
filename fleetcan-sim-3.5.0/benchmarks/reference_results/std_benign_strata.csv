@@ -1,0 +1,424 @@
+set,cars,method,stratum,sessions,vehicles,seconds,false_per_1000,lo,hi,matched_vehicles,matched_difference_per_1000,diff_lo,diff_hi
+standard,lightweight,timing and new-ID rule,all normal,84,4849,891426,0.920996,0.428603,1.74094,,,,
+standard,lightweight,timing and new-ID rule,B-diag,62,223,5177,31.4854,7.45692,66.0722,48,5.20833,0,17.2464
+standard,lightweight,timing and new-ID rule,B-reset,66,254,540,3.7037,0,12.5469,55,0,0,0
+standard,lightweight,timing and new-ID rule,B-drop,64,220,674,0,0,56.0091,35,0,0,0
+standard,lightweight,timing and new-ID rule,B-spike,69,236,1612,214.64,166.576,271.846,55,122.475,57.971,189.771
+standard,lightweight,timing and new-ID rule,F-rollout,6,198,4670,66.3812,0,337.594,106,0,0,0
+standard,lightweight,timing and new-ID rule,F-mode,12,458,23306,0,0,264.648,72,0,0,0
+standard,lightweight,timing and new-ID rule,F-poll,5,160,625,0,0,521.824,35,0,0,0
+standard,lightweight,timing and new-ID rule,N-attack-session,67,3383,605912,0,0,53.5697,,,,
+standard,lightweight,timing and new-ID rule,E-event,83,961,75339,0,0,43.4712,502,0,0,0
+standard,lightweight,timing and new-ID rule,P-ordinary,80,996,152689,0,0,45.064,,,,
+standard,lightweight,timing and new-ID rule,margin,84,1877,20882,0,0,42.9649,594,0,0,0
+standard,lightweight,known-ID list alone,all normal,84,4849,891426,1.30241,0.132378,2.92087,,,,
+standard,lightweight,known-ID list alone,B-diag,62,223,5177,17.1914,0,47.0761,48,0,0,0
+standard,lightweight,known-ID list alone,B-reset,66,254,540,0,0,54.3588,55,0,0,0
+standard,lightweight,known-ID list alone,B-drop,64,220,674,0,0,56.0091,35,0,0,0
+standard,lightweight,known-ID list alone,B-spike,69,236,1612,3.10174,0,10.1235,55,0,0,0
+standard,lightweight,known-ID list alone,F-rollout,6,198,4670,0,0,459.258,106,0,0,0
+standard,lightweight,known-ID list alone,F-mode,12,458,23306,41.7489,0,99.0853,72,0,0,0
+standard,lightweight,known-ID list alone,F-poll,5,160,625,0,0,521.824,35,0,0,0
+standard,lightweight,known-ID list alone,N-attack-session,67,3383,605912,0.12378,0.0400704,0.232949,,,,
+standard,lightweight,known-ID list alone,E-event,83,961,75339,0.252193,0.0270055,0.647302,502,0,0,0
+standard,lightweight,known-ID list alone,P-ordinary,80,996,152689,0,0,45.064,,,,
+standard,lightweight,known-ID list alone,margin,84,1877,20882,0,0,42.9649,594,0,0,0
+standard,lightweight,timing alone,all normal,84,4849,891426,0.818913,0.353837,1.67107,,,,
+standard,lightweight,timing alone,B-diag,62,223,5177,14.4872,1.45369,33.1003,48,5.20833,0,17.2464
+standard,lightweight,timing alone,B-reset,66,254,540,3.7037,0,12.5469,55,0,0,0
+standard,lightweight,timing alone,B-drop,64,220,674,0,0,56.0091,35,0,0,0
+standard,lightweight,timing alone,B-spike,69,236,1612,212.779,163.932,270.73,55,122.475,57.971,189.771
+standard,lightweight,timing alone,F-rollout,6,198,4670,66.3812,0,337.594,106,0,0,0
+standard,lightweight,timing alone,F-mode,12,458,23306,0,0,264.648,72,0,0,0
+standard,lightweight,timing alone,F-poll,5,160,625,0,0,521.824,35,0,0,0
+standard,lightweight,timing alone,N-attack-session,67,3383,605912,0,0,53.5697,,,,
+standard,lightweight,timing alone,E-event,83,961,75339,0,0,43.4712,502,0,0,0
+standard,lightweight,timing alone,P-ordinary,80,996,152689,0,0,45.064,,,,
+standard,lightweight,timing alone,margin,84,1877,20882,0,0,42.9649,594,0,0,0
+standard,lightweight,isolation forest,all normal,84,4849,891426,0.934458,0.763854,1.14148,,,,
+standard,lightweight,isolation forest,B-diag,62,223,5177,4.44273,0.703709,10.3026,48,4.68031,-0.467606,13.849
+standard,lightweight,isolation forest,B-reset,66,254,540,27.7778,14.3136,45.921,55,42.3179,-0.195014,102.005
+standard,lightweight,isolation forest,B-drop,64,220,674,13.3531,3.76826,26.3169,35,5.40946,-0.735165,16.9307
+standard,lightweight,isolation forest,B-spike,69,236,1612,187.965,144.502,241.749,55,82.6986,28.5628,138.161
+standard,lightweight,isolation forest,F-rollout,6,198,4670,2.35546,0,7.23655,106,-8.39947,-12.9035,0
+standard,lightweight,isolation forest,F-mode,12,458,23306,0.643611,0.223745,1.18776,72,-13.9367,-37.1146,-0.118094
+standard,lightweight,isolation forest,F-poll,5,160,625,0,0,521.824,35,0,0,0
+standard,lightweight,isolation forest,N-attack-session,67,3383,605912,0.567739,0.404468,0.757746,,,,
+standard,lightweight,isolation forest,E-event,83,961,75339,0.265467,0.117192,0.469327,502,-14.3505,-27.5327,-3.72453
+standard,lightweight,isolation forest,P-ordinary,80,996,152689,0.484645,0.341745,0.641319,,,,
+standard,lightweight,isolation forest,margin,84,1877,20882,0.909875,0.460519,1.45011,594,-3.52755,-8.7336,1.06626
+standard,lightweight,logistic regression,all normal,84,4849,891426,6.75098,2.93163,11.3077,,,,
+standard,lightweight,logistic regression,B-diag,62,223,5177,42.6888,18.0004,75.6808,48,16.4731,0,36.9282
+standard,lightweight,logistic regression,B-reset,66,254,540,3.7037,0,11.4449,55,0,0,0
+standard,lightweight,logistic regression,B-drop,64,220,674,1.48368,0,5.37659,35,0,0,0
+standard,lightweight,logistic regression,B-spike,69,236,1612,241.315,182.436,307.769,55,130.556,62.5,199.434
+standard,lightweight,logistic regression,F-rollout,6,198,4670,99.7859,0,507.481,106,0,0,0
+standard,lightweight,logistic regression,F-mode,12,458,23306,41.706,0,98.7573,72,0,0,0
+standard,lightweight,logistic regression,F-poll,5,160,625,0,0,521.824,35,0,0,0
+standard,lightweight,logistic regression,N-attack-session,67,3383,605912,5.78962,2.05681,10.2526,,,,
+standard,lightweight,logistic regression,E-event,83,961,75339,4.65894,1.18334,10.2695,502,0,0,0
+standard,lightweight,logistic regression,P-ordinary,80,996,152689,0,0,45.064,,,,
+standard,lightweight,logistic regression,margin,84,1877,20882,5.17192,1.54368,10.0737,594,0,0,0
+standard,lightweight,random forest,all normal,84,4849,891426,9.47134,4.05786,16.2052,,,,
+standard,lightweight,random forest,B-diag,62,223,5177,19.3162,1.1317,49.5686,48,-0.114469,-0.439709,0
+standard,lightweight,random forest,B-reset,66,254,540,3.7037,0,11.4449,55,-0.111545,-0.322893,0
+standard,lightweight,random forest,B-drop,64,220,674,7.4184,0,17.9575,35,-0.311339,-0.72681,0
+standard,lightweight,random forest,B-spike,69,236,1612,79.4045,53.0465,114.125,55,34.1558,7.32468,64.0677
+standard,lightweight,random forest,F-rollout,6,198,4670,3.42612,0,9.56009,106,5.03145,0,14.8148
+standard,lightweight,random forest,F-mode,12,458,23306,50.7166,9.05449,109.287,72,5.25514,0,10.4472
+standard,lightweight,random forest,F-poll,5,160,625,1.6,0,2.7917,35,0,0,0
+standard,lightweight,random forest,N-attack-session,67,3383,605912,10.046,3.52982,17.6989,,,,
+standard,lightweight,random forest,E-event,83,961,75339,9.57008,2.9716,20.0355,502,1.57286,-0.104086,4.79692
+standard,lightweight,random forest,P-ordinary,80,996,152689,0.111337,0.0629554,0.174911,,,,
+standard,lightweight,random forest,margin,84,1877,20882,8.81142,3.13707,16.8397,594,-0.111638,-0.201127,-0.0408123
+standard,lightweight,gradient boosting,all normal,84,4849,891426,9.79778,4.40555,16.6364,,,,
+standard,lightweight,gradient boosting,B-diag,62,223,5177,21.441,3.13431,50.6964,48,-0.212585,-0.728863,0
+standard,lightweight,gradient boosting,B-reset,66,254,540,5.55556,0,14.2862,55,-0.861258,-1.46317,0
+standard,lightweight,gradient boosting,B-drop,64,220,674,10.3858,1.59975,21.8887,35,-0.189215,-0.584782,0
+standard,lightweight,gradient boosting,B-spike,69,236,1612,116.005,87.0888,152.292,55,70.4586,24.2241,124.83
+standard,lightweight,gradient boosting,F-rollout,6,198,4670,0.642398,0,1.21852,106,0.420461,-0.39458,1.9943
+standard,lightweight,gradient boosting,F-mode,12,458,23306,48.4425,7.0181,106.373,72,6.92882,2.82106,10.9837
+standard,lightweight,gradient boosting,F-poll,5,160,625,1.6,0,2.7917,35,-0.194363,-0.85034,0
+standard,lightweight,gradient boosting,N-attack-session,67,3383,605912,10.4091,3.89501,18.164,,,,
+standard,lightweight,gradient boosting,E-event,83,961,75339,9.72936,3.03969,20.3024,502,5.48456,0.483655,11.2054
+standard,lightweight,gradient boosting,P-ordinary,80,996,152689,0.432251,0.327303,0.556805,,,,
+standard,lightweight,gradient boosting,margin,84,1877,20882,8.95508,3.36553,16.6001,594,0.029524,-0.476197,0.551259
+standard,lightweight,XGBoost,all normal,84,4849,891426,5.90178,2.67584,10.0614,,,,
+standard,lightweight,XGBoost,B-diag,62,223,5177,18.5436,0.454501,48.6038,48,0,0,0
+standard,lightweight,XGBoost,B-reset,66,254,540,3.7037,0,11.4449,55,0,0,0
+standard,lightweight,XGBoost,B-drop,64,220,674,7.4184,0,17.9575,35,0,0,0
+standard,lightweight,XGBoost,B-spike,69,236,1612,41.5633,22.6768,67.3787,55,23.0519,0,52.633
+standard,lightweight,XGBoost,F-rollout,6,198,4670,0.856531,0,1.44998,106,0.264016,-0.0775014,0.925926
+standard,lightweight,XGBoost,F-mode,12,458,23306,53.9346,12.9464,113.145,72,7.48045,4.34727,11.632
+standard,lightweight,XGBoost,F-poll,5,160,625,1.6,0,2.7917,35,0,0,0
+standard,lightweight,XGBoost,N-attack-session,67,3383,605912,5.46779,1.93355,9.61382,,,,
+standard,lightweight,XGBoost,E-event,83,961,75339,4.9775,1.44932,10.8009,502,0.926915,-0.124023,3.51229
+standard,lightweight,XGBoost,P-ordinary,80,996,152689,0.0589433,0.0214111,0.109513,,,,
+standard,lightweight,XGBoost,margin,84,1877,20882,6.32123,2.07369,12.171,594,-0.0388586,-0.0925259,0
+standard,lightweight,signal check,all normal,84,4693,867055,1.35516,0.84611,2.02498,,,,
+standard,lightweight,signal check,B-diag,61,217,5060,1.18577,0.392161,2.42661,48,1.58633,-1.22149,5.66698
+standard,lightweight,signal check,B-reset,66,251,533,71.2946,52.4519,89.8323,55,81.7295,35.2522,150.944
+standard,lightweight,signal check,B-drop,63,213,656,57.9268,36.2753,81.5036,35,14.7843,-0.361563,37.265
+standard,lightweight,signal check,B-spike,68,230,1572,19.084,5.84471,31.9441,55,-18.1818,-62.5,0
+standard,lightweight,signal check,F-rollout,6,198,4670,1.49893,0,2.42248,106,-8.80104,-13.3246,0
+standard,lightweight,signal check,F-mode,12,439,22065,1.0877,0.2895,2.23371,72,-13.2983,-36.9635,0.874126
+standard,lightweight,signal check,F-poll,5,160,625,0,0,521.824,35,0,0,0
+standard,lightweight,signal check,N-attack-session,67,3246,585945,0.964254,0.558197,1.43891,,,,
+standard,lightweight,signal check,E-event,81,942,72795,5.06903,0.775167,12.5115,502,-20.1773,-34.9177,-7.95078
+standard,lightweight,signal check,P-ordinary,80,996,152689,0.471547,0.267088,0.742906,,,,
+standard,lightweight,signal check,margin,84,1834,20445,1.2717,0.606736,2.06957,594,-6.88528,-13.7764,-0.794016
+standard,comprehensive_TL,timing and new-ID rule,all normal,35,1300,252208,0.428218,0.288678,0.592913,,,,
+standard,comprehensive_TL,timing and new-ID rule,B-diag,25,68,1646,1.8226,0,5.25763,22,8.52273,0,17.0455
+standard,comprehensive_TL,timing and new-ID rule,B-reset,21,57,121,0,0,161.098,20,0,0,0
+standard,comprehensive_TL,timing and new-ID rule,B-drop,21,49,169,0,0,161.098,11,-0.683527,-2.14823,0
+standard,comprehensive_TL,timing and new-ID rule,B-spike,24,53,336,148.81,71.1431,250.818,21,80.9524,0,222.292
+standard,comprehensive_TL,timing and new-ID rule,F-rollout,5,93,2122,0,0,521.824,71,-0.221271,-0.384468,0
+standard,comprehensive_TL,timing and new-ID rule,F-mode,2,45,3711,0.269469,0,0.45106,4,0,0,0
+standard,comprehensive_TL,timing and new-ID rule,F-poll,4,136,1109,0.901713,0,2.52505,105,1.00448,-0.129132,2.19379
+standard,comprehensive_TL,timing and new-ID rule,N-attack-session,28,829,160634,0.249013,0.155046,0.361526,,,,
+standard,comprehensive_TL,timing and new-ID rule,E-event,35,471,9939,0.201227,0,0.5023,471,0.0563107,-0.193773,0.423297
+standard,comprehensive_TL,timing and new-ID rule,P-ordinary,35,471,65696,0.152216,0.0729648,0.236783,,,,
+standard,comprehensive_TL,timing and new-ID rule,margin,35,587,6725,0.148699,0,0.421447,362,-0.10399,-0.262902,0.150641
+standard,comprehensive_TL,known-ID list alone,all normal,35,1300,252208,0,0,100.032,,,,
+standard,comprehensive_TL,known-ID list alone,B-diag,25,68,1646,0,0,137.185,22,0,0,0
+standard,comprehensive_TL,known-ID list alone,B-reset,21,57,121,0,0,161.098,20,0,0,0
+standard,comprehensive_TL,known-ID list alone,B-drop,21,49,169,0,0,161.098,11,0,0,0
+standard,comprehensive_TL,known-ID list alone,B-spike,24,53,336,0,0,142.474,21,0,0,0
+standard,comprehensive_TL,known-ID list alone,F-rollout,5,93,2122,0,0,521.824,71,0,0,0
+standard,comprehensive_TL,known-ID list alone,F-mode,2,45,3711,0,0,841.886,4,0,0,0
+standard,comprehensive_TL,known-ID list alone,F-poll,4,136,1109,0,0,602.365,105,0,0,0
+standard,comprehensive_TL,known-ID list alone,N-attack-session,28,829,160634,0,0,123.436,,,,
+standard,comprehensive_TL,known-ID list alone,E-event,35,471,9939,0,0,100.032,471,0,0,0
+standard,comprehensive_TL,known-ID list alone,P-ordinary,35,471,65696,0,0,100.032,,,,
+standard,comprehensive_TL,known-ID list alone,margin,35,587,6725,0,0,100.032,362,0,0,0
+standard,comprehensive_TL,timing alone,all normal,35,1300,252208,0.428218,0.288678,0.592913,,,,
+standard,comprehensive_TL,timing alone,B-diag,25,68,1646,1.8226,0,5.25763,22,8.52273,0,17.0455
+standard,comprehensive_TL,timing alone,B-reset,21,57,121,0,0,161.098,20,0,0,0
+standard,comprehensive_TL,timing alone,B-drop,21,49,169,0,0,161.098,11,-0.683527,-2.14823,0
+standard,comprehensive_TL,timing alone,B-spike,24,53,336,148.81,71.1431,250.818,21,80.9524,0,222.292
+standard,comprehensive_TL,timing alone,F-rollout,5,93,2122,0,0,521.824,71,-0.221271,-0.384468,0
+standard,comprehensive_TL,timing alone,F-mode,2,45,3711,0.269469,0,0.45106,4,0,0,0
+standard,comprehensive_TL,timing alone,F-poll,4,136,1109,0.901713,0,2.52505,105,1.00448,-0.129132,2.19379
+standard,comprehensive_TL,timing alone,N-attack-session,28,829,160634,0.249013,0.155046,0.361526,,,,
+standard,comprehensive_TL,timing alone,E-event,35,471,9939,0.201227,0,0.5023,471,0.0563107,-0.193773,0.423297
+standard,comprehensive_TL,timing alone,P-ordinary,35,471,65696,0.152216,0.0729648,0.236783,,,,
+standard,comprehensive_TL,timing alone,margin,35,587,6725,0.148699,0,0.421447,362,-0.10399,-0.262902,0.150641
+standard,comprehensive_TL,isolation forest,all normal,35,1300,252208,0.785066,0.545709,1.03588,,,,
+standard,comprehensive_TL,isolation forest,B-diag,25,68,1646,1.21507,0,3.31158,22,-0.888548,-2.44178,0
+standard,comprehensive_TL,isolation forest,B-reset,21,57,121,181.818,116.98,253.532,20,215.693,88.7282,331.939
+standard,comprehensive_TL,isolation forest,B-drop,21,49,169,11.8343,0,32.4346,11,-1.36705,-4.11093,0
+standard,comprehensive_TL,isolation forest,B-spike,24,53,336,0,0,142.474,21,-0.896951,-3.13933,0
+standard,comprehensive_TL,isolation forest,F-rollout,5,93,2122,0,0,521.824,71,-2.46234,-3.92301,0
+standard,comprehensive_TL,isolation forest,F-mode,2,45,3711,1.88628,0,3.15742,4,0,0,0
+standard,comprehensive_TL,isolation forest,F-poll,4,136,1109,1.80343,0,3.01205,105,2.06624,-0.690131,2.46792
+standard,comprehensive_TL,isolation forest,N-attack-session,28,829,160634,0.622533,0.355482,0.929913,,,,
+standard,comprehensive_TL,isolation forest,E-event,35,471,9939,0.704296,0.206715,1.30503,471,-0.0791485,-0.557986,0.504402
+standard,comprehensive_TL,isolation forest,P-ordinary,35,471,65696,0.821968,0.343859,1.26705,,,,
+standard,comprehensive_TL,isolation forest,margin,35,587,6725,0.297398,0,0.900642,362,-0.476426,-1.40468,0.461223
+standard,comprehensive_TL,logistic regression,all normal,35,1300,252208,0.333058,0.216018,0.487177,,,,
+standard,comprehensive_TL,logistic regression,B-diag,25,68,1646,0.607533,0,2.26992,22,0,0,0
+standard,comprehensive_TL,logistic regression,B-reset,21,57,121,0,0,161.098,20,0,0,0
+standard,comprehensive_TL,logistic regression,B-drop,21,49,169,0,0,161.098,11,-0.683527,-2.05546,0
+standard,comprehensive_TL,logistic regression,B-spike,24,53,336,122.024,48.5713,219.615,21,57.0942,-1.82538,188.056
+standard,comprehensive_TL,logistic regression,F-rollout,5,93,2122,0,0,521.824,71,-0.370004,-1.54531,0
+standard,comprehensive_TL,logistic regression,F-mode,2,45,3711,0.269469,0,0.45106,4,0,0,0
+standard,comprehensive_TL,logistic regression,F-poll,4,136,1109,0,0,602.365,105,-0.126143,-0.301023,0
+standard,comprehensive_TL,logistic regression,N-attack-session,28,829,160634,0.161859,0.0758773,0.261577,,,,
+standard,comprehensive_TL,logistic regression,E-event,35,471,9939,0.100614,0,0.28021,471,-0.0869643,-0.317426,0.144229
+standard,comprehensive_TL,logistic regression,P-ordinary,35,471,65696,0.18266,0.0507043,0.342519,,,,
+standard,comprehensive_TL,logistic regression,margin,35,587,6725,0.297398,0,0.719627,362,-0.138453,-0.369047,0.0523743
+standard,comprehensive_TL,random forest,all normal,35,1300,252208,9.0243,4.09615,14.8657,,,,
+standard,comprehensive_TL,random forest,B-diag,25,68,1646,14.5808,0,48.1075,22,0,0,0
+standard,comprehensive_TL,random forest,B-reset,21,57,121,0,0,161.098,20,0,0,0
+standard,comprehensive_TL,random forest,B-drop,21,49,169,0,0,161.098,11,0,0,0
+standard,comprehensive_TL,random forest,B-spike,24,53,336,65.4762,13.1266,139.327,21,42.328,0,156.982
+standard,comprehensive_TL,random forest,F-rollout,5,93,2122,27.804,0,83.3357,71,11.2676,0,17.1429
+standard,comprehensive_TL,random forest,F-mode,2,45,3711,0,0,841.886,4,0,0,0
+standard,comprehensive_TL,random forest,F-poll,4,136,1109,14.4274,0,40.4008,105,0,0,0
+standard,comprehensive_TL,random forest,N-attack-session,28,829,160634,6.30004,1.61654,11.789,,,,
+standard,comprehensive_TL,random forest,E-event,35,471,9939,14.7902,4.14101,28.9597,471,0,0,0
+standard,comprehensive_TL,random forest,P-ordinary,35,471,65696,13.7756,3.84693,26.8986,,,,
+standard,comprehensive_TL,random forest,margin,35,587,6725,13.5316,5.3304,21.9212,362,0.0789266,0,0.267102
+standard,comprehensive_TL,gradient boosting,all normal,35,1300,252208,1.08244,0.84543,1.30147,,,,
+standard,comprehensive_TL,gradient boosting,B-diag,25,68,1646,0,0,137.185,22,-0.554324,-2.32578,0
+standard,comprehensive_TL,gradient boosting,B-reset,21,57,121,0,0,161.098,20,-0.609756,-1.59155,0
+standard,comprehensive_TL,gradient boosting,B-drop,21,49,169,17.7515,0,51.436,11,42.0668,-2.90487,158.602
+standard,comprehensive_TL,gradient boosting,B-spike,24,53,336,20.8333,3.12263,49.7108,21,-0.603865,-1.93258,0
+standard,comprehensive_TL,gradient boosting,F-rollout,5,93,2122,0.471254,0,1.38889,71,-1.44268,-2.19494,0
+standard,comprehensive_TL,gradient boosting,F-mode,2,45,3711,1.61681,1.35318,2.00803,4,-6.04839,-6.04839,-6.04839
+standard,comprehensive_TL,gradient boosting,F-poll,4,136,1109,3.60685,0,9.03614,105,2.24414,-1.05915,6.57496
+standard,comprehensive_TL,gradient boosting,N-attack-session,28,829,160634,1.04586,0.723414,1.33633,,,,
+standard,comprehensive_TL,gradient boosting,E-event,35,471,9939,0.402455,0.107573,0.703965,471,-0.676946,-1.10607,-0.158231
+standard,comprehensive_TL,gradient boosting,P-ordinary,35,471,65696,1.08074,0.773318,1.39137,,,,
+standard,comprehensive_TL,gradient boosting,margin,35,587,6725,1.33829,0.496976,2.24197,362,-0.0200706,-0.921228,1.06046
+standard,comprehensive_TL,XGBoost,all normal,35,1300,252208,0.606642,0.484006,0.743239,,,,
+standard,comprehensive_TL,XGBoost,B-diag,25,68,1646,0,0,137.185,22,0,0,0
+standard,comprehensive_TL,XGBoost,B-reset,21,57,121,0,0,161.098,20,0,0,0
+standard,comprehensive_TL,XGBoost,B-drop,21,49,169,5.91716,0,21.0545,11,43.9883,0,161.29
+standard,comprehensive_TL,XGBoost,B-spike,24,53,336,98.2143,35.5839,191.832,21,65.8788,-0.680086,190.532
+standard,comprehensive_TL,XGBoost,F-rollout,5,93,2122,0,0,521.824,71,-0.403852,-0.614433,0
+standard,comprehensive_TL,XGBoost,F-mode,2,45,3711,0,0,841.886,4,-4.03226,-4.03226,-4.03226
+standard,comprehensive_TL,XGBoost,F-poll,4,136,1109,0.901713,0,3.01205,105,0.370086,-0.790357,1.79327
+standard,comprehensive_TL,XGBoost,N-attack-session,28,829,160634,0.491801,0.326063,0.637283,,,,
+standard,comprehensive_TL,XGBoost,E-event,35,471,9939,0.201227,0,0.484403,471,-0.320787,-0.606962,0.0311832
+standard,comprehensive_TL,XGBoost,P-ordinary,35,471,65696,0.532757,0.293425,0.747754,,,,
+standard,comprehensive_TL,XGBoost,margin,35,587,6725,0.297398,0,0.842894,362,-0.341865,-0.715233,0.25061
+standard,comprehensive_TL,signal check,all normal,35,1300,252208,0.436148,0.296193,0.582934,,,,
+standard,comprehensive_TL,signal check,B-diag,25,68,1646,1.21507,0,3.31158,22,-0.888548,-2.44178,0
+standard,comprehensive_TL,signal check,B-reset,21,57,121,0,0,161.098,20,-0.609756,-1.59155,0
+standard,comprehensive_TL,signal check,B-drop,21,49,169,5.91716,0,17.7541,11,-0.683527,-2.05546,0
+standard,comprehensive_TL,signal check,B-spike,24,53,336,0,0,142.474,21,-0.272109,-0.952381,0
+standard,comprehensive_TL,signal check,F-rollout,5,93,2122,1.88501,0,5.55556,71,-0.36945,-1.543,0
+standard,comprehensive_TL,signal check,F-mode,2,45,3711,1.07788,0,1.80424,4,0,0,0
+standard,comprehensive_TL,signal check,F-poll,4,136,1109,0,0,602.365,105,-0.257637,-0.462284,0
+standard,comprehensive_TL,signal check,N-attack-session,28,829,160634,0.435773,0.284713,0.616228,,,,
+standard,comprehensive_TL,signal check,E-event,35,471,9939,0.402455,0.0865293,0.888883,471,0.298003,-0.233291,1.08943
+standard,comprehensive_TL,signal check,P-ordinary,35,471,65696,0.334876,0.17961,0.528253,,,,
+standard,comprehensive_TL,signal check,margin,35,587,6725,0.446097,0,0.906126,362,0.118067,-0.462627,0.897354
+hard_attack,lightweight,timing and new-ID rule,all normal,32,1870,305101,0.721073,0.227008,1.33656,,,,
+hard_attack,lightweight,timing and new-ID rule,B-diag,22,79,1694,36.0094,0,80.9047,4,0,0,0
+hard_attack,lightweight,timing and new-ID rule,B-reset,21,60,133,0,0,161.098,3,0,0,0
+hard_attack,lightweight,timing and new-ID rule,B-drop,23,87,263,0,0,148.185,2,0,0,0
+hard_attack,lightweight,timing and new-ID rule,B-spike,23,99,647,140.649,61.3447,213.726,4,0,0,0
+hard_attack,lightweight,timing and new-ID rule,F-rollout,3,25,603,112.769,0,755.556,,,,
+hard_attack,lightweight,timing and new-ID rule,F-mode,3,63,2315,0,0,707.598,3,0,0,0
+hard_attack,lightweight,timing and new-ID rule,F-poll,3,147,747,0,0,707.598,3,0,0,0
+hard_attack,lightweight,timing and new-ID rule,N-attack-session,32,1655,262655,0,0,108.881,,,,
+hard_attack,lightweight,timing and new-ID rule,E-event,30,139,11266,0,0,115.703,57,0,0,0
+hard_attack,lightweight,timing and new-ID rule,P-ordinary,30,133,17303,0,0,115.703,,,,
+hard_attack,lightweight,timing and new-ID rule,margin,32,680,7475,0,0,108.881,133,0,0,0
+hard_attack,lightweight,known-ID list alone,all normal,32,1870,305101,0.216322,0,0.666225,,,,
+hard_attack,lightweight,known-ID list alone,B-diag,22,79,1694,7.08383,0,25.9368,4,0,0,0
+hard_attack,lightweight,known-ID list alone,B-reset,21,60,133,0,0,161.098,3,0,0,0
+hard_attack,lightweight,known-ID list alone,B-drop,23,87,263,0,0,148.185,2,0,0,0
+hard_attack,lightweight,known-ID list alone,B-spike,23,99,647,0,0,148.185,4,0,0,0
+hard_attack,lightweight,known-ID list alone,F-rollout,3,25,603,66.335,0,444.444,,,,
+hard_attack,lightweight,known-ID list alone,F-mode,3,63,2315,0,0,707.598,3,0,0,0
+hard_attack,lightweight,known-ID list alone,F-poll,3,147,747,0,0,707.598,3,0,0,0
+hard_attack,lightweight,known-ID list alone,N-attack-session,32,1655,262655,0.0266509,0,0.0794526,,,,
+hard_attack,lightweight,known-ID list alone,E-event,30,139,11266,0.621339,0,1.41926,57,0,0,0
+hard_attack,lightweight,known-ID list alone,P-ordinary,30,133,17303,0,0,115.703,,,,
+hard_attack,lightweight,known-ID list alone,margin,32,680,7475,0,0,108.881,133,0,0,0
+hard_attack,lightweight,timing alone,all normal,32,1870,305101,0.56047,0.226156,0.914133,,,,
+hard_attack,lightweight,timing alone,B-diag,22,79,1694,30.1063,0,74.0072,4,0,0,0
+hard_attack,lightweight,timing alone,B-reset,21,60,133,0,0,161.098,3,0,0,0
+hard_attack,lightweight,timing alone,B-drop,23,87,263,0,0,148.185,2,0,0,0
+hard_attack,lightweight,timing alone,B-spike,23,99,647,140.649,61.3447,213.726,4,0,0,0
+hard_attack,lightweight,timing alone,F-rollout,3,25,603,48.0929,0,322.222,,,,
+hard_attack,lightweight,timing alone,F-mode,3,63,2315,0,0,707.598,3,0,0,0
+hard_attack,lightweight,timing alone,F-poll,3,147,747,0,0,707.598,3,0,0,0
+hard_attack,lightweight,timing alone,N-attack-session,32,1655,262655,0,0,108.881,,,,
+hard_attack,lightweight,timing alone,E-event,30,139,11266,0,0,115.703,57,0,0,0
+hard_attack,lightweight,timing alone,P-ordinary,30,133,17303,0,0,115.703,,,,
+hard_attack,lightweight,timing alone,margin,32,680,7475,0,0,108.881,133,0,0,0
+hard_attack,lightweight,isolation forest,all normal,32,1870,305101,0.760404,0.585704,0.934708,,,,
+hard_attack,lightweight,isolation forest,B-diag,22,79,1694,1.18064,0,4.0806,4,0,0,0
+hard_attack,lightweight,isolation forest,B-reset,21,60,133,22.5564,0,48.9695,3,0,0,0
+hard_attack,lightweight,isolation forest,B-drop,23,87,263,26.616,0,63.599,2,-500,-1000,0
+hard_attack,lightweight,isolation forest,B-spike,23,99,647,114.374,46.6405,181.557,4,31.25,0,125
+hard_attack,lightweight,isolation forest,F-rollout,3,25,603,4.97512,0,9.00901,,,,
+hard_attack,lightweight,isolation forest,F-mode,3,63,2315,0.431965,0,1.78891,3,0,0,0
+hard_attack,lightweight,isolation forest,F-poll,3,147,747,1.33869,0,1.85874,3,0,0,0
+hard_attack,lightweight,isolation forest,N-attack-session,32,1655,262655,0.491139,0.325007,0.701186,,,,
+hard_attack,lightweight,isolation forest,E-event,30,139,11266,0.177525,0,0.380166,57,-26.736,-65.7717,-0.245808
+hard_attack,lightweight,isolation forest,P-ordinary,30,133,17303,0.462348,0.126013,0.950214,,,,
+hard_attack,lightweight,isolation forest,margin,32,680,7475,0.267559,0,0.679003,133,-11.5786,-30.7909,-0.22848
+hard_attack,lightweight,logistic regression,all normal,32,1870,305101,3.68075,0.645596,8.64067,,,,
+hard_attack,lightweight,logistic regression,B-diag,22,79,1694,40.732,2.36433,88.305,4,142.857,0,285.714
+hard_attack,lightweight,logistic regression,B-reset,21,60,133,0,0,161.098,3,0,0,0
+hard_attack,lightweight,logistic regression,B-drop,23,87,263,0,0,148.185,2,0,0,0
+hard_attack,lightweight,logistic regression,B-spike,23,99,647,157.651,74.0394,230.439,4,187.5,0,750
+hard_attack,lightweight,logistic regression,F-rollout,3,25,603,131.012,0,877.778,,,,
+hard_attack,lightweight,logistic regression,F-mode,3,63,2315,0,0,707.598,3,0,0,0
+hard_attack,lightweight,logistic regression,F-poll,3,147,747,0,0,707.598,3,0,0,0
+hard_attack,lightweight,logistic regression,N-attack-session,32,1655,262655,2.07116,0,6.212,,,,
+hard_attack,lightweight,logistic regression,E-event,30,139,11266,27.3389,0,65.5988,57,0,0,0
+hard_attack,lightweight,logistic regression,P-ordinary,30,133,17303,0,0,115.703,,,,
+hard_attack,lightweight,logistic regression,margin,32,680,7475,2.80936,0,6.86748,133,0,0,0
+hard_attack,lightweight,random forest,all normal,32,1870,305101,5.68664,0.812999,13.1599,,,,
+hard_attack,lightweight,random forest,B-diag,22,79,1694,7.08383,0,25.9368,4,0,0,0
+hard_attack,lightweight,random forest,B-reset,21,60,133,0,0,161.098,3,0,0,0
+hard_attack,lightweight,random forest,B-drop,23,87,263,0,0,148.185,2,0,0,0
+hard_attack,lightweight,random forest,B-spike,23,99,647,35.5487,7.02536,59.8583,4,0,0,0
+hard_attack,lightweight,random forest,F-rollout,3,25,603,66.335,0,444.444,,,,
+hard_attack,lightweight,random forest,F-mode,3,63,2315,19.4384,1.63934,30.4114,3,0,0,0
+hard_attack,lightweight,random forest,F-poll,3,147,747,0,0,707.598,3,0,0,0
+hard_attack,lightweight,random forest,N-attack-session,32,1655,262655,3.98241,0.155393,10.6179,,,,
+hard_attack,lightweight,random forest,E-event,30,139,11266,47.488,0.0979329,110.398,57,0,0,0
+hard_attack,lightweight,random forest,P-ordinary,30,133,17303,0,0,115.703,,,,
+hard_attack,lightweight,random forest,margin,32,680,7475,4.54849,0.241736,10.9855,133,0,0,0
+hard_attack,lightweight,gradient boosting,all normal,32,1870,305101,5.69975,0.882302,13.1151,,,,
+hard_attack,lightweight,gradient boosting,B-diag,22,79,1694,11.8064,1.2491,30.303,4,0,0,0
+hard_attack,lightweight,gradient boosting,B-reset,21,60,133,7.5188,0,27.9819,3,0,0,0
+hard_attack,lightweight,gradient boosting,B-drop,23,87,263,0,0,148.185,2,0,0,0
+hard_attack,lightweight,gradient boosting,B-spike,23,99,647,26.2751,7.06652,45.2471,4,0,0,0
+hard_attack,lightweight,gradient boosting,F-rollout,3,25,603,64.6766,0,433.333,,,,
+hard_attack,lightweight,gradient boosting,F-mode,3,63,2315,6.91145,0,19.678,3,0,0,0
+hard_attack,lightweight,gradient boosting,F-poll,3,147,747,5.35475,0,7.43494,3,0,0,0
+hard_attack,lightweight,gradient boosting,N-attack-session,32,1655,262655,4.07759,0.323867,10.5786,,,,
+hard_attack,lightweight,gradient boosting,E-event,30,139,11266,46.8667,0.0929049,109.09,57,17.4745,-0.19447,54.5455
+hard_attack,lightweight,gradient boosting,P-ordinary,30,133,17303,0.462348,0.0979809,1.08483,,,,
+hard_attack,lightweight,gradient boosting,margin,32,680,7475,4.68227,0.332145,10.8356,133,-0.934763,-2.57036,-0.097232
+hard_attack,lightweight,XGBoost,all normal,32,1870,305101,3.2055,0.440212,7.38744,,,,
+hard_attack,lightweight,XGBoost,B-diag,22,79,1694,7.67414,0,26.5412,4,0,0,0
+hard_attack,lightweight,XGBoost,B-reset,21,60,133,0,0,161.098,3,0,0,0
+hard_attack,lightweight,XGBoost,B-drop,23,87,263,0,0,148.185,2,0,0,0
+hard_attack,lightweight,XGBoost,B-spike,23,99,647,9.27357,2.19718,19.8032,4,0,0,0
+hard_attack,lightweight,XGBoost,F-rollout,3,25,603,66.335,0,444.444,,,,
+hard_attack,lightweight,XGBoost,F-mode,3,63,2315,9.50324,0,28.6225,3,0,0,0
+hard_attack,lightweight,XGBoost,F-poll,3,147,747,5.35475,0,7.43494,3,0,0,0
+hard_attack,lightweight,XGBoost,N-attack-session,32,1655,262655,1.92648,0.16002,5.47164,,,,
+hard_attack,lightweight,XGBoost,E-event,30,139,11266,31.422,0.454821,67.9154,57,-0.340657,-1.02197,0
+hard_attack,lightweight,XGBoost,P-ordinary,30,133,17303,0.231174,0,0.534541,,,,
+hard_attack,lightweight,XGBoost,margin,32,680,7475,3.8796,0.229468,9.04501,133,0.426865,-0.407504,1.5984
+hard_attack,lightweight,signal check,all normal,32,1846,300347,2.0443,0.627317,4.36365,,,,
+hard_attack,lightweight,signal check,B-diag,22,78,1682,1.18906,0,3.23214,4,0,0,0
+hard_attack,lightweight,signal check,B-reset,21,60,133,22.5564,0,45.977,3,0,0,0
+hard_attack,lightweight,signal check,B-drop,23,87,263,76.0456,28.0362,133.943,2,-500,-1000,0
+hard_attack,lightweight,signal check,B-spike,23,99,647,12.3648,0,24.5679,4,0,0,0
+hard_attack,lightweight,signal check,F-rollout,3,23,563,0,0,707.598,,,,
+hard_attack,lightweight,signal check,F-mode,3,63,2315,12.527,0,39.356,3,0,0,0
+hard_attack,lightweight,signal check,F-poll,3,147,747,0,0,707.598,3,0,0,0
+hard_attack,lightweight,signal check,N-attack-session,32,1638,259399,1.19893,0.379232,2.78424,,,,
+hard_attack,lightweight,signal check,E-event,30,132,9920,21.0685,0.205026,67.7095,57,-26.7698,-66.0257,-0.290273
+hard_attack,lightweight,signal check,P-ordinary,30,133,17303,0.520141,0.184431,0.908266,,,,
+hard_attack,lightweight,signal check,margin,32,671,7375,3.11864,0.142329,7.90237,133,-10.8898,-30.1782,0.868271
+hard_attack,comprehensive_TL,timing and new-ID rule,all normal,9,330,67341,0.608842,0.301516,1.19835,,,,
+hard_attack,comprehensive_TL,timing and new-ID rule,B-diag,8,21,570,0,0,369.417,5,0,0,0
+hard_attack,comprehensive_TL,timing and new-ID rule,B-reset,7,11,21,0,0,409.616,1,0,0,0
+hard_attack,comprehensive_TL,timing and new-ID rule,B-drop,8,26,87,0,0,369.417,2,0,0,0
+hard_attack,comprehensive_TL,timing and new-ID rule,B-spike,7,25,168,184.524,63.3422,415.435,4,100,0,400
+hard_attack,comprehensive_TL,timing and new-ID rule,F-mode,1,20,384,0,0,975,3,0,0,0
+hard_attack,comprehensive_TL,timing and new-ID rule,F-poll,1,21,126,0,0,975,3,0,0,0
+hard_attack,comprehensive_TL,timing and new-ID rule,N-attack-session,9,272,55097,0.181498,0.0935769,0.253634,,,,
+hard_attack,comprehensive_TL,timing and new-ID rule,E-event,9,58,1147,0,0,336.267,58,0,0,0
+hard_attack,comprehensive_TL,timing and new-ID rule,P-ordinary,9,58,7958,0,0,336.267,,,,
+hard_attack,comprehensive_TL,timing and new-ID rule,margin,9,149,1783,0,0,336.267,58,0,0,0
+hard_attack,comprehensive_TL,known-ID list alone,all normal,9,330,67341,0,0,336.267,,,,
+hard_attack,comprehensive_TL,known-ID list alone,B-diag,8,21,570,0,0,369.417,5,0,0,0
+hard_attack,comprehensive_TL,known-ID list alone,B-reset,7,11,21,0,0,409.616,1,0,0,0
+hard_attack,comprehensive_TL,known-ID list alone,B-drop,8,26,87,0,0,369.417,2,0,0,0
+hard_attack,comprehensive_TL,known-ID list alone,B-spike,7,25,168,0,0,409.616,4,0,0,0
+hard_attack,comprehensive_TL,known-ID list alone,F-mode,1,20,384,0,0,975,3,0,0,0
+hard_attack,comprehensive_TL,known-ID list alone,F-poll,1,21,126,0,0,975,3,0,0,0
+hard_attack,comprehensive_TL,known-ID list alone,N-attack-session,9,272,55097,0,0,336.267,,,,
+hard_attack,comprehensive_TL,known-ID list alone,E-event,9,58,1147,0,0,336.267,58,0,0,0
+hard_attack,comprehensive_TL,known-ID list alone,P-ordinary,9,58,7958,0,0,336.267,,,,
+hard_attack,comprehensive_TL,known-ID list alone,margin,9,149,1783,0,0,336.267,58,0,0,0
+hard_attack,comprehensive_TL,timing alone,all normal,9,330,67341,0.608842,0.301516,1.19835,,,,
+hard_attack,comprehensive_TL,timing alone,B-diag,8,21,570,0,0,369.417,5,0,0,0
+hard_attack,comprehensive_TL,timing alone,B-reset,7,11,21,0,0,409.616,1,0,0,0
+hard_attack,comprehensive_TL,timing alone,B-drop,8,26,87,0,0,369.417,2,0,0,0
+hard_attack,comprehensive_TL,timing alone,B-spike,7,25,168,184.524,63.3422,415.435,4,100,0,400
+hard_attack,comprehensive_TL,timing alone,F-mode,1,20,384,0,0,975,3,0,0,0
+hard_attack,comprehensive_TL,timing alone,F-poll,1,21,126,0,0,975,3,0,0,0
+hard_attack,comprehensive_TL,timing alone,N-attack-session,9,272,55097,0.181498,0.0935769,0.253634,,,,
+hard_attack,comprehensive_TL,timing alone,E-event,9,58,1147,0,0,336.267,58,0,0,0
+hard_attack,comprehensive_TL,timing alone,P-ordinary,9,58,7958,0,0,336.267,,,,
+hard_attack,comprehensive_TL,timing alone,margin,9,149,1783,0,0,336.267,58,0,0,0
+hard_attack,comprehensive_TL,isolation forest,all normal,9,330,67341,1.02464,0.495231,1.65654,,,,
+hard_attack,comprehensive_TL,isolation forest,B-diag,8,21,570,0,0,369.417,5,0,0,0
+hard_attack,comprehensive_TL,isolation forest,B-reset,7,11,21,476.19,142.857,818.182,1,0,0,0
+hard_attack,comprehensive_TL,isolation forest,B-drop,8,26,87,0,0,369.417,2,0,0,0
+hard_attack,comprehensive_TL,isolation forest,B-spike,7,25,168,0,0,409.616,4,0,0,0
+hard_attack,comprehensive_TL,isolation forest,F-mode,1,20,384,10.4167,10.4167,10.4167,3,30.303,30.303,30.303
+hard_attack,comprehensive_TL,isolation forest,F-poll,1,21,126,7.93651,7.93651,7.93651,3,0,0,0
+hard_attack,comprehensive_TL,isolation forest,N-attack-session,9,272,55097,0.94379,0.395354,1.53749,,,,
+hard_attack,comprehensive_TL,isolation forest,E-event,9,58,1147,0,0,336.267,58,-0.159642,-0.544662,0
+hard_attack,comprehensive_TL,isolation forest,P-ordinary,9,58,7958,0.251319,0,0.712242,,,,
+hard_attack,comprehensive_TL,isolation forest,margin,9,149,1783,0,0,336.267,58,-0.159642,-0.544662,0
+hard_attack,comprehensive_TL,logistic regression,all normal,9,330,67341,0.504893,0.260179,0.902858,,,,
+hard_attack,comprehensive_TL,logistic regression,B-diag,8,21,570,0,0,369.417,5,0,0,0
+hard_attack,comprehensive_TL,logistic regression,B-reset,7,11,21,0,0,409.616,1,0,0,0
+hard_attack,comprehensive_TL,logistic regression,B-drop,8,26,87,0,0,369.417,2,0,0,0
+hard_attack,comprehensive_TL,logistic regression,B-spike,7,25,168,130.952,38.674,300.019,4,0,0,0
+hard_attack,comprehensive_TL,logistic regression,F-mode,1,20,384,0,0,975,3,0,0,0
+hard_attack,comprehensive_TL,logistic regression,F-poll,1,21,126,0,0,975,3,-1.73611,-1.73611,-1.73611
+hard_attack,comprehensive_TL,logistic regression,N-attack-session,9,272,55097,0.163348,0.0693361,0.2487,,,,
+hard_attack,comprehensive_TL,logistic regression,E-event,9,58,1147,0,0,336.267,58,-0.324948,-0.916559,0
+hard_attack,comprehensive_TL,logistic regression,P-ordinary,9,58,7958,0.376979,0,0.887857,,,,
+hard_attack,comprehensive_TL,logistic regression,margin,9,149,1783,0,0,336.267,58,-0.324948,-0.916559,0
+hard_attack,comprehensive_TL,random forest,all normal,9,330,67341,6.05872,0.0461902,17.1673,,,,
+hard_attack,comprehensive_TL,random forest,B-diag,8,21,570,0,0,369.417,5,0,0,0
+hard_attack,comprehensive_TL,random forest,B-reset,7,11,21,0,0,409.616,1,0,0,0
+hard_attack,comprehensive_TL,random forest,B-drop,8,26,87,0,0,369.417,2,0,0,0
+hard_attack,comprehensive_TL,random forest,B-spike,7,25,168,53.5714,9.95025,137.658,4,0,0,0
+hard_attack,comprehensive_TL,random forest,F-mode,1,20,384,0,0,975,3,0,0,0
+hard_attack,comprehensive_TL,random forest,F-poll,1,21,126,47.619,47.619,47.619,3,0,0,0
+hard_attack,comprehensive_TL,random forest,N-attack-session,9,272,55097,6.95138,0,19.7764,,,,
+hard_attack,comprehensive_TL,random forest,E-event,9,58,1147,0,0,336.267,58,0,0,0
+hard_attack,comprehensive_TL,random forest,P-ordinary,9,58,7958,0,0,336.267,,,,
+hard_attack,comprehensive_TL,random forest,margin,9,149,1783,5.60852,0,13.724,58,0,0,0
+hard_attack,comprehensive_TL,gradient boosting,all normal,9,330,67341,1.42558,1.07037,1.71166,,,,
+hard_attack,comprehensive_TL,gradient boosting,B-diag,8,21,570,3.50877,0,6.94444,5,4.87805,0,24.3902
+hard_attack,comprehensive_TL,gradient boosting,B-reset,7,11,21,0,0,409.616,1,0,0,0
+hard_attack,comprehensive_TL,gradient boosting,B-drop,8,26,87,0,0,369.417,2,0,0,0
+hard_attack,comprehensive_TL,gradient boosting,B-spike,7,25,168,71.4286,14.9159,169.358,4,-3.52113,-14.0845,0
+hard_attack,comprehensive_TL,gradient boosting,F-mode,1,20,384,0,0,975,3,0,0,0
+hard_attack,comprehensive_TL,gradient boosting,F-poll,1,21,126,0,0,975,3,-10.5545,-10.5545,-10.5545
+hard_attack,comprehensive_TL,gradient boosting,N-attack-session,9,272,55097,1.19789,0.5497,1.74756,,,,
+hard_attack,comprehensive_TL,gradient boosting,E-event,9,58,1147,1.74368,0,3.8586,58,0.755673,-1.25712,2.07429
+hard_attack,comprehensive_TL,gradient boosting,P-ordinary,9,58,7958,1.63358,0.22251,3.69593,,,,
+hard_attack,comprehensive_TL,gradient boosting,margin,9,149,1783,0.560852,0,1.9544,58,-0.744966,-2.41441,1.64636
+hard_attack,comprehensive_TL,XGBoost,all normal,9,330,67341,1.06919,0.673987,1.37707,,,,
+hard_attack,comprehensive_TL,XGBoost,B-diag,8,21,570,0,0,369.417,5,0,0,0
+hard_attack,comprehensive_TL,XGBoost,B-reset,7,11,21,0,0,409.616,1,0,0,0
+hard_attack,comprehensive_TL,XGBoost,B-drop,8,26,87,0,0,369.417,2,0,0,0
+hard_attack,comprehensive_TL,XGBoost,B-spike,7,25,168,107.143,27.614,246.169,4,-10.5634,-42.2535,0
+hard_attack,comprehensive_TL,XGBoost,F-mode,1,20,384,0,0,975,3,0,0,0
+hard_attack,comprehensive_TL,XGBoost,F-poll,1,21,126,0,0,975,3,-1.76367,-1.76367,-1.76367
+hard_attack,comprehensive_TL,XGBoost,N-attack-session,9,272,55097,0.744142,0.25676,1.2463,,,,
+hard_attack,comprehensive_TL,XGBoost,E-event,9,58,1147,1.74368,0,3.8586,58,0.940926,-2.26279,2.80245
+hard_attack,comprehensive_TL,XGBoost,P-ordinary,9,58,7958,1.38226,0,3.09708,,,,
+hard_attack,comprehensive_TL,XGBoost,margin,9,149,1783,0,0,336.267,58,-1.42178,-3.16901,0
+hard_attack,comprehensive_TL,signal check,all normal,9,330,67341,0.74249,0.284281,1.26896,,,,
+hard_attack,comprehensive_TL,signal check,B-diag,8,21,570,0,0,369.417,5,0,0,0
+hard_attack,comprehensive_TL,signal check,B-reset,7,11,21,47.619,0,187.5,1,0,0,0
+hard_attack,comprehensive_TL,signal check,B-drop,8,26,87,11.4943,0,37.7358,2,-10.8696,-21.7391,0
+hard_attack,comprehensive_TL,signal check,B-spike,7,25,168,0,0,409.616,4,0,0,0
+hard_attack,comprehensive_TL,signal check,F-mode,1,20,384,2.60417,2.60417,2.60417,3,0,0,0
+hard_attack,comprehensive_TL,signal check,F-poll,1,21,126,7.93651,7.93651,7.93651,3,0,0,0
+hard_attack,comprehensive_TL,signal check,N-attack-session,9,272,55097,0.689693,0.160385,1.4048,,,,
+hard_attack,comprehensive_TL,signal check,E-event,9,58,1147,1.74368,0,6.26604,58,0.474763,-0.56101,2.90097
+hard_attack,comprehensive_TL,signal check,P-ordinary,9,58,7958,0.628299,0,1.48767,,,,
+hard_attack,comprehensive_TL,signal check,margin,9,149,1783,0.560852,0,2.39116,58,1.04948,-1.2548,7.08678
